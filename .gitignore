@@ -1,0 +1,49 @@
+# Configuración local y secretos (RNF06)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Svelte 5, Vite, TypeScript y PWA
+node_modules/
+.vite/
+.vite-temp/
+dist/
+dev-dist/
+*.tsbuildinfo
+
+# Python, FastAPI y utilitarios
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.mypy_cache/
+.ruff_cache/
+
+# Lotes temporales sin revisar del catálogo y las adivinanzas
+/scripts/.cache/
+/scripts/tmp/
+
+# Vitest, Pytest, cobertura y Playwright
+.vitest/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage/
+coverage.xml
+htmlcov/
+playwright-report/
+blob-report/
+test-results/
+playwright/.auth/
+
+# Registros y archivos locales del sistema
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini

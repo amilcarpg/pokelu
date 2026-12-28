@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "demo-1",
+  "source": "Poke Lu · ilustraciones y textos originales de prueba",
+  "entries": [
+    {
+      "id": 1,
+      "name": "Mimo",
+      "image": "art/1.svg",
+      "colors": [
+        "rosa"
+      ],
+      "types": [
+        "aire"
+      ],
+      "animals": [
+        "conejo"
+      ],
+      "traits": [
+        "orejas largas"
+      ],
+      "shape": "redonda",
+      "habitat": "pradera",
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo dos orejas largas y soy de color rosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Salto por el pasto y escucho hasta el susurro del viento."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Dos pétalos se alzan sobre mi cabeza, pero no soy una flor."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Brisa",
+      "image": "art/2.svg",
+      "colors": [
+        "azul"
+      ],
+      "types": [
+        "agua"
+      ],
+      "animals": [
+        "gato"
+      ],
+      "traits": [
+        "bigotes"
+      ],
+      "shape": "redonda",
+      "habitat": "costa",
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul, con bigotes y orejas en punta."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Ronroneo junto al mar y tengo el color de las olas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis patitas van por la orilla. Mis antenas nacen en las mejillas."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Pipo",
+      "image": "art/3.svg",
+      "colors": [
+        "amarillo"
+      ],
+      "types": [
+        "aire"
+      ],
+      "animals": [
+        "ave"
+      ],
+      "traits": [
+        "alas"
+      ],
+      "shape": "redonda",
+      "habitat": "bosque",
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo alas, un pico y plumas amarillas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi canto despierta a los árboles y llevo el sol en las plumas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Guardo dos abanicos a los lados y una pequeña melodía en el pico."
+        }
+      ]
+    }
+  ]
+}

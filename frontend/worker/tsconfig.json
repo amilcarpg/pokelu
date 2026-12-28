@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "strict": true, "noEmit": true, "lib": ["ES2022","WebWorker"],
+    "target": "ES2022", "types": [], "module": "ESNext", "skipLibCheck": true
+  },
+  "files": ["sw.ts"]
+}

@@ -1,0 +1,2794 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+  "source": "https://github.com/PokeAPI/pokeapi/tree/acf7a9d3a061c6865648e8dc6ce970ae664962fc/data/v2/csv",
+  "prepared": "2026-12-28",
+  "status": "technical-only",
+  "entries": [
+    {
+      "id": 1,
+      "name": "Bulbasaur",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 2,
+      "name": "Ivysaur",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 3,
+      "name": "Venusaur",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.0,
+      "size": "grande",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 5,
+      "name": "Charmeleon",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 6,
+      "name": "Charizard",
+      "types": [
+        "fuego",
+        "volador"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 8,
+      "name": "Wartortle",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 9,
+      "name": "Blastoise",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 10,
+      "name": "Caterpie",
+      "types": [
+        "bicho"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "armadura",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 11,
+      "name": "Metapod",
+      "types": [
+        "bicho"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "serpentina",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 12,
+      "name": "Butterfree",
+      "types": [
+        "bicho",
+        "volador"
+      ],
+      "colors": [
+        "blanco"
+      ],
+      "shape": "alas de insecto",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 13,
+      "name": "Weedle",
+      "types": [
+        "bicho",
+        "veneno"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "armadura",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 14,
+      "name": "Kakuna",
+      "types": [
+        "bicho",
+        "veneno"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "serpentina",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 15,
+      "name": "Beedrill",
+      "types": [
+        "bicho",
+        "veneno"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "alas de insecto",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 16,
+      "name": "Pidgey",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 17,
+      "name": "Pidgeotto",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 18,
+      "name": "Pidgeot",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 19,
+      "name": "Rattata",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 20,
+      "name": "Raticate",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 21,
+      "name": "Spearow",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 22,
+      "name": "Fearow",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 23,
+      "name": "Ekans",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "serpentina",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.0,
+      "size": "grande",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 24,
+      "name": "Arbok",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "serpentina",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 3.5,
+      "size": "grande",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 26,
+      "name": "Raichu",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "erguida",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 27,
+      "name": "Sandshrew",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "erguida",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 28,
+      "name": "Sandslash",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "erguida",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 29,
+      "name": "Nidoran♀",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 30,
+      "name": "Nidorina",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 31,
+      "name": "Nidoqueen",
+      "types": [
+        "veneno",
+        "tierra"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "erguida",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 32,
+      "name": "Nidoran♂",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 33,
+      "name": "Nidorino",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 34,
+      "name": "Nidoking",
+      "types": [
+        "veneno",
+        "tierra"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "erguida",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 35,
+      "name": "Clefairy",
+      "types": [
+        "hada"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 36,
+      "name": "Clefable",
+      "types": [
+        "hada"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 37,
+      "name": "Vulpix",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 38,
+      "name": "Ninetales",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 39,
+      "name": "Jigglypuff",
+      "types": [
+        "normal",
+        "hada"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 40,
+      "name": "Wigglytuff",
+      "types": [
+        "normal",
+        "hada"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 41,
+      "name": "Zubat",
+      "types": [
+        "veneno",
+        "volador"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "alas",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 42,
+      "name": "Golbat",
+      "types": [
+        "veneno",
+        "volador"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "alas",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 43,
+      "name": "Oddish",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "patas",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 44,
+      "name": "Gloom",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 46,
+      "name": "Paras",
+      "types": [
+        "bicho",
+        "planta"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "armadura",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 47,
+      "name": "Parasect",
+      "types": [
+        "bicho",
+        "planta"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "armadura",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 48,
+      "name": "Venonat",
+      "types": [
+        "bicho",
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "humanoide",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 49,
+      "name": "Venomoth",
+      "types": [
+        "bicho",
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "alas de insecto",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 50,
+      "name": "Diglett",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "masa",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.2,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 51,
+      "name": "Dugtrio",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "varias cabezas",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 52,
+      "name": "Meowth",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 53,
+      "name": "Persian",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 54,
+      "name": "Psyduck",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 55,
+      "name": "Golduck",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 56,
+      "name": "Mankey",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 57,
+      "name": "Primeape",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 58,
+      "name": "Growlithe",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 59,
+      "name": "Arcanine",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.9,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 60,
+      "name": "Poliwag",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "patas",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 61,
+      "name": "Poliwhirl",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "humanoide",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 62,
+      "name": "Poliwrath",
+      "types": [
+        "agua",
+        "lucha"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "humanoide",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 63,
+      "name": "Abra",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 64,
+      "name": "Kadabra",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 65,
+      "name": "Alakazam",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 66,
+      "name": "Machop",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 67,
+      "name": "Machoke",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "humanoide",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 68,
+      "name": "Machamp",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "humanoide",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 69,
+      "name": "Bellsprout",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "humanoide",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.7,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 70,
+      "name": "Weepinbell",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "masa",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 71,
+      "name": "Victreebel",
+      "types": [
+        "planta",
+        "veneno"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "masa",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 72,
+      "name": "Tentacool",
+      "types": [
+        "agua",
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "tentáculos",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 73,
+      "name": "Tentacruel",
+      "types": [
+        "agua",
+        "veneno"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "tentáculos",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 74,
+      "name": "Geodude",
+      "types": [
+        "roca",
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "brazos",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 75,
+      "name": "Graveler",
+      "types": [
+        "roca",
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 76,
+      "name": "Golem",
+      "types": [
+        "roca",
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 77,
+      "name": "Ponyta",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 78,
+      "name": "Rapidash",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 79,
+      "name": "Slowpoke",
+      "types": [
+        "agua",
+        "psíquico"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 80,
+      "name": "Slowbro",
+      "types": [
+        "agua",
+        "psíquico"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 81,
+      "name": "Magnemite",
+      "types": [
+        "eléctrico",
+        "acero"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "brazos",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 82,
+      "name": "Magneton",
+      "types": [
+        "eléctrico",
+        "acero"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "varias cabezas",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 83,
+      "name": "Farfetch’d",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "alas",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 84,
+      "name": "Doduo",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "patas",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 85,
+      "name": "Dodrio",
+      "types": [
+        "normal",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "patas",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.8,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 86,
+      "name": "Seel",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "blanco"
+      ],
+      "shape": "pez",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 87,
+      "name": "Dewgong",
+      "types": [
+        "agua",
+        "hielo"
+      ],
+      "colors": [
+        "blanco"
+      ],
+      "shape": "pez",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 88,
+      "name": "Grimer",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "brazos",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 89,
+      "name": "Muk",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "brazos",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 90,
+      "name": "Shellder",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "esférica",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 91,
+      "name": "Cloyster",
+      "types": [
+        "agua",
+        "hielo"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "esférica",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 92,
+      "name": "Gastly",
+      "types": [
+        "fantasma",
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "esférica",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 93,
+      "name": "Haunter",
+      "types": [
+        "fantasma",
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "brazos",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 94,
+      "name": "Gengar",
+      "types": [
+        "fantasma",
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "erguida",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 95,
+      "name": "Onix",
+      "types": [
+        "roca",
+        "tierra"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "serpentina",
+      "habitat": "caverna",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 8.8,
+      "size": "gigante",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 96,
+      "name": "Drowzee",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 97,
+      "name": "Hypno",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "humanoide",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 98,
+      "name": "Krabby",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "armadura",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 99,
+      "name": "Kingler",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "armadura",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 100,
+      "name": "Voltorb",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "esférica",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 101,
+      "name": "Electrode",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "esférica",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 102,
+      "name": "Exeggcute",
+      "types": [
+        "planta",
+        "psíquico"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "varias cabezas",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 103,
+      "name": "Exeggutor",
+      "types": [
+        "planta",
+        "psíquico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "patas",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.0,
+      "size": "grande",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 104,
+      "name": "Cubone",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 105,
+      "name": "Marowak",
+      "types": [
+        "tierra"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 106,
+      "name": "Hitmonlee",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 107,
+      "name": "Hitmonchan",
+      "types": [
+        "lucha"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 108,
+      "name": "Lickitung",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 109,
+      "name": "Koffing",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "esférica",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 110,
+      "name": "Weezing",
+      "types": [
+        "veneno"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "varias cabezas",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 111,
+      "name": "Rhyhorn",
+      "types": [
+        "tierra",
+        "roca"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 112,
+      "name": "Rhydon",
+      "types": [
+        "tierra",
+        "roca"
+      ],
+      "colors": [
+        "gris"
+      ],
+      "shape": "erguida",
+      "habitat": "campo",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.9,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 113,
+      "name": "Chansey",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 114,
+      "name": "Tangela",
+      "types": [
+        "planta"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "patas",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 115,
+      "name": "Kangaskhan",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.2,
+      "size": "grande",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 116,
+      "name": "Horsea",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "masa",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 117,
+      "name": "Seadra",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "masa",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.2,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 118,
+      "name": "Goldeen",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "pez",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.6,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 119,
+      "name": "Seaking",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "pez",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 120,
+      "name": "Staryu",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "masa",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 121,
+      "name": "Starmie",
+      "types": [
+        "agua",
+        "psíquico"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "masa",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 122,
+      "name": "Mr. Mime",
+      "types": [
+        "psíquico",
+        "hada"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "humanoide",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 123,
+      "name": "Scyther",
+      "types": [
+        "bicho",
+        "volador"
+      ],
+      "colors": [
+        "verde"
+      ],
+      "shape": "alas de insecto",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 124,
+      "name": "Jynx",
+      "types": [
+        "hielo",
+        "psíquico"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "humanoide",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 125,
+      "name": "Electabuzz",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "erguida",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.1,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 126,
+      "name": "Magmar",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "erguida",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 127,
+      "name": "Pinsir",
+      "types": [
+        "bicho"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "humanoide",
+      "habitat": "bosque",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.5,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 128,
+      "name": "Tauros",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "pradera",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.4,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 129,
+      "name": "Magikarp",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "pez",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 130,
+      "name": "Gyarados",
+      "types": [
+        "agua",
+        "volador"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "serpentina",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 6.5,
+      "size": "gigante",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 131,
+      "name": "Lapras",
+      "types": [
+        "agua",
+        "hielo"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "pez",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.5,
+      "size": "grande",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 132,
+      "name": "Ditto",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "esférica",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 133,
+      "name": "Eevee",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.3,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 134,
+      "name": "Vaporeon",
+      "types": [
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 135,
+      "name": "Jolteon",
+      "types": [
+        "eléctrico"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 136,
+      "name": "Flareon",
+      "types": [
+        "fuego"
+      ],
+      "colors": [
+        "rojo"
+      ],
+      "shape": "cuadrúpeda",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.9,
+      "size": "pequeño",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 137,
+      "name": "Porygon",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "patas",
+      "habitat": "ciudad",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.8,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 138,
+      "name": "Omanyte",
+      "types": [
+        "roca",
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "tentáculos",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 139,
+      "name": "Omastar",
+      "types": [
+        "roca",
+        "agua"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "tentáculos",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.0,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 140,
+      "name": "Kabuto",
+      "types": [
+        "roca",
+        "agua"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "armadura",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.5,
+      "size": "pequeño",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 141,
+      "name": "Kabutops",
+      "types": [
+        "roca",
+        "agua"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "mar",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.3,
+      "size": "mediano",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 142,
+      "name": "Aerodactyl",
+      "types": [
+        "roca",
+        "volador"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "alas",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.8,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 143,
+      "name": "Snorlax",
+      "types": [
+        "normal"
+      ],
+      "colors": [
+        "negro"
+      ],
+      "shape": "humanoide",
+      "habitat": "montaña",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.1,
+      "size": "grande",
+      "evolutionStage": "sin evolución",
+      "special": "ninguno"
+    },
+    {
+      "id": 144,
+      "name": "Articuno",
+      "types": [
+        "hielo",
+        "volador"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "alas",
+      "habitat": "raro",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.7,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "legendario"
+    },
+    {
+      "id": 145,
+      "name": "Zapdos",
+      "types": [
+        "eléctrico",
+        "volador"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "alas",
+      "habitat": "raro",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.6,
+      "size": "mediano",
+      "evolutionStage": "sin evolución",
+      "special": "legendario"
+    },
+    {
+      "id": 146,
+      "name": "Moltres",
+      "types": [
+        "fuego",
+        "volador"
+      ],
+      "colors": [
+        "amarillo"
+      ],
+      "shape": "alas",
+      "habitat": "raro",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.0,
+      "size": "grande",
+      "evolutionStage": "sin evolución",
+      "special": "legendario"
+    },
+    {
+      "id": 147,
+      "name": "Dratini",
+      "types": [
+        "dragón"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "serpentina",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 1.8,
+      "size": "mediano",
+      "evolutionStage": "primera",
+      "special": "ninguno"
+    },
+    {
+      "id": 148,
+      "name": "Dragonair",
+      "types": [
+        "dragón"
+      ],
+      "colors": [
+        "azul"
+      ],
+      "shape": "serpentina",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 4.0,
+      "size": "grande",
+      "evolutionStage": "intermedia",
+      "special": "ninguno"
+    },
+    {
+      "id": 149,
+      "name": "Dragonite",
+      "types": [
+        "dragón",
+        "volador"
+      ],
+      "colors": [
+        "marrón"
+      ],
+      "shape": "erguida",
+      "habitat": "orilla del agua",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.2,
+      "size": "grande",
+      "evolutionStage": "final",
+      "special": "ninguno"
+    },
+    {
+      "id": 150,
+      "name": "Mewtwo",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "morado"
+      ],
+      "shape": "erguida",
+      "habitat": "raro",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 2.0,
+      "size": "grande",
+      "evolutionStage": "sin evolución",
+      "special": "legendario"
+    },
+    {
+      "id": 151,
+      "name": "Mew",
+      "types": [
+        "psíquico"
+      ],
+      "colors": [
+        "rosa"
+      ],
+      "shape": "erguida",
+      "habitat": "raro",
+      "animals": [],
+      "traits": [],
+      "heightMeters": 0.4,
+      "size": "pequeño",
+      "evolutionStage": "sin evolución",
+      "special": "mítico"
+    }
+  ]
+}

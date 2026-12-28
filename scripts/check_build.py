@@ -1,0 +1,29 @@
+"""Check public files without loading private credentials."""
+from pathlib import Path
+
+DIST = Path(__file__).resolve().parents[1] / "frontend/dist"
+
+
+def check(directory: Path) -> int:
+    for name in ("index.html", "manifest.webmanifest", "sw.js", "icon-192.png", "icon-512.png"):
+        if not (directory / name).is_file():
+            raise ValueError(f"Falta {name}")
+    size = 0
+    for file in directory.rglob("*"):
+        if not file.is_file():
+            continue
+        size += file.stat().st_size
+        if file.name.startswith(".env") or file.suffix in (".key", ".pem", ".py"):
+            raise ValueError("Archivo privado en la distribución")
+        if file.suffix in (".html", ".js", ".css", ".json"):
+            content = file.read_bytes().lower()
+            if any(tag in content for tag in (b"mistral_api_key", b"api.mistral.ai", b"pokeapi.co",
+                                               b"authorization: bearer", b"private key-----")):
+                raise ValueError(f"Referencia prohibida en {file.name}")
+    if size > 30_000_000:
+        raise ValueError("Distribución mayor de 30 MB")
+    return size
+
+
+if __name__ == "__main__":
+    print(f"{check(DIST)} bytes")

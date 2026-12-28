@@ -1,0 +1,71 @@
+* { box-sizing:border-box }
+body {
+  margin:0; color:#432f63; text-align:center;
+  font:700 17px 'Nunito Variable',sans-serif;
+  background:radial-gradient(circle at 12px 12px,#eadcef 1.4px,transparent 1.6px) 0 0/32px 32px,#fff7fc;
+}
+main { min-height:100svh; display:grid; align-content:center; justify-items:center; padding:32px 16px }
+button,input,select {
+  font:inherit; color:inherit; background:#f2eaff; border:0; border-radius:18px;
+  min-height:48px; padding:10px 18px; max-width:100%;
+}
+button,select { cursor:pointer }
+button:disabled { opacity:.5; cursor:default }
+button:focus-visible,input:focus-visible,select:focus-visible { outline:4px solid #5737c6; outline-offset:3px }
+h1,h2,h3,.card,.primary { font-family:'Fredoka Variable',sans-serif; font-weight:600 }
+h1 { font-size:clamp(68px,10vw,108px); margin:0; line-height:1; letter-spacing:-.045em;
+  color:#9972df; -webkit-text-stroke:10px white; paint-order:stroke fill;
+  filter:drop-shadow(0 5px 0 #d7c5f2); transform:rotate(-3deg) }
+h1 span { color:#ed78ac }
+h1::before,h1::after { content:'✦'; font-size:.34em; color:#ffcb55; vertical-align:middle; margin:0 .56em }
+h1::after { color:#72d3b6; vertical-align:top }
+header p { font-size:clamp(20px,3vw,25px); margin:22px 0 30px }
+.menu { display:grid; width:min(100%,880px); grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px }
+.card {
+  position:relative; text-align:left; display:grid; align-content:center; gap:20px;
+  border:6px solid white; border-radius:36px; background:var(--bg); isolation:isolate;
+  box-shadow:0 6px 0 var(--shade),0 12px 22px #63378815; overflow:hidden;
+  padding:6%; font-size:clamp(24px,3.35vw,36px); aspect-ratio:2.18;
+}
+.card:first-child { --bg:#ffd4e5; --shade:#edabc5 }
+.card:nth-child(2) { --bg:#dfd1ff; --shade:#bdabe9 }
+.card:nth-child(3) { --bg:#ffecb1; --shade:#eacf86 }
+.card:last-child { --bg:#b8e8d2; --shade:#90d3bb }
+.arrow { background:white; display:grid; place-items:center; width:44px; height:44px; border-radius:50%; font:24px sans-serif }
+.scene { width:45%; position:absolute; right:2%; bottom:0; transform:rotate(8deg); z-index:-1 }
+.scene img { display:block; width:100%; filter:drop-shadow(0 5px 0 #603b6720) }
+.scene::before,.scene::after { content:'✦'; position:absolute; color:white; top:18%; left:0; font-size:.9em }
+.scene::after { left:88%; top:56%; font-size:.65em }
+.card:nth-child(2) img { filter:brightness(0) opacity(.73) }
+.scene b { position:absolute; top:33%; left:41%; color:white; font-size:1.55em }
+.card:nth-child(3) b { background:white; color:#734563; border-radius:50%; top:8%; left:-6%; padding:0 8% 7%; line-height:.7; font-size:1em }
+.scene i { position:absolute; width:40%; aspect-ratio:1; border:6px solid #54365b; border-radius:50%; top:35%; left:46%; background:#ffffff55 }
+.scene i::after { content:''; position:absolute; background:#54365b; width:80%; height:22%; left:73%; top:113%; border-radius:20px; transform:rotate(45deg) }
+footer { margin-top:34px; font-size:15px; color:#766088 }
+section { width:min(100%,670px); padding:24px; border-radius:36px; background:white; box-shadow:0 8px 0 #eddef5 }
+.back { display:block }
+h2 { font-size:36px; margin:8px 0 }
+h3 { font-size:26px; margin:12px auto }
+.stage { display:grid; justify-items:center; align-content:center; position:relative; min-height:300px }
+.portrait { display:block; width:min(220px,100%) }
+.silhouette { filter:brightness(0) }
+.cover { position:absolute; inset:0; width:100%; background:transparent }
+.stage:has([role=alert]) .cover { display:none }
+.choices { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:16px 0 }
+.choices .portrait { width:120px }
+.primary,button[aria-pressed=true] { background:#7046ae; color:white }
+.primary { padding:14px 36px; font-size:22px; border-radius:24px }
+@media(max-width:700px) {
+  main { padding:22px 14px }
+  .menu { grid-template-columns:1fr; gap:16px; width:min(100%,410px) }
+  .card { aspect-ratio:auto; min-height:112px; font-size:27px; padding:12px 7%; gap:6px; border-radius:28px; border-width:4px }
+  .arrow { width:30px; height:30px; font-size:18px }
+  .scene { width:109px; right:6% }
+  header p { margin:16px 0 20px }
+  section { padding:16px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .card { transition:transform .2s }
+  .card:hover { transform:translateY(-4px) }
+}
+.card:first-child .scene { transform:rotate(8deg) scale(.92) }
