@@ -16,11 +16,11 @@ Sound generó dos clips originales solicitados como efectos no musicales, sin vo
 
 El build valida ambos archivos antes de compilar. El Service Worker los descarga progresivamente y verifica su integridad junto al resto de recursos. No se necesita Sound ni otro proveedor durante el juego, online u offline.
 
-## Micrófono: explicación del flujo previsto
+## Detective: entrada aprobada solo mediante teclado
 
-No se implementa captura en este incremento. El flujo de V2-RF02 sería: pulsar micrófono, explicar el procesamiento y pedir permiso; reconocer una frase; mostrar una transcripción editable; confirmar el texto; enviar a Mistral solamente el texto confirmado para proponer filtros del vocabulario; revisar y confirmar esas pistas antes de aplicarlas con el motor local. Silencio, denegación, cancelación o fallos conservan la entrada escrita. La app no guardaría grabaciones ni transcripciones en logs.
+El usuario sustituye la propuesta de micrófono por entrada exclusiva con teclado físico o virtual. El flujo aprobado de V2-RF02/RF04 es: escribir y corregir una frase, enviarla explícitamente, recibir propuestas de filtros de Mistral y confirmarlas antes de aplicarlas con el motor local. Cancelar o un fallo conserva los filtros. No hay captura, dictado, reconocimiento de voz ni permisos de micrófono. La interpretación con Mistral sigue pendiente; este documento no afirma que ya esté implementada.
 
-Ejemplo de intención: «Es azul y parece una tortuga» puede proponer color azul y parecido tortuga. Mistral no decide la especie ni cambia filtros sin confirmación. Debe elegirse y revisar el proveedor antes de habilitar captura real: [SpeechRecognition](https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition) tiene compatibilidad limitada y algunos navegadores procesan audio en un servicio remoto. El reconocimiento local depende del soporte y de los paquetes de idioma disponibles. La ausencia de almacenamiento en la app no garantiza las condiciones de retención de un proveedor externo.
+Ejemplo de frase escrita: «Es azul y parece una tortuga» puede proponer color azul y parecido tortuga. Mistral no decide la especie ni cambia filtros sin confirmación. No se envía texto mientras se escribe ni se registran frases libres en logs. La búsqueda local actual por palabras clave continúa disponible sin red. Nombres y efectos mantienen sus propios controles de audio de salida.
 
 ## Verificación del incremento
 

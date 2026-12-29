@@ -4,6 +4,7 @@
   import Portrait from './Portrait.svelte'
   import FilterIcon from './FilterIcon.svelte'
   import ReadAloud from './ReadAloud.svelte'
+  import GuessDetective from './GuessDetective.svelte'
 
   let field = $state<Field>('colors')
   let term = $state('')
@@ -40,6 +41,7 @@
 </script>
 
 <div class="detective">
+  <GuessDetective {candidates}/>
   <div class="find">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
       <circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/>

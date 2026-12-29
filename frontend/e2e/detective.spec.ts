@@ -6,7 +6,7 @@ test('CP11 filtros táctiles, teclado y movimiento reducido', async ({ page }) =
   await page.getByText('Detective').click()
   const filters = page.getByRole('group', {name:'Filtros'}).getByRole('button')
   await expect(filters).toHaveCount(8)
-  await expect(page.locator('section')).toHaveCSS('animation-name','none')
+  await expect(page.locator('section').first()).toHaveCSS('animation-name','none')
   for (const width of [360,390,768,1280]) {
     await page.setViewportSize({width,height:740})
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)

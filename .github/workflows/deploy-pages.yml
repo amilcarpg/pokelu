@@ -28,6 +28,8 @@ jobs:
           npm run build
           python ../scripts/check_build.py
         working-directory: frontend
+        env:
+          VITE_DETECTIVE_API_URL: ${{ vars.DETECTIVE_API_URL }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: frontend/dist

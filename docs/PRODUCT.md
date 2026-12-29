@@ -29,6 +29,7 @@ Crear una experiencia web interactiva de aprendizaje y entretenimiento para reco
 - Catálogo fijo, no competitivo: 151 especies, sin formas alternativas ni especies de generaciones posteriores.
 - Experiencia útil sin conexión una vez descargados y verificados los recursos.
 - El catálogo es la fuente de verdad. V1 no usa IA durante el juego; V2 podrá interpretar frases con Mistral sin inventar especies ni reemplazar filtros deterministas.
+- Las frases del Detective V2 se escriben mediante teclado físico o virtual y sus propuestas se confirman con «Sí, ese es» sin modificar filtros manuales. No se incluye micrófono, dictado o reconocimiento de voz. Los nombres hablados y efectos son reproducción opcional independiente.
 - Diseño original y funcional; no reproducir interfaces, niveles, arte o sonidos de juegos existentes. Utilizar solo recursos de terceros cuyo uso esté autorizado, o sustitutos originales. PokéAPI es una fuente técnica; no constituye por sí sola autorización sobre propiedad intelectual.
 - Sin recolección innecesaria de datos personales; no solicitar identificación de menores.
 

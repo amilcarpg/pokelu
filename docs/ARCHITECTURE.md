@@ -2,6 +2,8 @@
 
 Referencia de la base V1 cerrada por el usuario. Las extensiones autorizadas para la versión en curso se describen en [SPEC-V2.md](specs/SPEC-V2.md); las exclusiones de voz y LLM de este documento corresponden a V1.
 
+Decisión vigente V2: las frases del Detective se introducen solo con teclado físico o virtual. El flujo previsto es texto editado → solicitud explícita a FastAPI/Mistral → ID candidato validado → rechazo o confirmación con animación. No se incorpora captura de audio, permisos de micrófono ni reconocimiento de voz. La reproducción de nombres y efectos funciona por separado. La implementación vigente y sus límites se describen en [DETECTIVE.md](DETECTIVE.md).
+
 Versión documental: 1.1 · 28/12/2026 · Stack y alcance aprobados
 
 ## Stack

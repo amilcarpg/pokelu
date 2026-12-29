@@ -25,6 +25,7 @@ Si existe una contradicción, no decidir silenciosamente: pedir aclaración o do
 - No incluir ni exponer claves, tokens u otros secretos en frontend, archivos versionados o logs. No incluir integración LLM en el runtime V1. En V2 se decidirá la configuración de la API de Mistral desde FastAPI.
 - No registrar datos personales de menores ni introducir seguimiento, publicidad o compras.
 - Mantener los cuatro modos base offline después de verificar recursos. No consultar PokéAPI en ejecución.
+- En V2, las frases del Detective se introducen exclusivamente escribiendo con teclado físico o virtual. No implementar micrófono, captura de audio, dictado ni reconocimiento de voz. Mantener la reproducción opcional de nombres y efectos como funciones independientes de la entrada de pistas.
 - No crear servicios o arquitectura anticipada: sin Capacitor, Flutter, SvelteKit, base de datos, autenticación, voz, microservicios, Redux o motor de juegos en V1.
 - Mistral se usa exclusivamente como herramienta de preparación de las 453 adivinanzas V1; revisar su salida y versionar el conjunto JSON. El juego en ejecución no necesita credenciales ni hace llamadas a IA. La interpretación de frases libres con Mistral corresponde a V2.
 
