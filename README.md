@@ -47,12 +47,42 @@ Para probar la PWA localmente ejecuta `npm run preview` después del build. Espe
 
 ## Datos de desarrollo
 
+### Ilustraciones provisionales (RG07 y CP08)
+
+Los archivos `frontend/src/assets/pokemon/001.webp` a `151.webp` son copias del mismo cuadrado original de Poke Lu, versión 2 del 28/12/2026. La plantilla `scripts/assets/square.webp` mide 512 × 512 px y tiene fondo transparente. El número del archivo corresponde al ID del catálogo. No se incluyen en el paquete de la demo hasta que se conecte el catálogo.
+
+Para recuperar dibujos faltantes, ejecuta `scripts/.venv/Scripts/python scripts/assets/create_squares.py` desde la raíz. Se conservan todos los archivos existentes. Para sustituir un dibujo, documenta el permiso del recurso nuevo y guarda su WebP transparente con el mismo nombre. El registro de origen anterior solo se aplica a los cuadrados originales.
+
+### Catálogo
+
 Desde `scripts/`, ejecuta `python catalog/fetch_pokemon.py` y `python catalog/build_catalog.py` para reconstruir las 151 fichas técnicas de PokéAPI en `data/species.json`. Estas fichas tienen pendiente la revisión visual y quedan fuera de la demo.
 
 Los siguientes utilitarios usan el entorno virtual de scripts. Mantén los materiales locales en `scripts/tmp/input/`, fuera de Git.
 
 - `assets/optimize_images.py` procesa PNG transparentes numerados de 001 a 151 y exige un archivo `permissions.json` con una lista ordenada de registros con id, source, date (ISO), version, permission, attribution y authorized. La revisión de permisos es humana.
-- `riddles/generate_riddles.py` requiere `reviewed-facts.json` con una lista ordenada de 151 registros con id, name, facts y reviewed. Envía solo los tres primeros campos a Mistral y guarda borradores reanudables en `tmp/drafts/`. Requiere una clave local y puede consumir cuota. Las 453 pistas requieren revisión antes de incorporarse.
+- `riddles/prepare_facts.py` extrae atributos de las fichas de PokéAPI sin leer las imágenes. Escribe `tmp/input/reviewed-facts.json` con la revisión pendiente y conserva cualquier archivo existente.
+- `riddles/generate_riddles.py` procesa únicamente fichas revisadas. Envía solo id, name y facts a Mistral y guarda borradores reanudables en `tmp/drafts/`. Solo la acción `generar` necesita una clave local y puede consumir cuota.
+
+### Reutilizar la herramienta de adivinanzas
+
+Desde la raíz, con el entorno de scripts instalado, ejecuta estos comandos por etapas.
+
+```powershell
+scripts/.venv/Scripts/python scripts/riddles/prepare_facts.py
+scripts/.venv/Scripts/python scripts/riddles/generate_riddles.py estado
+```
+
+Comprueba los datos de cada ficha en `scripts/tmp/input/reviewed-facts.json`. Marca `reviewed` como `true` solo en las fichas verificadas. El siguiente ejemplo procesa hasta cinco fichas nuevas. Repite el comando para continuar. Sin límite recorre todas las fichas revisadas pendientes.
+
+```powershell
+scripts/.venv/Scripts/python scripts/riddles/generate_riddles.py generar --limite 5
+```
+
+Revisa exactitud, dificultad y redacción en cada archivo de `scripts/tmp/drafts/` antes de marcar su propio campo `reviewed` como `true`. Para regenerar una ficha, conserva el borrador anterior fuera de esa carpeta. Si han cambiado los datos de origen, la herramienta detecta el borrador desactualizado. La exportación local requiere 151 fichas y 453 pistas aprobadas y distintas. El resultado es `scripts/data/riddles.json`.
+
+```powershell
+scripts/.venv/Scripts/python scripts/riddles/generate_riddles.py exportar
+```
 
 ## Lectura recomendada
 
