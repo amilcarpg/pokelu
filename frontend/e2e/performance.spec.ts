@@ -24,7 +24,7 @@ test('CP12 muestra local con caché preparada', async ({page, browserName, brows
   }
   await page.getByText('Menú').click()
   await page.getByText('Detective').click()
-  for (let i=0; i<30; i++) filter.push(await sample('button[aria-pressed]'))
+  for (let i=0; i<30; i++) filter.push(await sample('.options button[aria-pressed]'))
   const p95 = (times:number[]) => [...times].sort((a,b) => a-b)[28]
   const p95ms = [reveal,next,filter].map(p95)
   console.log(JSON.stringify({browser:browser.version(),menuMs,p95ms,reveal,next,filter}))

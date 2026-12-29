@@ -40,7 +40,8 @@
         "gato"
       ],
       "traits": [
-        "bigotes"
+        "bigotes",
+        "orejas en punta"
       ],
       "shape": "redonda",
       "habitat": "costa",
@@ -63,7 +64,9 @@
         "ave"
       ],
       "traits": [
-        "alas"
+        "alas",
+        "pico",
+        "plumas"
       ],
       "shape": "redonda",
       "habitat": "bosque",

@@ -70,3 +70,35 @@ h3 { font-size:26px; margin:12px auto }
   .card:hover { transform:translateY(-4px) }
 }
 .card:first-child .scene { transform:rotate(8deg) scale(.92) }
+.game-title { position:relative; display:flex; align-items:center; justify-content:center; min-height:48px; margin-bottom:16px }
+.game-title .back { position:absolute; left:0; font-weight:800 }
+.game-title h2 { margin:0 }
+main { grid-template-columns:minmax(0,1fr); padding-bottom:max(26px,env(safe-area-inset-bottom)) }
+button { touch-action:manipulation }
+@media(max-width:550px) {
+  main { padding:16px 10px max(20px,env(safe-area-inset-bottom)) }
+  section { padding:14px 12px; border-radius:26px }
+  .game-title { margin-bottom:12px; justify-content:space-between }
+  .game-title .back { position:static; font-size:15px; padding:8px 10px; min-height:44px }
+  .game-title h2 { margin:0 auto; padding-right:min(10vw,44px); font-size:clamp(24px,6.7vw,30px) }
+  .stage { min-height:min(300px,46svh) }
+  .stage .portrait { max-height:32svh }
+  .stage h3 { text-wrap:balance; font-size:23px }
+  .choices .portrait { width:100px }
+}
+@media(max-width:700px) and (max-height:740px) {
+  .card { min-height:94px; padding-block:8px }
+  .scene { width:94px }
+  h1 { font-size:56px }
+  header p { font-size:18px; margin:12px 0 15px }
+  footer { margin-top:20px; font-size:14px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  button:enabled:active { transform:scale(.97) }
+  section { animation:enter .18s ease-out }
+  .stage h3,.stage .portrait,.answered { animation:pop .24s ease-out }
+  .card:hover .scene img { transform:translateY(-3px) rotate(-4deg) }
+  .scene img { transition:transform .22s ease }
+  @keyframes enter { from { opacity:.6; transform:translateY(7px) } }
+  @keyframes pop { from { opacity:.5; transform:scale(.95) } 70% { transform:scale(1.015) } }
+}
