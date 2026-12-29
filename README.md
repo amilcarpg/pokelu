@@ -1,6 +1,6 @@
 # Poke Lu — Generación I
 
-V1 en desarrollo. Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública incluye las 151 ilustraciones proporcionadas por el responsable del proyecto, quien ha declarado tener autorización de distribución. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
+V1.0.0 publicada y cerrada con aprobación del responsable. Consulta el [registro de cierre y pendientes de evidencia](docs/RELEASE-V1.md). Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública incluye las 151 ilustraciones proporcionadas por el responsable del proyecto, quien ha declarado tener autorización de distribución. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
 
 En Detective, elige una de las ocho categorías o escribe una palabra. Selecciona una sugerencia para aplicar la pista. Por ejemplo, «volador» permite escoger entre el tipo aire y el rasgo alas. Varios colores admiten cualquiera de ellos. Al añadir otra categoría también debe coincidir. Se puede deshacer incluso después de limpiar las pistas.
 
