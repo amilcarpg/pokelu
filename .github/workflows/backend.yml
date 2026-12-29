@@ -1,0 +1,30 @@
+name: Verificar FastAPI en Docker
+on:
+  push:
+    paths:
+      - 'backend/**'
+      - '.github/workflows/backend.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Construir imagen con el contexto del backend
+        run: docker build -t pokelu-api:test backend
+      - name: Probar el contenedor sin publicar la imagen
+        run: |
+          docker run -d --name api --health-interval 2s -p 127.0.0.1:8000:8000 pokelu-api:test
+          trap 'docker rm -f api' EXIT
+          for i in {1..30}; do
+            if [ "$(docker inspect --format '{{.State.Health.Status}}' api)" = healthy ]; then break; fi
+            sleep 1
+          done
+          test "$(docker inspect --format '{{.State.Health.Status}}' api)" = healthy
+          docker exec api python -c 'import os; assert os.getuid() != 0 and not os.path.exists("/srv/.env")'
+          curl -fsS http://127.0.0.1:8000/health | jq -e '. == {"status":"ok"}'
