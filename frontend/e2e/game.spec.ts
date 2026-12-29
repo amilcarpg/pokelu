@@ -73,7 +73,7 @@ test('CP06 y CP07 pistas reversibles', async ({page}) => {
   await page.getByRole('button',{name:'Deshacer'}).click()
   await page.getByText('Revelar').click()
   await expect(page.getByText('Brisa')).toBeVisible()
-  await page.getByText('Quitar azul').click()
+  await page.getByRole('button',{name:'Quitar azul'}).click()
   await page.getByRole('button',{name:'Deshacer'}).click()
   await page.getByText('Limpiar').click()
   await expect(page.getByText('3 candidatos')).toBeVisible()

@@ -38,8 +38,10 @@
     </div>
   {:else}
     <section>
-      <button class="back" bind:this={back} onclick={() => navigate(-1)}>← Menú</button>
-      <h2>{modes[mode]}</h2>
+      <div class="game-title">
+        <button class="back" bind:this={back} onclick={() => navigate(-1)}>← Menú</button>
+        <h2>{modes[mode]}</h2>
+      </div>
       {#if mode === 3}
         <Detective/>
       {:else}

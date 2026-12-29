@@ -2,6 +2,8 @@
 
 V1 en desarrollo. La demo local permite probar los cuatro modos con tres criaturas originales y nueve pistas de prueba. Las ilustraciones SVG y las pistas se crearon para esta demo. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
 
+En Detective, elige una de las ocho categorías o escribe una palabra. Selecciona una sugerencia para aplicar la pista. Por ejemplo, «volador» permite escoger entre el tipo aire y el rasgo alas. Varios colores admiten cualquiera de ellos. Al añadir otra categoría también debe coincidir. Se puede deshacer incluso después de limpiar las pistas.
+
 ## Ejecutar en PowerShell
 
 Probado con Node 24 y Python 3.11. Desde la raíz, con npm y pip disponibles, ejecutar una vez lo siguiente.
@@ -23,6 +25,22 @@ Abrir [Poke Lu local](http://localhost:5173/pokelu/) o la ruta indicada por Vite
 Set-Location backend
 .venv/Scripts/python -m uvicorn app.main:app
 ```
+
+### Probar la web compilada y la API en esta PC
+
+Tras compilar la web, desde la raíz del repositorio y con el puerto 8000 libre, inicia esta vista previa en lugar del servidor anterior. Solo sirve la distribución pública y la ruta de salud.
+
+```powershell
+backend/.venv/Scripts/python -m uvicorn app.preview:app --factory --app-dir backend --host 127.0.0.1 --port 8000 --no-access-log --no-proxy-headers
+```
+
+Abre [la vista previa local](http://127.0.0.1:8000/pokelu/). Para compartirla temporalmente con un móvil, ejecuta en otra terminal el siguiente comando si tienes cloudflared instalado en la carpeta local de Poke Lu.
+
+```powershell
+& "$env:LOCALAPPDATA\PokeLu\cloudflared.exe" tunnel --no-autoupdate --url http://127.0.0.1:8000 --protocol http2
+```
+
+La URL HTTPS que muestra cloudflared es pública, cambia al reiniciar y funciona mientras sigan activos los dos procesos. Para cerrar la conexión iniciada en tu terminal, pulsa Ctrl+C en la terminal del túnel. Comparte únicamente la vista previa de la compilación y evita exponer el servidor de desarrollo.
 
 ## Verificación desde la raíz
 
