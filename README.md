@@ -65,6 +65,10 @@ Los siguientes utilitarios usan el entorno virtual de scripts. Mantén los mater
 
 ### Reutilizar la herramienta de adivinanzas
 
+La colección de texto [riddles.json](scripts/data/riddles.json) tiene 453 pistas de las 151 fichas. Los borradores se generaron con Ministral 8B y se editaron para corregir datos, mejorar la lectura en voz alta y distinguir las tres dificultades. La revisión editorial de Codex y las comprobaciones de CP04 no sustituyen la aprobación humana. El conjunto sigue separado de la demo pública.
+
+El modelo predeterminado es `ministral-8b-latest`. Puedes elegir otro modelo de Mistral mediante la variable de entorno `MISTRAL_MODEL`. La exportación conserva el conjunto anterior si los datos coinciden y se detiene si el resultado es distinto para evitar perder una edición.
+
 Desde la raíz, con el entorno de scripts instalado, ejecuta estos comandos por etapas.
 
 ```powershell

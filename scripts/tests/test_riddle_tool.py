@@ -51,7 +51,25 @@ def test_local_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None
     data = json.loads(target.read_text(encoding="utf-8"))
     assert sum(len(row["riddles"]) for row in data["entries"]) == 453
     assert all(set(row) == {"id", "model", "date", "riddles"} for row in data["entries"])
+    data["version"] = "1.0"
+    tool.save(target, data)
+    tool.run("exportar", tmp_path)
+    assert json.loads(target.read_text(encoding="utf-8")) == data
     rows[0]["facts"] = "Ficha corregida"
     source.write_text(json.dumps(rows), encoding="utf-8")
     with pytest.raises(ValueError, match="desactualizado"):
         tool.run("exportar", tmp_path)
+
+
+def test_cp04_text_collection() -> None:
+    data = json.loads((tool.ROOT / "data/riddles.json").read_text(encoding="utf-8"))
+    catalog = json.loads((tool.ROOT / "data/species.json").read_text(encoding="utf-8"))
+    assert data["catalogVersion"] == catalog["catalogVersion"]
+    assert len(data["entries"]) == 151
+    texts = set()
+    for row, source in zip(data["entries"], catalog["entries"], strict=True):
+        assert row["id"] == source["id"]
+        assert row["model"] and tool.date.fromisoformat(row["date"])
+        tool.validate(source["name"], row["riddles"])
+        texts.update(tool.normalize(clue["text"]) for clue in row["riddles"])
+    assert len(texts) == 453

@@ -1,0 +1,2878 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "language": "es",
+  "catalogVersion": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+  "editorialNote": "Borradores de Ministral 8B con revisión y reescritura editorial por Codex. Pendiente de aprobación humana.",
+  "entries": [
+    {
+      "id": 1,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy verde, ando a cuatro patas y llevo un bulbo en el lomo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Desde que nací, una planta crece conmigo sin que yo tenga que plantarla."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi mochila está viva. Aún no tiene pétalos y viaja sobre cuatro patas."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Entre las hojas de mi espalda asoma un capullo rosado."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo cuatro patas y cargo una flor que todavía no se ha abierto."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En mi lomo, unas manos verdes sostienen un botón rosa que no sirve para abrochar."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy verde y llevo una enorme flor abierta en la espalda."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi flor capta el sol mientras camino a cuatro patas bajo mis grandes hojas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parece que llevo una sombrilla de pétalos, pero la uso para recoger luz."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una lagartija pequeña con una llama en la punta de la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "No tengo alas. Si quieres saber cómo me siento, mira el fuego que llevo detrás."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi ánimo se puede leer en una lucecita que siempre va un paso detrás de mí."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo garras afiladas, piel roja y una cola que acaba en fuego."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me ha crecido una punta en la cabeza, pero aún no tengo alas para elevar mi llama."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una punta arriba, unas cuchillas en los dedos y una antorcha detrás."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo dos alas, dos cuernos y una llama al final de la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Vuelo y lanzo fuego por la boca. También llevo una chispa siempre encendida detrás."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un dragón, pero mis dos tipos son el de la hoguera y el de las aves."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una tortuguita azul con la cola en espiral. Lanzo agua por la boca."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando me escondo, mi caparazón es mi casa. Cuando asomo, puedo hacer de fuente."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo un escudo a cuestas y dibujo la curva de un caracol con la cola."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una tortuga azul con orejas como alas y una cola esponjosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Llevo un caparazón duro y, detrás, algo tan suave a la vista como la espuma del mar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Dos alas junto a mi cara no me hacen volar. Llevo una nube detrás de mi escudo."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una gran tortuga azul con dos cañones de agua en el caparazón."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Por encima de mis hombros asoman dos tubos capaces de lanzar potentes chorros."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi fortaleza camina y, por dos ventanas de metal, puede hacer llover."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una oruga verde. Mi antena roja tiene forma de Y."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Como hojas y suelto un hilo de seda. Sobre la cabeza llevo una horquilla roja."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una letra roja en la frente y fabrico hilo sin usar una rueca."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un capullo verde y curvado. Me quedo casi quieto mientras cambio por dentro."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo endurecer mi cubierta verde aunque apenas consiga moverme."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi casa parece una hoja doblada. Por fuera se vuelve más dura y por dentro todo cambia."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una mariposa de ojos rojos y alas blancas con bordes oscuros."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Voy de flor en flor buscando néctar con dos pares de alas claras."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Abro en el aire dos abanicos de borde oscuro y busco el tesoro dulce de las flores."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una oruga marrón con una nariz rosa y un aguijón en la cabeza."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Avanzo entre las hojas con una punta delante y otra al final de mi cuerpo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi nariz parece un botón rosado. Por encima de ella llevo una aguja y detrás, otra punta."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un capullo amarillo que cuelga de las ramas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Espero casi sin moverme dentro de una cubierta amarilla. Soy de tipo bicho y veneno."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "De una rama cuelga una bolsita dorada. Nadie la abre, pero dentro estoy cambiando."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco una abeja de rayas negras y amarillas con tres aguijones."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Al volar llevo dos aguijones delante y uno en la parte de atrás."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis rayas avisan. Si cuentas mis lanzas, verás dos que van de frente y una que queda atrás."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pajarito marrón con una cresta corta. Mis alas levantan arena."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Si necesito escapar, bato las alas cerca del suelo y me oculto en una nube de polvo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi pequeño copete se pierde de vista cuando hago una nube sin una sola gota de agua."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave de cresta rojiza y cola de plumas rojas y amarillas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Desde el aire vigilo mi territorio. Sobre la cabeza llevo un largo mechón rojo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Patrullo desde el cielo. Los dos colores de mi cola parecen los de una hoguera."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Vuelo muy rápido y mi larga cresta roja y amarilla casi me llega a la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi melena de plumas de dos colores ondea cuando cruzo el cielo a gran velocidad."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una cinta de dos colores que empieza en la frente y casi alcanza mi timón de plumas."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ratón morado con grandes dientes y una larga cola rizada."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Para que mis dientes no crezcan demasiado, paso mucho tiempo royendo. Mi pelo es morado."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo un rizo detrás y dos herramientas delante que tengo que gastar a mordiscos."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un roedor marrón de bigotes largos y enormes dientes delanteros."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Sé nadar y tengo una cola larga sin pelo. Mis grandes incisivos se ven enseguida."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi cola parece una cuerda sin pelusa. Me guían largos bigotes y llevo dos cinceles en la boca."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pajarito de alas rojizas y pico corto que termina en gancho."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Basta mi fuerte grito para avisar a toda la bandada. Mira mis alitas rojizas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo un pequeño gancho en la cara y una alarma en la garganta que entienden mis compañeros."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo una cresta roja, un cuello largo y un pico muy largo y fino."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo pasar todo un día en el aire. Mi largo pico parece una aguja."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una corona roja y una lanza delante. Puedo cruzar el cielo de sol a sol."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una serpiente morada con un cascabel amarillo en la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Para dormir me enrosco como un ovillo. Mi cola lleva algo que suena."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Avanzo sin patas y llevo la música en el extremo opuesto a la cabeza."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una cobra morada. Al ensanchar el cuello muestro un dibujo que parece una cara."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me deslizo por el suelo y despliego un dibujo para asustar a quien me mira."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cuando abro mi abanico, parece que tengo dos caras. Solo una de ellas puede morder."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy amarillo, tengo mejillas rojas y mi cola parece un rayo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Guardo electricidad en los mofletes. Las puntas de mis largas orejas son negras."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis dos pilas rojas van a los lados de la nariz y dibujo una tormenta con la cola."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Mis mejillas son amarillas y mi larga cola acaba en un rayo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando me sobra electricidad, apoyo en el suelo la punta de mi cola para descargarla."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo detrás un cable fino que termina en un relámpago y me conecta con la tierra."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo la piel amarilla como un muro de ladrillos. Para protegerme me hago una bola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cavo en tierra seca y, si hay peligro, escondo mis patas al enrollarme."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi abrigo parece hecho de ladrillos, pero se dobla hasta formar una pelota."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo largas garras curvas y el lomo cubierto de púas marrones."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando me enrollo, mis espinas apuntan en todas direcciones. También sé cavar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Dos herramientas curvas me abren túneles. Al hacerme una bola, me vuelvo un erizo."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy pequeña y azul, con grandes orejas, manchas oscuras y un cuernito en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo cuatro patas y soy la hembra de una pareja de colores. Mi compañero es morado."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo dos grandes antenas para oír y una punta diminuta entre ellas. Mi piel azul tiene lunares."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul, tengo cuatro patas y grandes orejas. Ya no tengo cuerno en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando descanso recojo las púas de mi lomo azul para que no pinchen."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Conservo las agujas de la espalda, pero perdí la de la frente. Aún camino a cuatro patas."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy grande y azul. Camino a dos patas y protejo a mis crías con mi armadura."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Un cuerno corto asoma en mi frente. Mi piel azul está cubierta de placas resistentes."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Soy una madre con escudo de pies a cabeza. Mis dos tipos son veneno y tierra."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy pequeño y morado. Tengo orejas enormes y un cuerno venenoso en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Giro mis grandes orejas para escuchar. Soy el macho de una pareja y ella es azul."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Sobre cuatro patitas llevo dos radares móviles y una pequeña punta venenosa. Mi piel es morada."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy morado, tengo cuatro patas, púas en el lomo y un cuerno que perfora rocas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Aunque aún camino a cuatro patas, ya puedo abrir agujeros en la piedra con la frente."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Con muchas puntas en la espalda y un taladro en la cabeza, avanzo sobre cuatro patas."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy grande y morado. Tengo un gran cuerno, dos patas fuertes y una cola gruesa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Camino erguido y mi cola tiene tanta fuerza como para derribar lo que encuentra."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Delante llevo una lanza y detrás una maza. Mi armadura morada se sostiene sobre dos patas."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un hada pequeña y rosa con un rizo en la frente. Bailo bajo la luna llena."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis alitas y mi copete rizado se mueven al bailar con mi grupo a la luz de la luna."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cuando el cielo enciende su farol redondo, las de mi grupo salimos a bailar con nuestras alitas."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un hada rosa de grandes orejas con puntas oscuras. Oigo caer una aguja."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "En mi espalda llevo alas y en mi cabeza dos orejas capaces de captar el ruido más leve."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Aunque mis alas llaman la atención, mi mejor truco es escuchar una aguja al tocar el suelo."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un zorrito de fuego con seis colas rizadas y un flequillo lleno de rizos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Llevo rizos sobre la frente y, detrás, media docena de colas de color rojizo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si juntas mis colas de dos en dos, formas tres parejas. Otro puñado de rizos me adorna la frente."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un zorro de pelo dorado claro y tengo nueve colas largas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Dicen que puedo vivir mil años. Detrás de mí se abre un abanico de colas doradas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Me falta una cola para llegar a diez. Según la leyenda, mi vida puede durar diez siglos."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola rosa con un rizo en la frente. ¡Mi canción te hace dormir!"
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "En cuanto empiezo a cantar, los párpados de mi público se vuelven pesados. Soy redondo y rosa."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una nota enroscada sobre la frente. Al final de mi concierto solo se oyen ronquidos."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy rosa con la barriga blanca, tengo largas orejas de conejo y puedo inflarme."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi pelo es muy fino. Si tomo mucho aire, mi cuerpo crece como un globo con orejas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un peluche de largas orejas, pero basta una gran bocanada para cambiar mi tamaño."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un murciélago sin ojos. Para volar a oscuras me guío por el eco."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Lanzo sonidos en la cueva y escucho cómo vuelven. Así sé dónde mover las alas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "No tengo ojos ni necesito linterna. Las paredes me contestan y así encuentro mi camino por el aire."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un murciélago de boca enorme y cuatro colmillos. ¡Casi nunca cierro la boca!"
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Entre mis grandes alas asoman dos ojos pequeños y una boca que ocupa casi toda mi cara."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Vuelo con una puerta abierta de par en par. Dos puntas bajan del techo y otras dos suben del suelo."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bolita azul con dos pies y un montón de hojas verdes en la cabeza."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "De día me entierro y solo se ven mis hojas. Cuando cae la noche salgo a caminar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si encuentras un manojo de hojas que cambia de sitio mientras duermes, fíjate si tiene pies."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Llevo una flor de olor muy fuerte en la cabeza y una gota de néctar en la boca."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis ojos están entrecerrados. Antes de verme, tu nariz ya nota el olor de mi flor."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parece que me duermo y se me cae la baba, pero esa gota es néctar y mi sombrero huele fatal."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Mis enormes pétalos rojos con puntos blancos casi tapan todo mi cuerpo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Al caminar llevo encima una flor gigante que esparce polen."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi sombrilla roja de lunares blancos suelta un polvo fino que viene de las flores."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un bichito con pinzas y dos hongos pequeños en la espalda."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Excavo en busca de raíces y llevo a cuestas un par de setas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Bajo tierra busco mi comida mientras en mi lomo crecen dos sombreritos."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo grandes pinzas y un solo hongo rojo enorme me cubre el lomo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Bajo una seta gigante de manchas claras asoman mis ojos blancos y mis pinzas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi sombrero de lunares ha crecido tanto que apenas se ve al bicho que lo lleva."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola de pelo morado con dos antenas blancas y enormes ojos rojos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis ojos funcionan como radares. Por encima de mi pelo violeta asoman dos antenas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Entre tanto pelo se ven dos grandes ventanas rojas que detectan hasta los movimientos pequeños."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una polilla de grandes alas lilas. Por la noche me atrae la luz."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando vuelo hacia una lámpara, mis alas dejan caer escamas muy pequeñas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Busco un punto brillante en la oscuridad. A cada aleteo suelto un poquito de polvo."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pequeño topo marrón. De la tierra asoman mi cabeza y mi nariz rosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Excavo túneles sin que nadie me vea los pies. Mi nariz parece un botón rosado."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "El suelo me sirve de abrigo hasta el cuello. Solo se ve una cabecita con un botón de color rosa."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Somos tres cabezas marrones con narices rosadas que asomamos juntas del suelo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Trabajamos en equipo bajo tierra. Si cuentas nuestras narices, llegarás a tres."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Para vernos a los tres basta mirar un solo agujero. Nuestra obra queda escondida bajo tus pies."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un gato de largos bigotes con una moneda dorada en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me encantan los objetos brillantes y llevo uno de forma ovalada entre las orejas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo bigotes y llevo mis ahorros a la vista, justo por encima de los ojos."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un felino elegante de pelo claro con una joya roja en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Camino a cuatro patas, llevo la cola curvada y luzco una piedra roja sobre los ojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis bigotes son largos, mi cola dibuja un gancho y mi frente parece la de un gato con rubí."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pato amarillo y me sujeto la cabeza con las dos patas porque me duele."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Sobre el pico llevo dos ojos despistados. Solo tres pelos negros adornan mi cabeza dolorida."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo un pico ancho y tan solo tres pelos. Me llevo las manos a la cabeza, pero no es por sorpresa."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pato azul que nada muy rápido y lleva una gema roja en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Entre los dedos tengo una membrana que me ayuda a nadar. Una piedra roja adorna mi cara azul."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo un rubí sobre el pico y uso las manos como remos para cruzar el agua a gran velocidad."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco un monito peludo con nariz de cerdito y una cola larga y curva."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me enfado enseguida. Tengo hocico redondo, mucho pelo y una cola que se enrosca."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Del cerdito parece que tomé la nariz y del mono la cola. ¡La paciencia no me la prestó ninguno!"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un mono sin cola con nariz de cerdito y puños como guantes. ¡Me enfado muy rápido!"
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo aros negros en muñecas y tobillos. Si buscas mi cola, no la encontrarás."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo cuatro pulseras oscuras, dos arriba y dos abajo. Mi hocico redondo se arruga de rabia."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un cachorro anaranjado de rayas negras y pecho esponjoso. Soy de tipo fuego."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Con mi gran olfato sigo pistas. Tengo rayas de tigre, pero soy un perrito muy leal."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi nariz lee caminos invisibles. Bajo la barbilla llevo un pañuelo de pelo claro y suave."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un perro enorme con rayas negras, melena clara y una gran cola esponjosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo recorrer largas distancias a toda velocidad. El viento agita mi abundante melena."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo rayas de tigre, melena de león y patas de gran corredor, pero pertenezco a la familia de los perros."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un renacuajo azul con una espiral negra en la barriga y una cola casi transparente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo dos patitas y todavía no tengo brazos. Llevo un remolino dibujado en el vientre."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Delante llevo una rueda que no gira y detrás una cola que deja pasar la luz."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul y tengo una espiral negra en la barriga. Mis manos parecen guantes blancos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Ya me salieron brazos y perdí la cola. Aún llevo en el vientre el remolino de cuando era más pequeño."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi remolino viaja conmigo incluso en tierra firme. Tengo guantes, pero mi único tipo es agua."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un nadador musculoso de puños blancos y tengo una espiral negra en la barriga."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi mirada es seria y mis brazos son fuertes. Puedo nadar y también soy de tipo lucha."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis guantes sirven para pelear y para nadar. El único remolino que siempre me acompaña está en mi piel."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Duermo unas dieciocho horas al día y puedo teletransportarme sin despertar."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo orejas puntiagudas. Aunque me veas dormido, puedo desaparecer en un instante."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Paso tres cuartas partes del día soñando y puedo cambiar de lugar sin dar un paso."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Llevo una cuchara en la mano y una estrella roja en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo grandes poderes mentales, una cola larga y un solo cubierto en la mano."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "No voy a comer, pero llevo una cuchara. Mi estrella no está en el cielo, sino sobre mis ojos."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Sostengo dos cucharas, una en cada mano, y tengo bigotes larguísimos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi gran inteligencia es tan famosa como mis bigotes. Uso dos cucharas y no tengo cola."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si cada mano pusiera su cubierto en la mesa, dos personas podrían tomar sopa. Mi fuerza está en la mente."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pequeño atleta gris con tres crestas en la cabeza. Entreno levantando rocas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Para hacerme más fuerte uso piedras como pesas. Aún tengo una cola corta."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi gimnasio está en la montaña. Tengo tres peines sobre la frente y un rabito detrás."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy muy musculoso, tengo dos brazos con marcas rojas y llevo un cinturón."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cinturón sirve para controlar mi fuerza. Mira las rayas rojas de mis dos brazos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi cinturón controla algo más que mi cintura. Sin él me costaría medir la fuerza de mis dos puños."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo cuatro brazos musculosos y un cinturón dorado. Lanzo golpes rapidísimos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo levantar dos pares de puños a la vez. Mi cinturón brilla como el oro."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Para ponerme guantes necesito el doble de pares que tú. Cuando golpeo, cuesta contar mis puños."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Mi cabeza es una flor amarilla con boca rosa. Mis brazos son hojas y mis pies, raíces."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Camino sobre raíces y balanceo mi cabeza de campana sobre un tallo muy delgado."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi campana no suena. Se sostiene sobre un hilo verde con una hoja a cada lado."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una planta amarilla con la boca rosa muy abierta. Me cuelgo de las ramas con un gancho."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo dos hojas a los lados y un tallo curvado arriba que me sirve para colgarme."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco una campana amarilla que cuelga de un árbol. Lo que ves abierto abajo es mi boca."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una planta en forma de jarra. Tengo dos colmillos y una hoja que me sirve de tapa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi boca mira hacia arriba. Atraigo a los insectos con un aroma dulce y los atrapo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi perfume invita a entrar, pero bajo la tapa verde de mi jarra se esconden dos dientes."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una medusa azul con dos tentáculos largos y dos manchas rojas en la cabeza."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Floto en el mar. Dos marcas rojas brillan arriba y dos largos tentáculos cuelgan abajo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo dos luces rojas sobre una campana azul que viaja por el mar arrastrando dos cintas."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una gran medusa con dos esferas rojas y hasta ochenta tentáculos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo alargar decenas de tentáculos bajo el mar. En la cabeza llevo dos grandes bultos rojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Entre las olas despliego una red de hasta ochenta hilos. Todos forman parte de mí."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco una piedra redonda con dos brazos fuertes y ninguna pierna."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Entre las rocas de la montaña paso inadvertido hasta que levanto los puños."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En el camino hay una piedra capaz de saludarte con ambas manos, pero jamás de darte una patada."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una roca viviente con cuatro brazos y dos piernas. Bajo rodando por la montaña."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo el doble de brazos que de piernas, pero cuesta abajo prefiero rodar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Para bajar la ladera me convierto en pelota de piedra y dejo descansar mis cuatro manos."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "De mi bola de placas de roca asoman una cabeza de reptil, dos brazos y dos piernas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cuerpo es redondo como una gran piedra. Cada cierto tiempo cambio mi coraza."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cambio de traje como una serpiente cambia de piel, pero el mío parece hecho de adoquines."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un poni con crines y cola de fuego. Todavía no tengo cuerno."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis cuatro cascos dan pequeños saltos mientras aprendo a correr con la melena encendida."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Sobre cuatro cascos llevo dos hogueras, una a lo largo del cuello y otra que me sigue detrás."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un caballo veloz de crines de fuego y tengo un cuerno en la frente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando galopo, las llamas de mi melena ondean detrás de mi único cuerno."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un unicornio. En lugar de peinarme con un cepillo, habría que peinar las llamas."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy rosa, camino muy despacio a cuatro patas y pesco con la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me quedo junto al agua sin ninguna prisa. Para pescar me basta con darle la espalda al río."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi caña de pescar siempre viene conmigo. Si algo pica, puedo tardar bastante en darme cuenta."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy rosa y camino a dos patas. Una concha gris con púas está agarrada a mi cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Antes pescaba con la cola. Ahora llevo detrás a quien mordió el anzuelo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Una casa con espinas se prendió de mi caña de pescar y acabé caminando sobre dos patas."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola de metal que flota. Tengo un solo ojo y un imán a cada lado."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "No tengo alas y aun así floto. Entre mis tornillos asoma un único ojo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis dos brazos en forma de herradura atraen el metal. Para ver me basta un ojo."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Somos tres bolas de metal unidas por magnetismo. Tenemos tres ojos y seis imanes."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cada uno de nosotros tiene un ojo y dos imanes. Flotamos siempre en un grupo de tres."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Nos mantiene juntos una fuerza invisible. Si cuentas nuestros imanes, verás el doble que si cuentas nuestros tres ojos."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pato con cejas en forma de V. Siempre llevo un puerro bajo el ala."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi pico no es lo único que llama la atención. Nunca suelto mi verdura larga y verde."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo bajo el ala un ingrediente para la sopa y encima del pico una letra del alfabeto."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave corredora con dos cabezas, dos cuellos largos y solo dos patas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "No se me ven las alas. Mis dos cabezas viajan juntas cada vez que echo a correr."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo tantos picos como patas, pero cuando corro solo dejo las huellas de un ave."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave de tres cabezas y corro muy rápido con mis dos patas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cola tiene tres grupos de plumas rosadas. Si miras hacia mis cuellos, verás otros tantos picos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cuando corro, mis picos ganan la cuenta a mis patas por uno. Mi cola lleva un toque rosa."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy blanco, nado con aletas y suelo sacar la lengua. Rompo el hielo con mi cuerno."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Por encima de mi lengua juguetona asoma una punta corta que me abre paso en el hielo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo un pequeño rompehielos en la frente. Bajo él asoma una lengua rosada entre dos colmillos."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy blanco y liso, tengo un cuerno y nado en aguas heladas con mi cola de sirena."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis aletas me guían entre el hielo. Sobre mi cabeza blanca asoma un cuerno corto."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Del color de la nieve, cruzo el mar helado con una corona de una sola punta y cola de sirena."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un montoncito de lodo morado con dos brazos, ojos grandes y la boca abierta."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando paso dejo un rastro de barro. Del montón violeta salen mis dos manos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parece que se derramó pintura morada, hasta que el charco abre la boca y levanta los brazos."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una gran masa de lodo morado. Tengo una boca enorme y huelo muy fuerte."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis brazos gruesos se confunden con el resto de mi cuerpo de barro. Mi olor me delata."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tu nariz puede descubrirme antes que tus ojos. Soy la forma final de un pequeño charco violeta."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Vivo dentro de una concha morada de dos piezas y siempre saco una lengua larga y rosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Nado hacia atrás y, aunque junte las dos mitades de mi concha, mi lengua queda fuera."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi casa tiene dos puertas. Viajo marcha atrás y entre ellas asoma algo parecido a un chicle rosa."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo una doble concha con púas y un largo cuerno. Dentro sonríe una cara oscura."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Vivo en el mar entre dos capas de protección. Soy de tipo agua y hielo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Entre tantas puntas hay una que sobresale de todas las demás. Tras dos puertas escondo una sonrisa."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola oscura rodeada de gas morado. Floto y tengo dos colmillos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo ojos grandes y dientes puntiagudos. Una ráfaga de viento puede dispersar mi cuerpo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco una nube redonda con colmillos. Mi gran enemigo es una corriente de aire."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un fantasma morado con dos manos que flotan separadas de mi cuerpo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Tengo una lengua larguísima y puedo mover mis manos sin que se vean brazos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si te saludo, busca el hueco entre mi mano y mi cara. ¡Por ahí podría pasar mi larga lengua!"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un fantasma morado de ojos rojos y una enorme sonrisa de dientes blancos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me escondo en las sombras. Mis orejas puntiagudas y mi sonrisa pueden delatarme."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "A veces tu sombra luce dos ojos rojos y una fila de perlas blancas. ¿Adivinas quién se oculta en ella?"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una serpiente gigante hecha de grandes rocas grises. Excavo túneles."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Una punta de piedra corona mi cabeza. Detrás de mí se mueve una larga cadena de rocas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un tren sin ruedas de casi nueve metros. Yo mismo abro los túneles por donde paso."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo una trompa corta y me alimento de sueños. Soy amarillo arriba y marrón abajo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando duermes, tu imaginación me prepara la cena. Mi nariz parece una pequeña trompa."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "No busques mi comida en la cocina. La encuentro cuando cierras los ojos y sueñas. Visto dos colores."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy amarillo, tengo pelo blanco alrededor del cuello y uso un péndulo para dar sueño."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Balanceo un objeto de un lado a otro hasta que tus párpados se cierran. Llevo un collar de pelo blanco."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un relojero de amarillo, pero mi péndulo no marca la hora. Marca el comienzo de la siesta."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un cangrejo pequeño de dos pinzas casi iguales. Hago burbujas por la boca."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "En la orilla me verás soltar espuma y levantar un par de pinzas del mismo tamaño."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo dos tenazas gemelas y fabrico pompas junto al agua sin usar jabón."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un cangrejo con una pinza enorme y otra mucho más pequeña."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Sobre mi cabeza hay puntas como las de una corona. Una de mis tenazas pesa muchísimo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi corona no es de oro. Si pusieras mis dos pinzas en una balanza, un lado bajaría enseguida."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola eléctrica de color rojo arriba y blanco abajo. Tengo cara de enfado."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis ojos miran desde la mitad roja. No se me ve la boca, pero estoy lleno de electricidad."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco una pelota que guarda una tormenta. Mi techo es rojo y mi suelo es blanco."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una bola de gran sonrisa, blanca arriba y roja abajo. ¡Estoy llena de electricidad!"
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Ruedo guardando energía. Si miras la mitad blanca de mi cuerpo, verás mis ojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una sonrisa de oreja a oreja aunque no tenga orejas. Mi pelota eléctrica tiene el rojo abajo."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parecemos seis huevos rosados con grietas. Nos comunicamos con la mente."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Somos media docena de caritas que se entienden sin hablar. Algunas cáscaras están rotas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En una huevera de seis huecos cabríamos justo. Para ponernos de acuerdo nos basta con pensar."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco una palmera que camina. Tengo tres caras de coco bajo mis hojas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Dos patas gruesas sostienen mi tronco y tres caras saludan desde lo alto."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En vez de raíces tengo pies. Mis tres cocos pueden mirarte y dar un paseo contigo."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy pequeño y solitario. Llevo un cráneo como casco y un hueso en la mano."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando miro la luna recuerdo a mi madre. Casi nunca se ve la cara que escondo bajo mi casco."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "La luna me trae recuerdos de mamá. El material de mi bastón es el mismo que el de mi casco."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Mi cabeza está cubierta de hueso. Lanzo otro hueso que vuelve como un bumerán."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi bastón sale volando, da la vuelta y regresa a mi mano. Llevo un casco muy duro."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Lo que lanzo sabe volver sin tener alas ni patas. Está hecho del mismo material que protege mi cabeza."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un luchador de piernas elásticas y doy patadas muy largas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis piernas parecen muelles con anillos. Apenas se distingue mi cuello."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi rival cree que está lejos, pero al estirar los resortes que tengo bajo el cuerpo puedo alcanzarlo con el pie."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un boxeador con dos guantes rojos y una túnica violeta."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis puños se mueven tan deprisa que apenas se ven los guantes rojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "No necesito correr para demostrar mi velocidad. Mis dos manos vestidas de rojo lo hacen por mí."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy rosa, tengo rayas en la barriga y mi lengua es más larga que mi cuerpo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo recoger cosas sin usar las manos. Me basta con sacar mi larguísima lengua."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Guardo en la boca una herramienta que, estirada, mide más que yo. Mi barriga tiene franjas."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un globo morado lleno de gas. Llevo una calavera y dos huesos cruzados."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Floto sin alas y guardo gas venenoso. Tengo dibujada una señal de peligro."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un globo con el dibujo de una bandera pirata. Lo que llevo dentro no es aire limpio."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Floto con dos cabezas moradas de distinto tamaño que intercambian gas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Una de mis cabezas es grande y la otra pequeña. Entre ambas circula gas venenoso."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parecemos dos globos desiguales unidos por un tubo. Lo que sale de uno entra en el otro."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco un rinoceronte gris. Corro a cuatro patas con el cuerno por delante."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi lomo está cubierto de placas duras. Cuando echo a correr sigo en línea recta."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Con cuatro patas, armadura de piedra y una punta en la nariz, se me da mejor avanzar que tomar curvas."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un rinoceronte gris que camina sobre dos patas. Mi cuerno gira como un taladro."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo perforar rocas con la nariz y mantenerme de pie sobre mis dos patas traseras."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Para abrir un túnel no necesito llevar herramientas en las manos. La que gira está en mi cara."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy rosa y redonda. Llevo un huevo blanco en la bolsa de mi barriga."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Si alguien necesita recuperar fuerzas, comparto el huevo que guardo junto al vientre."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi delantal rosa tiene un solo bolsillo. En él guardo un regalo blanco de cáscara frágil."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un enredo de lianas azules. Solo asoman mis ojos y dos pies rojos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Las enredaderas que me cubren vuelven a crecer si las pierdo. Camino con dos zapatitos rojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un ovillo azul con ojos. Aunque pierda algunos hilos, puedo volver a fabricarlos."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una madre grande de cola gruesa. Llevo a mi cría en una bolsa de la barriga."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi pequeña viaja conmigo, bien protegida. A veces asoma la cabeza desde mi bolsa."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cuando paseo puedes contar dos caras, pero solo mis pies tocan el suelo. Mi pasajera viaja en mi vientre."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un caballito de mar azul con la cola en espiral. Lanzo tinta por el hocico."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi boca parece un tubito que pinta el agua de tinta. Mi cola acaba en un rizo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo nombre de animal de carreras, pero vivo en el mar y llevo un tintero en el hocico."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un caballito de mar azul con aletas espinosas y cola enrollada."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi hocico es largo y mis aletas ásperas esconden púas venenosas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En el mar llevo un resorte por cola, un tubo por nariz y agujas en las aletas."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pez blanco con manchas rojas y un cuerno en la frente. Mis aletas parecen un vestido."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando nado, mis aletas se abren como una falda blanca y roja. Llevo una sola punta en la cabeza."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Bailo bajo el agua con un vestido de aletas y en la frente llevo el adorno de un unicornio."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pez anaranjado con manchas negras. Perforo rocas con mi cuerno."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Para dejar mis huevos a salvo abro un hueco en la piedra con la punta de mi frente."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi taladro trabaja bajo el agua. Con él preparo una cuna de piedra para mis huevos."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una estrella de mar marrón con cinco puntas y una joya roja en el centro."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Si pierdo una de mis cinco puntas, me vuelve a crecer. Una gema roja brilla en el medio."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo tantos brazos como dedos en una mano. Puedo recuperar uno perdido sin soltar mi tesoro rojo."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco dos estrellas violetas juntas. Tengo diez puntas y una joya en el centro."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi gema brilla con muchos colores. A su alrededor hay dos estrellas de cinco brazos cada una."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo tantos rayos como dedos hay en tus dos manos. En el centro guardo un pequeño arcoíris."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un mimo de grandes manos. Con mis gestos levanto paredes invisibles."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Las puntas de mis dedos son redondas. Si finjo tocar una pared, ¡puedes chocar con ella!"
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Trabajo en silencio y sin ladrillos. Mis manos construyen barreras que se sienten, aunque nadie las vea."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una mantis verde con alas y dos grandes guadañas en vez de manos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me escondo entre la hierba gracias a mi color. Mis brazos son dos hojas afiladas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Entre las hojas del campo disimulo las dos que llevo por brazos. Las mías sirven para cortar."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Llevo vestido rojo, tengo una larga melena rubia y me comunico bailando."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis labios son grandes, pero para hacerme entender muevo todo el cuerpo al ritmo de una danza."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Hablo con pasos de baile y mi vestido es rojo. Mis dos tipos tienen que ver con el frío y la mente."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy amarillo con rayas negras, tengo dos antenas y busco electricidad."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Si ves dos antenas y una espalda a rayas junto a una central eléctrica, puede que sea yo."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "En mi traje amarillo hay marcas oscuras como relámpagos. Busco la energía que enciende tu casa."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo pico de pato, la cola en llamas y vivo en volcanes. ¡Escupo fuego!"
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Sobre mi pico hay dos bultos redondos. Tanto mi boca como mi cola pueden mostrar llamas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Por mi pico me buscarías en una laguna, pero prefiero vivir donde la montaña escupe fuego."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un escarabajo marrón. Mis dos grandes cuernos con espinas se cierran como una pinza."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Sobre mi cuerpo marrón llevo una enorme tenaza que se cierra justo encima de mis ojos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi herramienta tiene dos mitades llenas de dientes. La llevo sobre la frente, no en la boca."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un toro marrón con melena oscura, dos cuernos y tres colas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Antes de embestir me doy golpecitos en el cuerpo con mis tres colas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Detrás llevo un látigo más que cuernos delante. Los uso para animarme antes de salir corriendo."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un pez rojo que chapotea y da grandes saltos. Mis aletas parecen coronas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Al principio solo sé salpicar. A veces mis escamas rojas brillan muy por encima del agua."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una corona sin ser rey. Mi primer movimiento levanta muchas gotas y hace muy poco más."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy enorme y azul, parezco una serpiente de agua con bigotes y tengo una boca inmensa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Antes era un pececito que apenas chapoteaba. Ahora mi cuerpo azul mide más de seis metros."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Pasé de dar saltitos con escamas rojas a surcar el agua vestido de azul. Mis tipos son agua y volador."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul, tengo el cuello largo y llevo pasajeros sobre mi caparazón gris por el mar."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mientras cruzo el océano con viajeros a cuestas, a veces me pongo a cantar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Soy un barco que canta. Mi cubierta es gris, mi cuello es largo y no necesito remos."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Parezco una masa blandita con ojos de puntito. Puedo copiar la forma de otras criaturas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cuerpo se estira como plastilina. Si te imito, hasta mi cara cambia para parecerse a la tuya."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Hago el trabajo de un espejo sin usar cristal. Cuando dejo de imitarte, mis ojos vuelven a ser dos puntos."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy pequeño y marrón, con largas orejas y cuello esponjoso. Puedo evolucionar de muchas formas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mira la punta clara de mi cola y mi collar de pelo. Mi futuro tiene muchos caminos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Agua, fuego y electricidad son solo tres de mis posibles destinos. Por ahora llevo un abrigo marrón."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul, camino a cuatro patas y tengo cola de pez y un collar de aletas blancas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Una piedra agua me dio mi forma. Cuando me sumerjo, cuesta distinguirme del agua."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis cuatro huellas terminan en la orilla. Más allá, mi cuerpo se confunde con el agua y me impulsa una cola de pez."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Mi pelo amarillo está lleno de puntas. Tengo un collar blanco y guardo electricidad."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Una piedra trueno me dio esta forma de cuatro patas y pelaje erizado."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Parezco un relámpago con patas. Mi bufanda es blanca y cada pelo amarillo parece una aguja."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo pelaje anaranjado, una gran cola esponjosa y un collar de pelo claro. Guardo mucho calor."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Una piedra fuego me dio esta forma. Mi cola parece una nube y mi cuerpo almacena calor."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Bajo mi abrigo naranja llevo una estufa. De mis parientes, soy el que cambió gracias a la piedra de las llamas."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una criatura virtual de piezas geométricas rosas y azules. Me crearon con una computadora."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Nací de un programa. Mi cabeza y mi cuerpo tienen caras planas y viajo por el mundo digital."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis primeras huellas fueron líneas de código. Mis curvas parecen hechas con una regla."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Salí de un fósil. Tengo diez tentáculos azules y una concha en espiral sin púas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Soy una pequeña criatura marina de tiempos antiguos. Asomo diez brazos bajo mi casa enroscada."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi techo dibuja un remolino de piedra sin espinas. Debajo se mueven tantos tentáculos como dedos tienes en las manos."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una antigua criatura marina con tentáculos, un pico y una concha en espiral cubierta de púas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Bajo mi concha de caracol con espinas asoma un pico rodeado de tentáculos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Tengo pico sin plumas y una casa que da vueltas sin moverse. En el tejado me han crecido espinas."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo un caparazón marrón redondeado y cuatro ojos. Dos de ellos son rojos y están debajo."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Soy una criatura de tiempos remotos. Puedo mirar por encima y por debajo de mi coraza."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si solo me miras desde arriba, contarás la mitad de mis cuatro ojos. Los rojos quedan ocultos."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una criatura prehistórica con la cabeza ancha y dos guadañas en lugar de manos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Camino sobre dos piernas y también sé nadar. Mis brazos acaban en dos hojas afiladas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi cabeza parece un escudo y mis manos, dos hoces. Regresé de un pasado escondido en la piedra."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un reptil volador de otra época. Me recuperaron de un trozo de ámbar."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mis alas son de membrana, tengo dientes afilados y mi cola termina en una punta de flecha."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Un recuerdo mío quedó en resina dorada. Hoy vuelvo a cruzar el cielo con una flecha detrás."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy enorme, como muchísimo y me duermo en medio del camino. Una flauta puede despertarme."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Después de llenar mi gran barriga clara, elijo para dormir justo el lugar por donde quieres pasar."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si un muro que respira te corta el paso, guarda las herramientas. Prueba a tocar una melodía."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave legendaria azul con una cola larguísima. Al batir las alas hago caer nieve."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cola parece una cinta azul que ondea en el cielo. Mis alas enfrían el aire."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo el invierno entre las plumas. Cuando agito las alas, mi larga cinta azul baila entre copos."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave legendaria amarilla y negra. Mis alas puntiagudas parecen rayos."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando hay tormenta, busca un pico largo y dos alas de bordes en zigzag entre los relámpagos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Si un relámpago amarillo tuviera plumas negras y un pico largo, se parecería mucho a mí."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un ave legendaria dorada con llamas en la cresta, en las alas y en la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Cuando vuelo, los bordes de mis alas parecen arder. También llevo una antorcha sobre el pico."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Dibujo una hoguera en el cielo. El fuego me sirve de corona y deja una estela tras mi cola."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un dragón azul de cuerpo largo y vientre blanco. Tengo dos aletitas blancas junto a la cara."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Me deslizo como una serpiente y cambio de piel al crecer. A los lados de la cabeza llevo aletas claras."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi traje azul y blanco se me queda pequeño y lo dejo atrás. Soy un dragón sin patas ni cuerno."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un dragón azul y alargado con un cuerno en la frente y esferas en el cuello y la cola."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo cambiar el tiempo. Mi cuerpo serpentea y parece llevar un collar de piedras azules."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Llevo una punta en la frente y perlas azules en dos lugares. Hasta el cielo puede cambiar por mí."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy un dragón anaranjado con dos antenas y alas pequeñas. Rescato a personas perdidas en el mar."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi barriga es clara y mi cuerpo robusto. Aunque mis alas parezcan pequeñas, cruzo océanos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Cuando naufraga un barco, la ayuda puede llegar del cielo con dos antenas y un par de alas diminutas."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Me crearon en un laboratorio. Tengo una larga cola morada y enormes poderes mentales."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi cuerpo es claro y mi cola violeta. Soy una criatura legendaria nacida de experimentos genéticos."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mi historia empezó entre científicos. Mi mayor fuerza no está en los brazos ni en mi larga cola, sino en la mente."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "model": "ministral-8b-latest",
+      "date": "2026-12-28",
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy una criatura mítica pequeña y rosa. Floto en el aire con mi larga cola fina."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Puedo aprender muchísimos movimientos. Cuando floto, mi cola rosa dibuja curvas en el aire."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mido apenas cuarenta centímetros, pero mi cola parece un hilo interminable y mi lista de trucos también."
+        }
+      ]
+    }
+  ]
+}

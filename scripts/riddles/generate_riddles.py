@@ -11,7 +11,7 @@ from dotenv import dotenv_values
 
 ROOT = Path(__file__).resolve().parents[1]
 LEVELS = ("Fácil", "Intermedia", "Difícil")
-MODEL = "mistral-small-latest"
+MODEL = os.getenv("MISTRAL_MODEL", "ministral-8b-latest")
 
 
 def normalize(text: str) -> str:
@@ -45,6 +45,11 @@ def generate(facts: dict, key: str) -> dict:
     with urlopen(request, timeout=60) as response:
         payload = json.load(response)
     clues = json.loads(payload["choices"][0]["message"]["content"])["riddles"]
+    if isinstance(clues, list):
+        for clue, level in zip(clues, LEVELS):
+            if isinstance(clue, dict) and isinstance(clue.get("difficulty"), str):
+                if normalize(clue["difficulty"]) == normalize(level):
+                    clue["difficulty"] = level
     validate(facts["name"], clues)
     return dict(id=facts["id"], model=payload["model"], date=date.today().isoformat(),
                 reviewed=False, riddles=clues)
@@ -105,7 +110,7 @@ def run(action: str, root: Path, limit: int = 151) -> None:
             approved.append({k: draft[k] for k in ("id", "model", "date", "riddles")})
 
     print(f"Fichas revisadas {reviewed}/151 | Fichas listas para generar {len(pending)} "
-          f"| Pistas aprobadas {3 * len(approved)}/453")
+          f"| Pistas revisadas {3 * len(approved)}/453")
     if action == "estado":
         return
     if action == "exportar":
@@ -114,7 +119,14 @@ def run(action: str, root: Path, limit: int = 151) -> None:
         texts = {normalize(c["text"]) for entry in approved for c in entry["riddles"]}
         if len(texts) != 453:
             raise ValueError("Hay pistas repetidas entre fichas")
-        save(root / "data/riddles.json", {"schemaVersion": 1, "entries": approved})
+        target = root / "data/riddles.json"
+        if target.exists():
+            previous = json.loads(target.read_text(encoding="utf-8"))
+            if previous["entries"] == approved:
+                print("El conjunto exportado está actualizado.")
+                return
+            raise ValueError("El conjunto cambió. Conserva la versión anterior antes de exportar otra.")
+        save(target, {"schemaVersion": 1, "entries": approved})
         print("Exportadas 453 pistas revisadas en scripts/data/riddles.json")
         return
     if action != "generar" or not 1 <= limit <= 151:
