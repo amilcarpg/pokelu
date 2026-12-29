@@ -1,4 +1,7 @@
 import { test, expect } from '@playwright/test'
+import { quietAudio } from './quiet-audio'
+
+test.beforeEach(async ({ page }) => { await quietAudio(page) })
 
 test('CP09 recarga y cuatro modos sin red, detección y reparación de caché', async ({page,context}) => {
   test.setTimeout(90000)

@@ -3,27 +3,38 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 
 export default defineConfig(({mode}) => {
   const local = mode === 'private-preview'
-  const voices = mode === 'voice-preview'
-  const outDir = voices ? '../scripts/tmp/voice-site/pokelu' : local ? '../scripts/tmp/site/pokelu' : 'dist'
+  const voicePreview = mode === 'voice-preview'
+  const namesDir = voicePreview ? '../scripts/tmp/voices/names' : 'src/assets/names'
+  const voices = voicePreview || existsSync(namesDir)
+  const outDir = voicePreview ? '../scripts/tmp/voice-site/pokelu' : local ? '../scripts/tmp/site/pokelu' : 'dist'
   const artDir = local ? '../scripts/tmp/local-art' : 'src/assets/pokemon'
   return {
   define: { __SAVED_NAME_AUDIO__: JSON.stringify(voices) },
-  build: { outDir, ...(voices ? { emptyOutDir: true } : {}) },
+  build: { outDir, ...(voicePreview ? { emptyOutDir: true } : {}) },
   base: '/pokelu/',
   plugins: [svelte(), {
     name: 'pokelu-local-art',
     apply: 'build',
     async generateBundle() {
       if (voices) {
-        const directory = '../scripts/tmp/voices/names'
+        const directory = namesDir
         const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'))
         if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.entries) || manifest.entries.length !== 151) {
           throw new Error('Faltan los 151 audios de nombres para la vista previa')
         }
+        const licensed = manifest.distributionAuthorized === true &&
+          typeof manifest.permissionReference === 'string' && !!manifest.permissionReference.trim()
+        const provisional = manifest.mvpUseApproved === true &&
+          typeof manifest.mvpUseReference === 'string' && !!manifest.mvpUseReference.trim()
+        if (!voicePreview && !licensed && !provisional) {
+          throw new Error('Falta autorización o aprobación provisional del MVP para publicar los audios')
+        }
+        this.emitFile({ type: 'asset', fileName: 'art/names/manifest.json', source: JSON.stringify(manifest) })
         for (let id = 1; id <= 151; id++) {
           const row = manifest.entries[id - 1]
           const file = String(id).padStart(3, '0') + '.wav'

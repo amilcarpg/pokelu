@@ -9,12 +9,19 @@
 
 Si existe una contradicción, no decidir silenciosamente: pedir aclaración o documentar la decisión propuesta antes de ampliar el alcance. La especificación vigente y las decisiones aprobadas del usuario prevalecen. El alcance V1 y objetivos numéricos han sido aprobados. Las condiciones de medición, permisos y evidencias de implementación todavía deben verificarse.
 
+## Estado actual: MVP con assets de prueba
+
+- Por decisión explícita del responsable, Poke Lu es un MVP y los assets actuales son de prueba. Está autorizado incorporar y publicar provisionalmente en GitHub Pages los recursos seleccionados por el usuario, incluidos los 151 audios de nombres ya generados con Microsoft Sabina.
+- Conservar origen, hashes y registro de esa aprobación provisional. No presentar los permisos definitivos o la pronunciación como verificados si siguen pendientes; una aprobación de prueba del responsable no constituye una licencia del proveedor.
+- La falta de una referencia definitiva de licencia no bloquea esta publicación de prueba aprobada. Antes de una entrega definitiva o comercial, revisar permisos y sustituir los recursos provisionales que corresponda.
+- Esta decisión no autoriza descargar recursos nuevos sin selección del usuario, divulgar secretos o datos personales, ampliar el alcance funcional ni omitir pruebas de integridad, accesibilidad y offline.
+
 ## Forma de trabajo
 
 - Implementar incrementos pequeños, vinculados a IDs RF/RNF/CP, con pruebas y verificación.
 - Antes de cambiar código, identificar requisito y criterio de aceptación. No añadir dependencias o funcionalidades sin justificar necesidad.
 - Preferir simplicidad, módulos pequeños, tipos explícitos y separación de lógica de juego e interfaz.
-- Mantener identidad Poke Lu (Kawaii pastel + minimalista infantil), diseño original, controles grandes, responsive y accesibilidad. No recrear interfaz ni assets de juegos existentes. Incorporar únicamente recursos autorizados; usar placeholders originales en desarrollo si los permisos están pendientes.
+- Mantener identidad Poke Lu (Kawaii pastel + minimalista infantil), diseño original, controles grandes, responsive y accesibilidad. No recrear interfaz ni assets de juegos existentes. Incorporar recursos con autorización documentada o con la aprobación provisional del MVP descrita arriba; conservar pendientes los permisos definitivos cuando corresponda.
 - No incluir ni exponer claves, tokens u otros secretos en frontend, archivos versionados o logs. No incluir integración LLM en el runtime V1. En V2 se decidirá la configuración de la API de Mistral desde FastAPI.
 - No registrar datos personales de menores ni introducir seguimiento, publicidad o compras.
 - Mantener los cuatro modos base offline después de verificar recursos. No consultar PokéAPI en ejecución.

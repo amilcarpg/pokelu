@@ -2,6 +2,8 @@
 
 Versión documental: 1.1 · 28/12/2026 · Decisiones de producto aprobadas
 
+Estado actual aprobado por el responsable: MVP con assets de prueba. Su publicación provisional, incluidos los audios de Sabina, se registra conforme a AGENTS.md; no implica aprobación definitiva de permisos o revisión auditiva.
+
 ## Propósito
 
 Crear una experiencia web interactiva de aprendizaje y entretenimiento para reconocer y descubrir las 151 especies originales de Pokémon (primera generación), con una interfaz visual, simple y adecuada para niños y adultos que juegan juntos. Nombre visual: **Poke Lu**; no implica afiliación oficial.

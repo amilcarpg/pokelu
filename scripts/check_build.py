@@ -4,7 +4,11 @@ from pathlib import Path
 DIST = Path(__file__).resolve().parents[1] / "frontend/dist"
 
 
-def check(directory: Path) -> int:
+def check(directory: Path, *, allow_private_audio: bool = False) -> int:
+    names = directory / 'art/names'
+    if names.exists():
+        from assets.validate_name_audio import validate as validate_names
+        validate_names(names, complete=True, distribution=not allow_private_audio)
     images = directory / "art/pokemon"
     if sorted(p.name for p in images.glob("*.webp")) != [f"{i:03}.webp" for i in range(1, 152)]:
         raise ValueError("Faltan imágenes del catálogo")

@@ -1,4 +1,7 @@
 import { expect, test } from '@playwright/test'
+import { quietAudio } from './quiet-audio'
+
+test.beforeEach(async ({ page }) => { await quietAudio(page) })
 
 test('CP12 muestra local con caché preparada', async ({page, browserName, browser}) => {
   test.skip(browserName !== 'chromium', 'Referencia local de escritorio')

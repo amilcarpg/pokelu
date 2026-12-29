@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 
-// These tests require playwright.voices.config.ts and the local-only voice build.
+// Run against the public build with imported names, or the local voice preview.
 
 test('V2-CP01 los nombres exportados se reproducen sin red en los cuatro modos', async ({ page, context }) => {
   test.setTimeout(90000)

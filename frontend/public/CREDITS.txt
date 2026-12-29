@@ -1,3 +1,6 @@
 Ilustraciones de Pokémon. © Nintendo / Creatures Inc. / GAME FREAK inc.
 Recursos proporcionados por el responsable de Poke Lu, quien declara disponer de autorización de distribución. Referencia documental adicional pendiente.
 Poke Lu es un proyecto independiente sin afiliación oficial.
+
+MVP con recursos de prueba. Audio de nombres generado localmente con Microsoft Sabina Desktop (es-MX), Windows System.Speech.
+Publicación provisional aprobada por el responsable del proyecto. Permisos definitivos y revisión auditiva completa pendientes; no se redistribuye el motor de voz de Windows.

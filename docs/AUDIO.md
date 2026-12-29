@@ -1,5 +1,37 @@
 # Audio de nombres — V2
 
+Estado vigente: MVP con assets de prueba, publicación provisional de los WAV aprobada por el responsable conforme a AGENTS.md. `mvpUseApproved` no equivale a licencia definitiva verificada. Los apartados de preparación anteriores se conservan como historial.
+
+## Entrega del MVP con voz uniforme
+
+Se incluyen los 151 WAV de Sabina en el repositorio y el build público. Se comprobó que todos conservan exactamente los bytes de los originales: 10.716.112 bytes, 242,84 segundos. No se regeneraron nombres ni pistas. La aprobación provisional está registrada en el manifiesto; `distributionAuthorized` sigue en `false` y la revisión auditiva completa permanece pendiente.
+
+Verificación real: `npm test` 12 aprobadas; Pytest de scripts 27 y de backend 2 aprobadas; `npm run build` correcto con catálogo y tipos validados; `npm run e2e` 49 aprobadas y 2 omitidas (rendimiento en Firefox y WebKit). La suite pública incluye ahora las seis pruebas de archivos guardados, con reproducción real offline en los cuatro modos, altavoz y errores controlados. Se silencian los elementos de audio de las pruebas sin modificar el volumen del sistema. Validación del paquete: 14.742.258 bytes, con 151 WAV y el manifiesto. Reimportar la colección idéntica no modifica los archivos. No se han añadido dependencias ni usado Mistral.
+
+## Publicación provisional de Sabina en Pages
+
+El responsable confirma que el proyecto es un MVP con assets de prueba y solicita que Pages use los WAV guardados. Los 151 archivos se importan sin regeneración a `frontend/src/assets/names/`; el build normal los incluye bajo `art/names/`. Todos los dispositivos reproducen los mismos archivos, con descarga progresiva, validación de caché y control de sonido.
+
+El manifiesto conserva `distributionAuthorized: false` y la revisión definitiva pendiente. La decisión del responsable se registra por separado con `mvpUseApproved: true` y `mvpUseReference` hacia la política aprobada en AGENTS.md. Esta aprobación provisional permite publicar los assets de prueba del MVP sin afirmar que exista una licencia verificada del proveedor. La pronunciación tampoco se marca como revisada automáticamente.
+
+Con la aprobación registrada, desde la raíz:
+
+```powershell
+python scripts/assets/import_name_audio.py scripts/tmp/voices/names
+Set-Location frontend
+npm run build
+npm run e2e
+python ../scripts/check_build.py
+```
+
+El importador comprueba la colección completa, conserva cada byte y hash, permite repetir una importación idéntica y rechaza reemplazar una colección distinta. El validador previo, Vite y la revisión del paquete público exigen autorización documentada o aprobación provisional del MVP con referencia. Las pruebas de lectura sirven tanto para voces del dispositivo como para archivos guardados; las pruebas de reproducción real se incluyen en la suite pública con el manifiesto importado.
+
+Referencia de investigación anterior: la respuesta de [Microsoft Q&A sobre TTS y uso comercial](https://learn.microsoft.com/en-us/answers/questions/3181452/microsoft-text-to-speech-and-commercial-use) está firmada por un asesor independiente; no se toma como una licencia específica de redistribución de Sabina. La publicación actual se registra como prueba del MVP aprobada por el responsable.
+
+Verificación de la preparación: Vitest 12 aprobadas, Pytest scripts 26 y backend 2 aprobadas; tras añadir la comprobación del paquete sin permiso se repitió `tests/test_name_audio.py` (4 aprobadas). Builds normal y de vista previa correctos. Playwright general 43 aprobadas y 2 omitidas; reproducción real de WAV 6 aprobadas. Colección fuente intacta: 151 archivos, 10.716.112 bytes y 242,84 segundos. La importación de la colección real fue rechazada por falta de autorización, sin crear el directorio público. Tamaño del paquete normal 3.986.301 bytes; vista previa con audios y manifiesto 14.741.696 bytes. No se verificó ni publicó un paquete público con Sabina: sigue pendiente la referencia de autorización.
+
+Archivos de la integración: `scripts/assets/import_name_audio.py`, `scripts/assets/validate_name_audio.py`, `scripts/validate_catalog.py`, `scripts/check_build.py`, `scripts/tests/test_name_audio.py`, `frontend/vite.config.ts`, `frontend/playwright.config.ts`, `frontend/e2e/speech.spec.ts`, los 151 WAV y su manifiesto bajo `frontend/src/assets/names/`, AGENTS.md, créditos, PRODUCT.md, README, AUDIO.md y SPEC-V2.md. Sin dependencias nuevas, regeneración de contenido o consumo de Mistral. Las secciones siguientes conservan evidencias históricas de cada etapa.
+
 Requisito: V2-RF01. El usuario aprobó generar una vez los 151 nombres con una voz instalada en su PC y eligió más ChatGPT/Codex: síntesis de Windows, validación local y ninguna intervención de Mistral. La lectura de las 453 adivinanzas queda para V3.
 
 ## Archivos generados

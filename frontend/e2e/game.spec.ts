@@ -1,10 +1,12 @@
 import { test, expect } from '@playwright/test'
+import { quietAudio } from './quiet-audio'
 import catalog from '../../scripts/data/species.json' with { type: 'json' }
 import clues from '../../scripts/data/riddles.json' with { type: 'json' }
 
 
 
 test.beforeEach(async ({ page }, info) => {
+  await quietAudio(page)
   if (info.title.startsWith('CP10')) await page.route('**/art/pokemon/*.webp', route => route.abort())
   page.on('pageerror', error => { throw error })
   await page.goto('./')

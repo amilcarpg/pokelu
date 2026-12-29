@@ -1,6 +1,7 @@
 """Validate the local catalog before bundling. Demo helpers remain test fixtures."""
 import json
 import unicodedata
+import wave
 from pathlib import Path
 from xml.etree import ElementTree
 from catalog.build_catalog import DATA, validate as validate_species
@@ -57,6 +58,10 @@ def read_demo() -> dict:
 
 
 def validate_release() -> None:
+    names = FRONTEND / 'src/assets/names'
+    if names.exists():
+        from assets.validate_name_audio import validate as validate_names
+        validate_names(names, complete=True, distribution=True)
     def normalized(text: str) -> str:
         return "".join(c for c in unicodedata.normalize("NFKD", text.casefold()) if c.isalnum())
 
@@ -97,6 +102,6 @@ def validate_release() -> None:
 if __name__ == "__main__":
     try:
         validate_release()
-    except (KeyError, TypeError, ValueError, OSError, ElementTree.ParseError) as error:
+    except (KeyError, TypeError, ValueError, OSError, wave.Error, ElementTree.ParseError) as error:
         raise SystemExit(f"Catálogo rechazado: {error}") from error
     print("Catálogo validado: 151 especies, 151 WebP y 453 adivinanzas.")

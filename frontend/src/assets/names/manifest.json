@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+  "source": "Windows System.Speech; locally installed voice",
+  "voice": "Microsoft Sabina Desktop",
+  "culture": "es-MX",
+  "rate": -1,
+  "sampleRate": 22050,
+  "channels": 1,
+  "sampleWidth": 2,
+  "distributionAuthorized": false,
+  "permissionReference": "",
+  "entries": [
+    {
+      "id": 1,
+      "name": "Bulbasaur",
+      "file": "001.wav",
+      "sha256": "4a0a15718abddfec8aa8a440768fb73d3c6be09e55abe75c6042701424a5eee5",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 2,
+      "name": "Ivysaur",
+      "file": "002.wav",
+      "sha256": "69ae925ada2b23bb91ff948c2e32a3550559c9fca4a0ff0fae535e5c30533934",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 3,
+      "name": "Venusaur",
+      "file": "003.wav",
+      "sha256": "bc727027ffad09dd5ac7e64b770076f0973bcd2ef1ad2acd04a5898cfa45e2cf",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "file": "004.wav",
+      "sha256": "8a76b482798c8e20f4b6ec9b8a71993d050bdfb9e7ffa2537701a7acd04b68ed",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 5,
+      "name": "Charmeleon",
+      "file": "005.wav",
+      "sha256": "0e37c7d4e1e65bd18939b420b63baa1f268f13381ba34817464d10b5d23b08be",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 6,
+      "name": "Charizard",
+      "file": "006.wav",
+      "sha256": "14fec11ae60a3100baa1755b52b957b5020d1882050de82314e51f8e1e976ce4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "file": "007.wav",
+      "sha256": "5cdca64d7ab3b5adbde4c794b5a9c4c1ca878f2bb9cf66a3cf8a223108962246",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 8,
+      "name": "Wartortle",
+      "file": "008.wav",
+      "sha256": "e11216ea7d869739309cf815e0c7c2048788046d79e99c7953f983712a7ada7b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 9,
+      "name": "Blastoise",
+      "file": "009.wav",
+      "sha256": "20ca93303349694e9d387f053c4baa7ecf373cab1ac53f389a88a468dcbf2ba1",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 10,
+      "name": "Caterpie",
+      "file": "010.wav",
+      "sha256": "a391cde7129b69866f2e8408fcfb80b758631ad79367710e36d8a6b09100405b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 11,
+      "name": "Metapod",
+      "file": "011.wav",
+      "sha256": "08fc28dfd71ff3a0a51d92582fec94de5d91c6a9a06e2a3a2f8a6cdf0407ffe4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 12,
+      "name": "Butterfree",
+      "file": "012.wav",
+      "sha256": "ea81bb7c0703966969334cf32140dbe2281c98400c0a72fc96e908676f0bd917",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 13,
+      "name": "Weedle",
+      "file": "013.wav",
+      "sha256": "a543a6c2b824dbfc2a3773359cfaad22e26c91af8822d03b2eb8af56666be4fb",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 14,
+      "name": "Kakuna",
+      "file": "014.wav",
+      "sha256": "dd2f0c3335dcb71b0d7d769cacc486221d2e2ad116d84d4c1b58b40344b9a377",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 15,
+      "name": "Beedrill",
+      "file": "015.wav",
+      "sha256": "20cf0bc6963a1ce5a3a5257ef66a7d00a84198c7248ec8eaa91d1b77ba197666",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 16,
+      "name": "Pidgey",
+      "file": "016.wav",
+      "sha256": "40a7de8f89915e9c99498d4a6abb603fe7f5ac58f03ba213831ff1118731f196",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 17,
+      "name": "Pidgeotto",
+      "file": "017.wav",
+      "sha256": "a5ee860c33d90c532131318dfcae43d2c7efcdac13cd14069307bafbfa99f45f",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 18,
+      "name": "Pidgeot",
+      "file": "018.wav",
+      "sha256": "6f268ab6b106a65a5cd6ad38d687623f86d2e2d733498393ff0370da3534d536",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 19,
+      "name": "Rattata",
+      "file": "019.wav",
+      "sha256": "fa25f0aca6ec83e8f287396360ca43a5a1e6a68e668e5ba11f7b61a9aaaf6d7e",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 20,
+      "name": "Raticate",
+      "file": "020.wav",
+      "sha256": "a7bbe60ebff554a8d2195b13f7a2bc4c5c7ac4ac6f4acdcdb8f3dd41075d51e6",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 21,
+      "name": "Spearow",
+      "file": "021.wav",
+      "sha256": "49b76a1515984569989dc696137582780d910156af89802c5d5190569654d25d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 22,
+      "name": "Fearow",
+      "file": "022.wav",
+      "sha256": "ada7b45bfd6a031d63e622cb70bed6541286bd31ba79a7cb46570ce06d7459bb",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 23,
+      "name": "Ekans",
+      "file": "023.wav",
+      "sha256": "399204da11dc8350166496020500990e7edd15d97bc4d1f3598154b8469a8d62",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 24,
+      "name": "Arbok",
+      "file": "024.wav",
+      "sha256": "4e6dc2a6299bc3c15cbd821f029600a82a1bcfb3257530c54679d5a58e6046a4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 25,
+      "name": "Pikachu",
+      "file": "025.wav",
+      "sha256": "d8e21b417ebb929b54dab4b76547e77d17c87b016b603722c351319718675b69",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 26,
+      "name": "Raichu",
+      "file": "026.wav",
+      "sha256": "2bdb538f7afd88e191c07ad187d10d797d487eb958faddbb376f754cd2cbd2ab",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 27,
+      "name": "Sandshrew",
+      "file": "027.wav",
+      "sha256": "29888f036dd83ad44f93e9fa8740585524554bd151c1f366844364057b582bff",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 28,
+      "name": "Sandslash",
+      "file": "028.wav",
+      "sha256": "7c5754d65841a69b45fa73801eb88b21a02219dddb63f9742c541ad788319f37",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 29,
+      "name": "Nidoran♀",
+      "file": "029.wav",
+      "sha256": "835b3c55930b47be92b43d68ece1b9e9f3e62aa84b0764463aacde621c445f0a",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 30,
+      "name": "Nidorina",
+      "file": "030.wav",
+      "sha256": "ebf40a83bf315f7220ab464a43b1e9058df9a8084f4641fe46a138ed5b88d609",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 31,
+      "name": "Nidoqueen",
+      "file": "031.wav",
+      "sha256": "0f344a29eadc5809fdd434d2520384549ffbadbe39057c3d13c234a8c92ca9c8",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 32,
+      "name": "Nidoran♂",
+      "file": "032.wav",
+      "sha256": "fea4b53690044f8b4986baa2098700acdf337e8927ee5fd5aff19ddaa85b4e84",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 33,
+      "name": "Nidorino",
+      "file": "033.wav",
+      "sha256": "2af7b1a609064aaa00796e4ce2f81e55e4226822731c52a3749d9dca67b6dc5b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 34,
+      "name": "Nidoking",
+      "file": "034.wav",
+      "sha256": "6df6ee7bf03879d4fddf33001a02a99195f497ff635e58e00e8590970a05f1b6",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 35,
+      "name": "Clefairy",
+      "file": "035.wav",
+      "sha256": "53af3683f5ca83613e2ab81e6a3116bb20e45bbbc6c9a92032a73854cb3bc232",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 36,
+      "name": "Clefable",
+      "file": "036.wav",
+      "sha256": "e46aebe6805aab96a9b2972019a4b24ef1ae68ed1384646fbf96a943cad55bb9",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 37,
+      "name": "Vulpix",
+      "file": "037.wav",
+      "sha256": "d6a672606eab1549cd70186464b36836776b8616545441d4def1a550e63c04f4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 38,
+      "name": "Ninetales",
+      "file": "038.wav",
+      "sha256": "dfa375f09cbada185faec72863626d8c1b6b984a9648ce36f8579d35e7461e56",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 39,
+      "name": "Jigglypuff",
+      "file": "039.wav",
+      "sha256": "3eddbc0676b3e1a083fc0824d4784fc938cc49dc2916f7391e1cee9357b51813",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 40,
+      "name": "Wigglytuff",
+      "file": "040.wav",
+      "sha256": "b7a9cda6d9cd87b7b878156f767b307fac0008002e9fd737a3e86f5e87e1fd32",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 41,
+      "name": "Zubat",
+      "file": "041.wav",
+      "sha256": "3ed3f0d50dfe049fae3c77b9434a5b7762f3713daa0d3fdc50f5599a64b5d432",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 42,
+      "name": "Golbat",
+      "file": "042.wav",
+      "sha256": "5ee935732d15910f715c75b1c38d1467d7ae219f816c1bcfb7ef2f6c6e98b300",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 43,
+      "name": "Oddish",
+      "file": "043.wav",
+      "sha256": "18f48f98b48880160f7c289695f5270a34777a3d6487df6b2d163044d997d2e4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 44,
+      "name": "Gloom",
+      "file": "044.wav",
+      "sha256": "9788499ab21c87232b43e106756a9ca5dad98f8ca175343a30cc193023ef32ed",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 45,
+      "name": "Vileplume",
+      "file": "045.wav",
+      "sha256": "b5a72c83407083d5e0fb361553f824c3e253c0a47b5cee42a59a597d5e6c872c",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 46,
+      "name": "Paras",
+      "file": "046.wav",
+      "sha256": "5b04b4252d5fa5b5581d661a5c363cdd71c3faaade252761edf6a963d381d872",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 47,
+      "name": "Parasect",
+      "file": "047.wav",
+      "sha256": "3901606fc9c211f6b8a2a218ebb94d94e01ec06692de0bdbf39073817f68eb7d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 48,
+      "name": "Venonat",
+      "file": "048.wav",
+      "sha256": "fec6e855f4f17eaf8f83283fca12853b4b166eb59a21d74c830cc3500028589a",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 49,
+      "name": "Venomoth",
+      "file": "049.wav",
+      "sha256": "3e3134365d814d127a92b92d339ea9068dd872c42ab573e551fa6ecf0de2d0f9",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 50,
+      "name": "Diglett",
+      "file": "050.wav",
+      "sha256": "88fcfd110635bf1853611e50cd69f2827d6da748d21f9607fe3a36dff43dbbb5",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 51,
+      "name": "Dugtrio",
+      "file": "051.wav",
+      "sha256": "215141c6a31fea554e283fbf1c782555ed0165a053d43d38b5cd90d6a1a3a47b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 52,
+      "name": "Meowth",
+      "file": "052.wav",
+      "sha256": "1235a176da7a89ba022039d10caa6fb529c55f1ae8327569815cdab244fd2296",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 53,
+      "name": "Persian",
+      "file": "053.wav",
+      "sha256": "9bacb1c8de9c70a8ae32bf4e7f7c6560276f722d632af954e5ab7343919ba181",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 54,
+      "name": "Psyduck",
+      "file": "054.wav",
+      "sha256": "bab0b6e9fa1a658f65dc6a1a3faeaa7261c5c4db61b33bef2713b949647278f7",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 55,
+      "name": "Golduck",
+      "file": "055.wav",
+      "sha256": "da9779c5dcbdae946a07bbfc0c59917ef6c223bcb64fa84d79378d47ab589294",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 56,
+      "name": "Mankey",
+      "file": "056.wav",
+      "sha256": "fc77525ee2c8e3608d9594ad6089348692a4b680745ebdaeeba56b9f7af3cdf6",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 57,
+      "name": "Primeape",
+      "file": "057.wav",
+      "sha256": "85bea3549824fcd32d351d5a38e6d39fe34a105a0e01653a0fc4511a82296557",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 58,
+      "name": "Growlithe",
+      "file": "058.wav",
+      "sha256": "f56be976df3cdaa7b61d6115c03b6dc194c11a13372851f4d8dcef1726197437",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 59,
+      "name": "Arcanine",
+      "file": "059.wav",
+      "sha256": "4ee015e5b327131a281d4cfd05e495bfce6345785d9391d0afd87482f7fe688b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 60,
+      "name": "Poliwag",
+      "file": "060.wav",
+      "sha256": "e685805b2e67302b849475b0afef5f5cde91c41b7adb0c9142db986cc1177b02",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 61,
+      "name": "Poliwhirl",
+      "file": "061.wav",
+      "sha256": "308d2f06477db6e09d907d02fbfdcc7116e0dcba2a15f7e4ed35a77990de26f2",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 62,
+      "name": "Poliwrath",
+      "file": "062.wav",
+      "sha256": "2377781467bf1cc7e5bd951c62a4d39b19a88a1052c294212c7f2f9ed5b911b6",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 63,
+      "name": "Abra",
+      "file": "063.wav",
+      "sha256": "b0baf58a1c46caf4f9ffe44f631ff37359333d2fd9f71a1b3659202b6f320bbc",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 64,
+      "name": "Kadabra",
+      "file": "064.wav",
+      "sha256": "b48349296d7be24aa2e2d790144c3b25ba0c2cee5057e3f93c065ec439f21f14",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 65,
+      "name": "Alakazam",
+      "file": "065.wav",
+      "sha256": "a57e82f9ecb8e9a3219a6fa57d4b120e438730639b207f869afba8fca948874b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 66,
+      "name": "Machop",
+      "file": "066.wav",
+      "sha256": "173414221b7a33dca91ec21c8aa9eb4e1a9936636cb5fa68a2780c813b90f3bf",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 67,
+      "name": "Machoke",
+      "file": "067.wav",
+      "sha256": "b9ed58c30bbfaf77fca59168e84e134d8fe4ba7171b8f32de1793c7693e864ba",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 68,
+      "name": "Machamp",
+      "file": "068.wav",
+      "sha256": "33834c17c34afe73c68e20517df5d488f94e53e1a4037eb4d7691f34bb7ee632",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 69,
+      "name": "Bellsprout",
+      "file": "069.wav",
+      "sha256": "f328bfee882d77215c9c8489e991b3198db305c1e920bd18aaf509ca156f233a",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 70,
+      "name": "Weepinbell",
+      "file": "070.wav",
+      "sha256": "ac2bd7e184fcb0efae105ce620b99b75a7ac037fd4d159d05d645ce6e1230906",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 71,
+      "name": "Victreebel",
+      "file": "071.wav",
+      "sha256": "82d343699ec22c8a9b92723b5c67dfb60935994898b68cb25345b5417fd62171",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 72,
+      "name": "Tentacool",
+      "file": "072.wav",
+      "sha256": "8a927108eef3dd95db5cf4042a192ee05baee2d8a79537b95cefce2aad563385",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 73,
+      "name": "Tentacruel",
+      "file": "073.wav",
+      "sha256": "8becd11f703ae7c095a6a7c5874d2baa07f3ed2c6faabe3ecc41a601f003c90b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 74,
+      "name": "Geodude",
+      "file": "074.wav",
+      "sha256": "b748837050e6b27fa70bc732a6ddf64cb1fc42b7b2e99849b9c32b3afdadc597",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 75,
+      "name": "Graveler",
+      "file": "075.wav",
+      "sha256": "4ed7f31aee82637950d8886a6bd2ae0645fa5a72f2b7aad4839c6b2675781f15",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 76,
+      "name": "Golem",
+      "file": "076.wav",
+      "sha256": "fc5ddb58c3fcf0a73a6e523538243b1caedb1dc183df75cbc267ecaa743329d5",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 77,
+      "name": "Ponyta",
+      "file": "077.wav",
+      "sha256": "25efb4227b18104ddab77d83fc6d32035b01733fcd9dba3b3ad6e291a55e8bfc",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 78,
+      "name": "Rapidash",
+      "file": "078.wav",
+      "sha256": "0ab0c8defc9c45f7f5c7391f7d9c6bee2f144ec4c1d5510ba00f8dae37b6928f",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 79,
+      "name": "Slowpoke",
+      "file": "079.wav",
+      "sha256": "0191e797aff98cbcc0e33eb3713a599cbdff3a28d4ba7bccee57411708e133c1",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 80,
+      "name": "Slowbro",
+      "file": "080.wav",
+      "sha256": "d27d4394ba602dc13eaa24194018f51d0687f33f8b1d09931c005fd4e3084d4e",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 81,
+      "name": "Magnemite",
+      "file": "081.wav",
+      "sha256": "40de437fd1fd06e42fa0c5ed67a30a80ff182916220ff437ab9963d43497351b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 82,
+      "name": "Magneton",
+      "file": "082.wav",
+      "sha256": "d9f67ba81e3bc07fa9a262ba4f5d4e91068c5d5b080575d306b6e7df9bb122ab",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 83,
+      "name": "Farfetch’d",
+      "file": "083.wav",
+      "sha256": "28ab26db207ea3ddcbf28ea691b67ac67f12b861efbde8bbfc59ff60b76609a8",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 84,
+      "name": "Doduo",
+      "file": "084.wav",
+      "sha256": "89bbbb95953170b95aedae3ceb20e1995d3d7a60863054f4a66712729c7e82d3",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 85,
+      "name": "Dodrio",
+      "file": "085.wav",
+      "sha256": "435be71fa2b7a72d21c4a140651c1d4f658d990581bc1ff6eebf1adc6469409e",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 86,
+      "name": "Seel",
+      "file": "086.wav",
+      "sha256": "ba3511e73a17bd9d829c930775b12152c1cfab4fd6ce058b430275add027b303",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 87,
+      "name": "Dewgong",
+      "file": "087.wav",
+      "sha256": "0e8e8e369921bf71d93f8234613cc4afe29bafded8d1ac31b5d9246b401606d4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 88,
+      "name": "Grimer",
+      "file": "088.wav",
+      "sha256": "3c8e73f889f0c8dc278f37844b8b6946529c41420f66e923c9cb7e36fd609017",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 89,
+      "name": "Muk",
+      "file": "089.wav",
+      "sha256": "837a70f019a2453ba78118482dafc420e1f9bd4a86bd7a8a61090f921824cadc",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 90,
+      "name": "Shellder",
+      "file": "090.wav",
+      "sha256": "6cbf97cac4f59bb1823305d0629b63753120367c9f009962072a0c90e54741ea",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 91,
+      "name": "Cloyster",
+      "file": "091.wav",
+      "sha256": "c8f64005c29c2f3e89230f03f5b237ffa7bb24f0f8baaeeec7a6c4789704d64b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 92,
+      "name": "Gastly",
+      "file": "092.wav",
+      "sha256": "0be87f746c4e8dda257a8115dc5a0f8f668c5b21a8516b93b36b555d215f5e78",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 93,
+      "name": "Haunter",
+      "file": "093.wav",
+      "sha256": "7b366abd45b31b2b7d74bc526af93bbe67cbdfc37fa1e6e7da9867fe1577bb43",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 94,
+      "name": "Gengar",
+      "file": "094.wav",
+      "sha256": "6846c9f382d4880f3f6d0b98790d1759aa0ba1eb84375f48a41bdf9d10bc4ef3",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 95,
+      "name": "Onix",
+      "file": "095.wav",
+      "sha256": "5e0ebc587e01dfbd8eceeae3e4546bf2056b0aa6ef219b7c1c37bf67ca0a3a2d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 96,
+      "name": "Drowzee",
+      "file": "096.wav",
+      "sha256": "de92015d57bbf165b490ede37cec67c0758c995ba4493561d9809c163eae14b9",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 97,
+      "name": "Hypno",
+      "file": "097.wav",
+      "sha256": "bef95ce4bfb95abeca904977a48d7595c645135a7beff07cf8d6d30d2a9fbd2c",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 98,
+      "name": "Krabby",
+      "file": "098.wav",
+      "sha256": "021a17e960bd8ff1d28eb84b1c6922fd1f7b6d2f505ffd7cd82769a1841f3328",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 99,
+      "name": "Kingler",
+      "file": "099.wav",
+      "sha256": "7364a8d52b055d943285f672d9af99797f68b6dc862fd4b1604450b444dd77ed",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 100,
+      "name": "Voltorb",
+      "file": "100.wav",
+      "sha256": "6797d3b9a9bca291b60b8bb87518c70c37a6948ec48527adc6a1de067ce435d9",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 101,
+      "name": "Electrode",
+      "file": "101.wav",
+      "sha256": "8b502d79f8ef6b2f055fafb43686c07cb3424ab1a8a7ebb4eafdd6e1b84c6960",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 102,
+      "name": "Exeggcute",
+      "file": "102.wav",
+      "sha256": "6e66b9025953cd2200ce717a1746d6497369d72cc946dfb351e4d14f55904a0f",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 103,
+      "name": "Exeggutor",
+      "file": "103.wav",
+      "sha256": "4b0d54136e16b08f1c536f90b3a5b744edf28720e7da8bc46e7d8d75dc019afa",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 104,
+      "name": "Cubone",
+      "file": "104.wav",
+      "sha256": "4154cb72e771d6547eef5a542ba69f0c3deca04b8177261c971e3e3414731c67",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 105,
+      "name": "Marowak",
+      "file": "105.wav",
+      "sha256": "5abadb099b013c599e4873eeb4150f70e8d5b2aa26185dc7953e8ff12bbb3881",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 106,
+      "name": "Hitmonlee",
+      "file": "106.wav",
+      "sha256": "84017f327ab72d1514db77b57456e18e91ed010478109c02bb71a2dc285dd27b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 107,
+      "name": "Hitmonchan",
+      "file": "107.wav",
+      "sha256": "99774054ed1d79d91f4263f1aa835d4e33ff4f4e63230952fa98708623c92ed2",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 108,
+      "name": "Lickitung",
+      "file": "108.wav",
+      "sha256": "9d142340557714aaffcef2f798cf0b05351877afc00a96020647705122a0bf43",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 109,
+      "name": "Koffing",
+      "file": "109.wav",
+      "sha256": "604dc32ae751b70b4699e5f8f0957d77b07be06e50fe06c4d5abfaffb1d61719",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 110,
+      "name": "Weezing",
+      "file": "110.wav",
+      "sha256": "e7b66b7ef63d4c2fd6f38a13c3f1750fc8dde9b095027504556bff10321d53ee",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 111,
+      "name": "Rhyhorn",
+      "file": "111.wav",
+      "sha256": "8bc849f1fd77b8895c0ee6ef7afc6efaa88c63242e12cad1a7e13db93f1b9238",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 112,
+      "name": "Rhydon",
+      "file": "112.wav",
+      "sha256": "9e5887c43d2d5e1cb3c7bda2505a5c527cfff3918f7a2bb0917b1b0d1f13d0a1",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 113,
+      "name": "Chansey",
+      "file": "113.wav",
+      "sha256": "f116160bcf0b815bc48670f19dcfcedcfa1eb780dfa4912f55b5567b4535d225",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 114,
+      "name": "Tangela",
+      "file": "114.wav",
+      "sha256": "6da0e1404788ba9e166b66c62168717604898b4f008bd16d895e8287e75cd48f",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 115,
+      "name": "Kangaskhan",
+      "file": "115.wav",
+      "sha256": "5fdace078e12c3153fec81e534d7dd6dbc4e24d97454ecb66f365b626cb7a821",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 116,
+      "name": "Horsea",
+      "file": "116.wav",
+      "sha256": "c0c9b81cb4eaf7f1c228bf657167cf7eb71b7d8efbeacaf16046d7ea81463a67",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 117,
+      "name": "Seadra",
+      "file": "117.wav",
+      "sha256": "47c709c314fce8228f3a7a011a433d1f011bad45a0f179604176d329acfeb98b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 118,
+      "name": "Goldeen",
+      "file": "118.wav",
+      "sha256": "98317ffa1cf92f7172d2dfc3ad1bb3e90b2c3d0cae46ed8c143f6afc21d49497",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 119,
+      "name": "Seaking",
+      "file": "119.wav",
+      "sha256": "7c99ec945f1e1ba3e5f567d38da7776e67f44b7ea6b697f15372b4319091ffda",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 120,
+      "name": "Staryu",
+      "file": "120.wav",
+      "sha256": "9244e80ee642dab22e8447a26a5e0a973c2405981658517337fdd14ac6a54917",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 121,
+      "name": "Starmie",
+      "file": "121.wav",
+      "sha256": "676865ebd9728d43cc52d8279673c0da5588c2e7014caa8dcc78ae00c4a46557",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 122,
+      "name": "Mr. Mime",
+      "file": "122.wav",
+      "sha256": "02d7fae148554fe7fd665055159f1b5e5429ec89e2880d95283282b2028ebe66",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 123,
+      "name": "Scyther",
+      "file": "123.wav",
+      "sha256": "1ed59c4808114e125424ddf88357ce3f8b1d4c0028e127a6be8227805aa31189",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 124,
+      "name": "Jynx",
+      "file": "124.wav",
+      "sha256": "6b0475f05918e35240875d3775de17e9d4de7ff4ff8b456a35acec6ff52c7a25",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 125,
+      "name": "Electabuzz",
+      "file": "125.wav",
+      "sha256": "1a25771933ded289a22be7367f23d9d6ddd92bebfa105697fd0d1540b9224bfb",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 126,
+      "name": "Magmar",
+      "file": "126.wav",
+      "sha256": "792de21159c641b3d17de6787ddf7fb1e27ca6e36b30bd1bab6fb78b94a0de0b",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 127,
+      "name": "Pinsir",
+      "file": "127.wav",
+      "sha256": "e54ebdaa2987bb74bd15329319f118d0d85c9997045170df3cfc759b9a04d334",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 128,
+      "name": "Tauros",
+      "file": "128.wav",
+      "sha256": "7ddb56922d2590fb5d01cd3d82135be6484c291688d37bc60581ead379182bc0",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 129,
+      "name": "Magikarp",
+      "file": "129.wav",
+      "sha256": "57b83f08da9d80f5d7868a5011b5afb27bcb8d747133964d03c7d7d866fd2e05",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 130,
+      "name": "Gyarados",
+      "file": "130.wav",
+      "sha256": "343af5d6ad2a0e4653f672bfa549ad126774a38e0bf7e1230db8d4b409563ba2",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 131,
+      "name": "Lapras",
+      "file": "131.wav",
+      "sha256": "3eae17872816460cb004ecbe599c14b279bcbefc670b7277222b50310bfdb5f1",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 132,
+      "name": "Ditto",
+      "file": "132.wav",
+      "sha256": "18422de4069fbec1a98e5203a8323c5a4b9795866d42472622ed6d560e20f70d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 133,
+      "name": "Eevee",
+      "file": "133.wav",
+      "sha256": "15be30ed022cdc30e969e2496b7264cfec8b9352b82674e501c6a6f494977831",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 134,
+      "name": "Vaporeon",
+      "file": "134.wav",
+      "sha256": "fbe13fabbabc9067b972686d2822d59005a90f7d4eb4b250e9fdce89a16f7408",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 135,
+      "name": "Jolteon",
+      "file": "135.wav",
+      "sha256": "46933f76d23ca82f72d6f9be263b2482e6a64b1344551c9f3e3b0b16fb031baa",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 136,
+      "name": "Flareon",
+      "file": "136.wav",
+      "sha256": "09832767ed7dcef95d4805efc74c7a4cbed2c40f8c549a74a2706f1acc4fe52a",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 137,
+      "name": "Porygon",
+      "file": "137.wav",
+      "sha256": "1b6d28f4048857bee2c264a984eb4ba610598c4cd44c713e4881d291b789c640",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 138,
+      "name": "Omanyte",
+      "file": "138.wav",
+      "sha256": "7e6044325f76ca38ebec6d6e38077a6cd2d9d4f2642b9540cde20c807430826a",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 139,
+      "name": "Omastar",
+      "file": "139.wav",
+      "sha256": "000e841d47b4b32e91762e5dffdbee67f2e7dfd9870e0e4d5678c08fe2dec72d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 140,
+      "name": "Kabuto",
+      "file": "140.wav",
+      "sha256": "45e23d6ff8488c180db2e500aeadbbc02926ab11a774ba381a40f986e2ff4de4",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 141,
+      "name": "Kabutops",
+      "file": "141.wav",
+      "sha256": "8dddc9db28ce74d3069f1488ad9efeaa67ef0e9cba7fe0cfd5c999c5bf881b12",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 142,
+      "name": "Aerodactyl",
+      "file": "142.wav",
+      "sha256": "9faccefe44b9d865cef6d27477ef84bf882dbfc08392ef8f96c547dcdcf9d4db",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 143,
+      "name": "Snorlax",
+      "file": "143.wav",
+      "sha256": "1df6042bd7d32bd9a2468e82527eadaa6a025f4913bb35d488a9f32d55de7e4e",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 144,
+      "name": "Articuno",
+      "file": "144.wav",
+      "sha256": "3fbea189b61a7ec01c4ec3e6f234f556a4c260b8f17c18a50a98ba216e0ca1da",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 145,
+      "name": "Zapdos",
+      "file": "145.wav",
+      "sha256": "fa88090a2507eca215168cf1b9acf79c47abe3d3cc8c59cba81dc1a59d08a3ba",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 146,
+      "name": "Moltres",
+      "file": "146.wav",
+      "sha256": "8407ca889f723b5dd39549876f65017e852d3fa800585df301decd5f6abf6b6d",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 147,
+      "name": "Dratini",
+      "file": "147.wav",
+      "sha256": "98f60058d538c8ad0ee32c57d913ca235d873c2f22f10ab544c3401d8a1a39ad",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 148,
+      "name": "Dragonair",
+      "file": "148.wav",
+      "sha256": "bae28c4766ebfe1f1b876f5b237b263157e0e6fd04cbd243ec59bba6294c84e9",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 149,
+      "name": "Dragonite",
+      "file": "149.wav",
+      "sha256": "effcc16288fae3a55fedc15315654f1058fb61efde5e02dfd01d4210e968c4c6",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 150,
+      "name": "Mewtwo",
+      "file": "150.wav",
+      "sha256": "f68d38fff746c1cd5a326663ed1963f95080de461bb3743fd885753a186e5615",
+      "pronunciationReviewed": false
+    },
+    {
+      "id": 151,
+      "name": "Mew",
+      "file": "151.wav",
+      "sha256": "4e30f938bbd30932a471cbff419687311290217601549b9dd252f181371eb71d",
+      "pronunciationReviewed": false
+    }
+  ],
+  "mvpUseApproved": true,
+  "mvpUseReference": "AGENTS.md: Estado actual: MVP con assets de prueba. El responsable solicita usar los WAV de Sabina en Pages y declara que el proyecto es un MVP con assets de prueba.",
+  "permissionStatus": "pending-definitive-review"
+}

@@ -12,13 +12,25 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def validate(directory: Path, *, complete: bool = False) -> dict[str, int | float]:
+def release_approved(manifest: dict) -> bool:
+    licensed = (manifest.get('distributionAuthorized') is True
+                and isinstance(manifest.get('permissionReference'), str)
+                and bool(manifest['permissionReference'].strip()))
+    provisional = (manifest.get('mvpUseApproved') is True
+                   and isinstance(manifest.get('mvpUseReference'), str)
+                   and bool(manifest['mvpUseReference'].strip()))
+    return licensed or provisional
+
+
+def validate(directory: Path, *, complete: bool = False, distribution: bool = False) -> dict[str, int | float]:
     catalog = json.loads((ROOT / 'scripts/data/species.json').read_text(encoding='utf-8'))
     manifest = json.loads((directory / 'manifest.json').read_text(encoding='utf-8-sig'))
     if not isinstance(manifest, dict) or manifest.get('schemaVersion') != 1:
         raise ValueError('Manifiesto de audio inválido')
     if manifest.get('catalogVersion') != catalog['catalogVersion']:
         raise ValueError('Versión del catálogo incorrecta')
+    if distribution and not release_approved(manifest):
+        raise ValueError('Falta autorización documentada o aprobación provisional del MVP')
     rows = manifest.get('entries')
     if not isinstance(rows, list) or not rows or (complete and len(rows) != 151):
         raise ValueError('Colección de audio incompleta')
@@ -62,8 +74,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
     parser.add_argument('--complete', action='store_true')
+    parser.add_argument('--distribution', action='store_true', help='Exige autorización o aprobación provisional del MVP para publicar')
     args = parser.parse_args()
     try:
-        print(json.dumps(validate(args.directory, complete=args.complete), ensure_ascii=False))
+        print(json.dumps(validate(args.directory, complete=args.complete, distribution=args.distribution), ensure_ascii=False))
     except (OSError, ValueError, TypeError, KeyError, wave.Error) as error:
         raise SystemExit(f'Audio rechazado: {error}') from error

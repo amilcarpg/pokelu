@@ -2,6 +2,8 @@
 
 Estado: inicio y alcance aprobados por el usuario en esta conversación. V1 cerrada por decisión del usuario. La decisión de cierre no sustituye evidencias de medición, pruebas manuales o permisos que aún falten en el repositorio.
 
+Decisión posterior vigente: MVP con assets de prueba. El responsable autoriza la publicación provisional de los 151 WAV de Sabina también en GitHub Pages, conforme a AGENTS.md. La aprobación se registra como `mvpUseApproved` y su referencia, manteniendo los permisos definitivos pendientes. Las secciones de evidencias anteriores conservan el estado histórico de cada incremento.
+
 ## Alcance aprobado
 
 Voz para los 151 nombres, sonidos e interpretación del Detective con Mistral. Por decisión posterior del usuario, la lectura de las 453 adivinanzas pasa a V3. Se conservan los cuatro modos, catálogo local, identidad visual, ausencia de cuentas, publicidad y seguimiento. Las adivinanzas continúan disponibles como texto en V2.
@@ -10,7 +12,7 @@ Voz para los 151 nombres, sonidos e interpretación del Detective con Mistral. P
 
 | ID | Requisito | Criterio de aceptación |
 |---|---|---|
-| V2-RF01 | Leer nombres en español | Descubre y Silueta: revelar mediante botón o imagen reproduce el nombre si está activado el botón de altavoz «Escuchar nombres». Activo al abrir la aplicación; silenciar detiene la lectura e impide las siguientes, conservando una preferencia compartida entre ambos modos y al volver al menú durante la sesión. Icono distinto para activado/desactivado y `aria-pressed`, accesible por teclado. Adivinanzas y Detective mantienen escucha manual tras revelar. Nunca pronunciar el nombre oculto ni leer adivinanzas en V2. Detener al avanzar o salir. Audios guardados localmente, sujetos a permisos de distribución; mientras tanto, vista previa privada con archivos y versión pública con voces locales. Fallos de audio o falta de voz no bloquean el juego textual. |
+| V2-RF01 | Leer nombres en español | Descubre y Silueta: revelar mediante botón o imagen reproduce el nombre si está activado el botón de altavoz «Escuchar nombres». Activo al abrir la aplicación; silenciar detiene la lectura e impide las siguientes, conservando una preferencia compartida entre ambos modos y al volver al menú durante la sesión. Icono distinto para activado/desactivado y `aria-pressed`, accesible por teclado. Adivinanzas y Detective mantienen escucha manual tras revelar. Nunca pronunciar el nombre oculto ni leer adivinanzas en V2. Detener al avanzar o salir. Pages y la vista previa reproducen los mismos 151 WAV de Sabina, con aprobación provisional de assets de prueba del MVP. Fallos de audio no bloquean el juego textual. |
 | V2-RF02 | Pronunciación y reconocimiento de voz | Activación explícita del micrófono, explicación del procesamiento y permiso antes de capturar. Mostrar transcripción editable y confirmarla antes de usarla. Denegación, silencio, cancelación y falta de soporte no bloquean el juego. No guardar audio ni transcripciones. Proveedor, tratamiento remoto y condiciones de privacidad pendientes de decisión antes de implementar captura. |
 | V2-RF03 | Sonidos autorizados | Efectos originales o con permiso documentado; control para silenciar, sin música ni sonidos extraídos de juegos. El juego funciona sin audio. Selección y producción de recursos pendientes. |
 | V2-RF04 | Interpretar frases del Detective con Mistral | FastAPI recibe texto limitado y devuelve únicamente propuestas de filtros del vocabulario permitido. Validar entrada y salida; mostrar propuestas para confirmar antes de aplicarlas. Las especies y candidatos siempre los determina el motor local AND/OR. Clave exclusivamente en servidor. |
@@ -19,7 +21,7 @@ Voz para los 151 nombres, sonidos e interpretación del Detective con Mistral. P
 | ID | Restricción | Verificación |
 |---|---|---|
 | V2-RNF01 | Privacidad | Sin almacenamiento de audio, frases libres o datos personales de menores en aplicación o logs. Revisar retención y tratamiento del proveedor antes de habilitar tráfico real. |
-| V2-RNF02 | Offline | Los cuatro modos base siguen funcionando offline. Vista previa con audios guardados: verificar y cachear los 151 archivos. Versión pública con voces locales mientras los permisos de los archivos sigan pendientes; no prometer disponibilidad de voz en todos los dispositivos. |
+| V2-RNF02 | Offline | Los cuatro modos base siguen funcionando offline. El paquete público y la vista previa incluyen los 151 WAV; verificar descarga completa y caché antes de confirmar offline. La voz no depende de voces instaladas ni proveedores externos durante el juego. |
 | V2-RNF03 | Seguridad | Validar filtros frente al vocabulario, límites de texto y peticiones, timeout y errores controlados. Definir protección del endpoint público antes de desplegarlo; CORS no sustituye controles de abuso. |
 | V2-RNF04 | Accesibilidad | Controles de al menos 44 px, teclado, foco y estado accesible. Audio opcional, sin depender exclusivamente del sonido. |
 
@@ -86,3 +88,19 @@ Validación del ajuste: 12 unitarias, build público y local correctos; E2E gene
 El usuario solicita el mismo altavoz y lectura al revelar en Silueta, push a GitHub, frontend en GitHub Pages y backend local. Descubre y Silueta comparten la preferencia de sonido durante la sesión. Se conserva la lectura manual de los otros modos. La entrega pública usa las voces locales del dispositivo; la vista previa con WAV sigue siendo local por los permisos pendientes. Esto entrega un incremento de V2-RF01, no declara completados micrófono, efectos o Detective con Mistral.
 
 Verificación antes del push: Vitest 12 aprobadas; Pytest backend 2 y scripts 24 aprobadas; Playwright general 43 aprobadas y 2 omitidas; Playwright de archivos de voz 6 aprobadas en los tres navegadores. Builds público y local correctos con validación de catálogo y tipos. Paquetes: 3.986.301 y 14.718.523 bytes, respectivamente. Backend arrancado en localhost:8001; `/health` devuelve `{"status":"ok"}` y `/docs` HTTP 200. Despliegue web mediante el workflow existente de push a main; verificar el resultado de Actions y el bundle servido antes de declarar publicación completada. No se ha realizado validación auditiva o móvil real adicional.
+
+## Solicitud: la misma voz Sabina en GitHub Pages
+
+El usuario solicita reproducir también en Pages los 151 WAV ya generados, sin depender de la voz instalada en cada dispositivo. V2-RF01/RNF02/CP01: importar los archivos existentes sin regeneración, comprobar identidad e integridad, incluirlos en el paquete y verificar descarga progresiva y reproducción offline. Se conserva el altavoz compartido de Descubre y Silueta.
+
+Preparación técnica: `scripts/assets/import_name_audio.py` valida el catálogo completo y la autorización antes de copiar a `frontend/src/assets/names/`. El build detecta esa colección, verifica los hashes y publica archivos y manifiesto bajo `art/names/`; deja de usar síntesis del dispositivo cuando dispone de la colección. Las validaciones previas y del paquete exigen `distributionAuthorized: true` y una `permissionReference` no vacía. No se actualizan esos campos por el mero pedido de publicación.
+
+El manifiesto real sigue con autorización pendiente y referencia vacía. La publicación de los WAV permanece pendiente de documentar la licencia o autorización aplicable, según AGENTS.md. No se han generado nuevos audios, modificado los existentes, usado Mistral ni publicado esta preparación.
+
+Verificación: 12 unitarias frontend, 26 Pytest de scripts y 2 de backend aprobadas; builds normal y privado correctos; E2E general 43 aprobadas y 2 omitidas, E2E de WAV 6 aprobadas. Importación real rechazada sin efectos por falta de autorización. Ver detalles y límites en AUDIO.md. No se marca cumplida la distribución pública de Sabina.
+
+## Decisión posterior: assets de prueba del MVP
+
+El responsable modifica AGENTS.md para declarar el proyecto MVP y los assets de prueba, aprobando su publicación provisional. Se registra `mvpUseApproved: true` y una referencia a esa decisión, conservando pendientes los permisos definitivos. No se presenta esa aprobación como licencia del proveedor. El importador, Vite y la validación de distribución reconocen la autorización documentada o la aprobación provisional del MVP.
+
+Se importan los 151 WAV originales sin alterar bytes ni regenerar contenido. El build público incluye los mismos audios de Sabina que la vista previa y no necesita voces instaladas para leer los nombres. Evidencias: 12 unitarias, 27 Pytest de scripts y 2 de backend aprobadas; build correcto; 49 E2E aprobadas y 2 omitidas, incluida reproducción real de WAV offline en los tres navegadores. Paquete de 14.742.258 bytes. Esta entrega de V2-RF01/RNF02/CP01 conserva como pendientes la revisión auditiva completa, los dispositivos móviles reales y los permisos definitivos; no declara terminada toda V2.
