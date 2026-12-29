@@ -1,6 +1,6 @@
 # Poke Lu — Generación I
 
-V1 en desarrollo. Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública usa cuadrados provisionales idénticos. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
+V1 en desarrollo. Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública incluye las 151 ilustraciones proporcionadas por el responsable del proyecto, quien ha declarado tener autorización de distribución. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
 
 En Detective, elige una de las ocho categorías o escribe una palabra. Selecciona una sugerencia para aplicar la pista. Por ejemplo, «volador» permite escoger entre el tipo aire y el rasgo alas. Varios colores admiten cualquiera de ellos. Al añadir otra categoría también debe coincidir. Se puede deshacer incluso después de limpiar las pistas.
 
@@ -67,11 +67,7 @@ Para probar la PWA localmente ejecuta `npm run preview` después del build. Espe
 
 ### Ilustraciones provisionales (RG07 y CP08)
 
-Los archivos `frontend/src/assets/pokemon/001.webp` a `151.webp` son copias del mismo cuadrado original de Poke Lu, versión 2 del 28/12/2026. La plantilla `scripts/assets/square.webp` mide 512 × 512 px y tiene fondo transparente. El número del archivo corresponde al ID del catálogo. El paquete público incluye un archivo por ID.
-
-Para recuperar dibujos faltantes, ejecuta `scripts/.venv/Scripts/python scripts/assets/create_squares.py` desde la raíz. Se conservan todos los archivos existentes. Para sustituir el lote, sigue la [guía de imágenes](docs/IMAGENES.md). El registro de origen anterior solo se aplica a los cuadrados originales.
-
-### Catálogo
+Los 151 WebP transparentes se incluyen en el build y en la caché offline. El registro [art-permissions.json](docs/art-permissions.json) conserva los orígenes y la declaración de autorización del responsable. La referencia documental adicional sigue pendiente. Los créditos se distribuyen en [CREDITS.txt](frontend/public/CREDITS.txt). La plantilla original permite restaurar los cuadrados con el procedimiento de [imágenes](docs/IMAGENES.md).
 
 Desde `scripts/`, ejecuta `python catalog/fetch_pokemon.py` y `python catalog/build_catalog.py` para reconstruir las 151 fichas técnicas de PokéAPI en `data/species.json`. Estas fichas tienen pendiente la revisión visual.
 
