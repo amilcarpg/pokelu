@@ -1,6 +1,6 @@
 # Poke Lu — Especificación V2
 
-Estado: inicio y alcance aprobados por el usuario en esta conversación. V1 cerrada por decisión del usuario. La decisión de cierre no sustituye evidencias de medición, pruebas manuales o permisos que aún falten en el repositorio.
+Estado vigente: V2 cerrada como MVP por decisión explícita del usuario, con backend local y túnel HTTPS restablecido y publicación en Pages verificada. La precisión del Detective se aplaza a V3; no se presenta como resuelta. Véase [RELEASE-V2.md](../RELEASE-V2.md). Inicio y alcance aprobados por el usuario en esta conversación. V1 cerrada por decisión del usuario. La decisión de cierre no sustituye evidencias de medición, pruebas manuales o permisos que aún falten en el repositorio.
 
 Decisión posterior vigente: MVP con assets de prueba. El responsable autoriza la publicación provisional de los 151 WAV de Sabina también en GitHub Pages, conforme a AGENTS.md. La aprobación se registra como `mvpUseApproved` y su referencia, manteniendo los permisos definitivos pendientes. Las secciones de evidencias anteriores conservan el estado histórico de cada incremento.
 
@@ -139,3 +139,10 @@ Refinamiento tras prueba pública: el modelo confundió también números de Pok
 Se conserva V2-RF02/RF04/RF05 y CP02/CP04: escribir, proponer, rechazar/añadir pistas y confirmar con animación. Se elimina la explicación generada: Mistral devuelve solo el nombre y la API solo el ID validado. Prompt más corto y máximo de salida reducido de 180 a 60 tokens (límite, no consumo medido). La interfaz usa una única operación para interpretar y reintentar; el timeout se concentra en la petición HTTP, sin temporizador manual en el componente. Se conserva cancelación, validación, privacidad, límites básicos, filtros y modo offline. El cambio reduce complejidad; no demuestra mayor precisión del modelo.
 
 Archivos: `frontend/src/GuessDetective.svelte`, `frontend/src/lib/guess.ts`, `backend/app/detective.py`, sus pruebas y `docs/DETECTIVE.md`. Verificación: 16 unitarias frontend y 15 Pytest backend aprobadas; build público con catálogo y recursos validados, sin errores ni avisos de tipos; 9 E2E aprobadas (flujo de Detective y regresión offline en Chromium, Firefox y WebKit). Se conserva el aviso de deprecación del tooling PWA. No se realizaron llamadas reales a Mistral en este ajuste ni se cambió de modelo.
+
+
+## Decisión final de cierre del MVP
+
+El usuario autoriza cerrar V2 al restablecer el túnel HTTPS y publicar Pages con el backend local. Traslada expresamente a V3 la mejora y verificación de precisión del Detective. Este ajuste sustituye la precisión como bloqueo de cierre de V2, pero no convierte las propuestas en aciertos garantizados ni autoriza iniciar V3.
+
+Se mantienen los audios Sabina, sus controles, efectos, entrada por teclado, propuestas con rechazo y confirmación animada, filtros y alternativa offline. No se añaden funciones ni se cambia de modelo. El cierre del responsable no equivale a comprobar móviles reales, pronunciación completa, preferencias de tratamiento del proveedor o permisos definitivos de los assets de prueba. Las evidencias históricas conservan sus límites. Despliegue y verificación del cierre en [RELEASE-V2.md](../RELEASE-V2.md).

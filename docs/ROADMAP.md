@@ -6,8 +6,8 @@ Este documento expresa intención futura; no amplía el alcance aprobado de una 
 | Versión | Propósito | Funcionalidades | Estado |
 |---|---|---|---|
 | V1 | Experiencia web básica completa | Cuatro modos; PWA responsive; catálogo local; siluetas; 453 adivinanzas generadas con Mistral durante el desarrollo y revisadas; detective con ocho filtros reversibles y palabras clave escritas; sin LLM en ejecución. | Cerrada por decisión del usuario; no sustituye evidencias pendientes |
-| V2 | Audio y Detective por texto | Lectura de los 151 nombres; efectos de sonido; Detective con teclado y ministral-8b-2512 según acceso y cuota de la cuenta; propuestas con rechazo y confirmación animada. Sin micrófono ni reconocimiento de voz. | Implementación en verificación; lectura de adivinanzas aplazada a V3; véase specs/SPEC-V2.md |
-| V3 | Mayor variedad | Lectura de las 453 adivinanzas; evoluciones; niveles de dificultad; adivinanzas por sonido; colección y progreso local mejorado. | Lectura de adivinanzas asignada por el usuario; resto propuesto; implementación no iniciada |
+| V2 | Audio y Detective por texto | Lectura de los 151 nombres; efectos de sonido; Detective con teclado y ministral-8b-2512 según acceso y cuota de la cuenta; propuestas con rechazo y confirmación animada. Sin micrófono ni reconocimiento de voz. | Cerrada como MVP por decisión del usuario tras restablecer túnel y despliegue; precisión del Detective aplazada a V3; véase RELEASE-V2.md |
+| V3 | Mayor variedad | Mejorar y verificar la precisión del Detective; lectura de las 453 adivinanzas; evoluciones; niveles de dificultad; adivinanzas por sonido; colección y progreso local mejorado. | Precisión del Detective y lectura de adivinanzas asignadas por el usuario; resto propuesto; implementación no iniciada |
 | V4 o posterior | Distribución y extensión | Evaluar empaquetado con Capacitor, tiendas móviles, perfiles o sincronización únicamente según necesidad y permisos. | No comprometida |
 
 ## Reglas de evolución
