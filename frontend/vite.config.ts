@@ -7,15 +7,32 @@ import { join } from 'node:path'
 
 export default defineConfig(({mode}) => {
   const local = mode === 'private-preview'
-  const outDir = local ? '../scripts/tmp/site/pokelu' : 'dist'
+  const voices = mode === 'voice-preview'
+  const outDir = voices ? '../scripts/tmp/voice-site/pokelu' : local ? '../scripts/tmp/site/pokelu' : 'dist'
   const artDir = local ? '../scripts/tmp/local-art' : 'src/assets/pokemon'
   return {
-  build: { outDir },
+  define: { __SAVED_NAME_AUDIO__: JSON.stringify(voices) },
+  build: { outDir, ...(voices ? { emptyOutDir: true } : {}) },
   base: '/pokelu/',
   plugins: [svelte(), {
     name: 'pokelu-local-art',
     apply: 'build',
     async generateBundle() {
+      if (voices) {
+        const directory = '../scripts/tmp/voices/names'
+        const manifest = JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8'))
+        if (manifest.schemaVersion !== 1 || !Array.isArray(manifest.entries) || manifest.entries.length !== 151) {
+          throw new Error('Faltan los 151 audios de nombres para la vista previa')
+        }
+        for (let id = 1; id <= 151; id++) {
+          const row = manifest.entries[id - 1]
+          const file = String(id).padStart(3, '0') + '.wav'
+          if (row.id !== id || row.file !== file) throw new Error('Registro de audio incorrecto: ' + id)
+          const source = await readFile(join(directory, file))
+          if (row.sha256 !== createHash('sha256').update(source).digest('hex')) throw new Error('Audio modificado: ' + id)
+          this.emitFile({ type: 'asset', fileName: 'art/names/' + file, source })
+        }
+      }
       const checksums = local ? JSON.parse(await readFile(join(artDir, 'complete.json'), 'utf8')) : null
       for (let id = 1; id <= 151; id++) {
         const file = String(id).padStart(3, '0') + '.webp'
@@ -41,7 +58,7 @@ export default defineConfig(({mode}) => {
       }))
     },
     injectManifest: {
-      globPatterns: ['**/*.{html,js,css,svg,png,webp,woff2,webmanifest,json}'],
+      globPatterns: ['**/*.{html,js,css,svg,png,webp,wav,woff2,webmanifest,json}'],
       maximumFileSizeToCacheInBytes: 30_000_000,
       manifestTransforms: [async files => {
         const manifest = await Promise.all(files.map(async file => {

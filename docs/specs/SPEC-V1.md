@@ -1,5 +1,7 @@
 # Poke Lu — Especificación funcional y no funcional V1
 
+Estado posterior: V1 cerrada por decisión explícita del usuario. Véase [RELEASE-V1.md](../RELEASE-V1.md) para evidencias y pendientes conservados. Esta especificación se mantiene como referencia de regresión. Versión en curso: [V2](SPEC-V2.md), con inicio y alcance completo aprobados.
+
 Versión documental: 1.1 · 28/12/2026 · Alcance y criterios aprobados; implementación pendiente
 
 ## 1. Objetivo y alcance

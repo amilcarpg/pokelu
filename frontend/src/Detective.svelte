@@ -3,6 +3,7 @@
   import { tick } from 'svelte'
   import Portrait from './Portrait.svelte'
   import FilterIcon from './FilterIcon.svelte'
+  import ReadAloud from './ReadAloud.svelte'
 
   let field = $state<Field>('colors')
   let term = $state('')
@@ -97,6 +98,9 @@
         <div><Portrait {row} lazy/><small>#{String(row.id).padStart(3,'0')}</small><strong>{row.name}</strong></div>
       {/each}
     </div>
+    {#if candidates.length === 1}
+      <ReadAloud id={candidates[0].id} text={candidates[0].name} label="Escuchar nombre"/>
+    {/if}
   {/if}
 </div>
 <style>

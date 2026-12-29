@@ -7,6 +7,7 @@
 
   const modes = ['Descubre','Silueta','Adivinanzas','Detective']
   let mode = $state(-1)
+  let namesEnabled = $state(true)
   let back = $state<HTMLButtonElement>()
   let buttons: HTMLButtonElement[] = []
 
@@ -46,7 +47,7 @@
       {#if mode === 3}
         <Detective/>
       {:else}
-        <Round {mode}/>
+        <Round {mode} bind:namesEnabled/>
       {/if}
     </section>
   {/if}

@@ -1,5 +1,11 @@
 # Poke Lu — Generación I
 
+**Versión en curso: V2.** El usuario ha cerrado V1 y aprobado voz para los nombres, sonidos y Detective con Mistral. Consulta [SPEC-V2.md](docs/specs/SPEC-V2.md). Primer incremento: lectura opcional de nombres revelados; con voces locales del dispositivo en el build público y audios guardados de Windows en la vista previa local. La lectura de adivinanzas pasa a V3. Micrófono, sonidos y Mistral todavía pendientes. Las indicaciones V1 siguientes describen la base existente; su cierre no sustituye evidencias pendientes de permisos o validación manual.
+
+Ya se generaron localmente los **151 audios de nombres con Microsoft Sabina**, sin servicios externos. Se pueden probar con `npm run build:voices` y `npm run preview:voices` desde `frontend/`. Consulta [AUDIO.md](docs/AUDIO.md) para archivos, comandos, pruebas y permisos pendientes. La compilación pública no incluye estos audios mientras no se verifique su autorización de distribución.
+
+En Descubre y Silueta, revelar reproduce el nombre cuando el icono de altavoz está activado. El botón permite silenciar, detiene la lectura y comparte la elección entre ambos modos durante la sesión. En GitHub Pages se necesita una voz local española disponible en el dispositivo; si falta, el juego continúa sin voz. El backend local se comprueba en [health](http://127.0.0.1:8001/health) y no es necesario para los cuatro modos base.
+
 V1.0.0 publicada y cerrada con aprobación del responsable. Consulta el [registro de cierre y pendientes de evidencia](docs/RELEASE-V1.md). Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública incluye las 151 ilustraciones proporcionadas por el responsable del proyecto, quien ha declarado tener autorización de distribución. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
 
 En Detective, elige una de las ocho categorías o escribe una palabra. Selecciona una sugerencia para aplicar la pista. Por ejemplo, «volador» permite escoger entre el tipo aire y el rasgo alas. Varios colores admiten cualquiera de ellos. Al añadir otra categoría también debe coincidir. Se puede deshacer incluso después de limpiar las pistas.

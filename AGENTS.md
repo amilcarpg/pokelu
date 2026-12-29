@@ -3,7 +3,7 @@
 ## Fuente de verdad
 
 1. Leer docs/PRODUCT.md para entender el propósito.
-2. Leer docs/specs/SPEC-V1.md para requisitos y criterios de aceptación vigentes.
+2. Leer docs/specs/SPEC-V2.md para el alcance V2 aprobado y docs/specs/SPEC-V1.md para la base que se conserva.
 3. Leer docs/ARCHITECTURE.md para restricciones técnicas.
 4. Consultar docs/ROADMAP.md solo como contexto. No autoriza construir V2+.
 

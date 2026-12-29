@@ -1,5 +1,7 @@
 # Poke Lu — Arquitectura técnica V1
 
+Referencia de la base V1 cerrada por el usuario. Las extensiones autorizadas para la versión en curso se describen en [SPEC-V2.md](specs/SPEC-V2.md); las exclusiones de voz y LLM de este documento corresponden a V1.
+
 Versión documental: 1.1 · 28/12/2026 · Stack y alcance aprobados
 
 ## Stack

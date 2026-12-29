@@ -2,6 +2,7 @@ import { defineConfig } from '@playwright/test'
 
 export default defineConfig({
   testDir: './e2e',
+  testIgnore: 'saved-audio.spec.ts',
   workers: 3,
   projects: (['chromium','firefox','webkit'] as const).map(browserName => ({
     name: browserName, use: { browserName }

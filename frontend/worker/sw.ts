@@ -1,4 +1,4 @@
-export {}
+import { audioRange } from './audio-range'
 declare const self: ServiceWorkerGlobalScope & {
   __WB_MANIFEST: { url:string, revision:string }[]
 }
@@ -97,7 +97,8 @@ self.addEventListener('fetch', event => {
   const file = files.find(entry => entry.url === url.href)
   if (file) event.respondWith((async () => {
     try {
-      return await verified(await caches.open(await version), file)
+      const response = await verified(await caches.open(await version), file)
+      return file.url.endsWith('.wav') ? audioRange(response, request.headers.get('Range')) : response
     } catch {
       await report(0, true)
       return Response.error()

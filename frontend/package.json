@@ -8,6 +8,8 @@
     "test": "vitest run tests",
     "build": "python ../scripts/validate_catalog.py && npm run check && vite build",
     "build:private": "python ../scripts/validate_catalog.py && vite build --mode private-preview",
+    "build:voices": "python ../scripts/validate_catalog.py && python ../scripts/assets/validate_name_audio.py ../scripts/tmp/voices/names --complete && npm run check && vite build --mode voice-preview",
+    "preview:voices": "vite preview --mode voice-preview --host 127.0.0.1 --port 4181 --strictPort",
     "preview:private": "vite preview --mode private-preview --host 127.0.0.1 --port 4180 --strictPort",
     "preview": "vite preview",
     "e2e": "playwright test"
