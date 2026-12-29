@@ -50,9 +50,11 @@ def test_daily_budget_and_missing_configuration(monkeypatch):
 
 
 @pytest.mark.parametrize('status,content,expected', [
-    (200, '{"pokemonId":7,"reason":"Tortuga azul"}', 200),
-    (200, '{"pokemonId":25,"reason":"Fuera de candidatos"}', 502),
-    (200, '{"pokemonId":152,"reason":"Otra generación"}', 502),
+    (200, '{"pokemonName":"Squirtle","reason":"Tortuga azul"}', 200),
+    (200, '{"pokemonName":"Pikachu","reason":"Fuera de candidatos"}', 502),
+    (200, '{"pokemonName":"Chikorita","reason":"Otra generación"}', 502),
+    (200, '{"pokemonName":"Inventado","reason":"Nombre inexistente"}', 502),
+    (200, '{"pokemonId":13,"reason":"No aceptar numeración del modelo"}', 502),
     (200, 'texto inválido', 502), (402, '', 503), (429, '', 429),
 ])
 def test_provider_contract(monkeypatch, status, content, expected):
@@ -60,7 +62,7 @@ def test_provider_contract(monkeypatch, status, content, expected):
     def handler(request):
         sent = json.loads(request.content)
         assert sent['model'] == 'ministral-8b-2512'
-        assert json.loads(sent['messages'][1]['content']) == {'clues': ['azul'], 'candidateIds': [7, 8]}
+        assert json.loads(sent['messages'][1]['content']) == {'clues': ['azul'], 'candidateNames': ['Squirtle', 'Wartortle']}
         return httpx.Response(status, json={'choices': [{'message': {'content': content}}]})
     monkeypatch.setenv('MISTRAL_API_KEY', 'test-only')
     monkeypatch.setattr(detective.httpx, 'AsyncClient', lambda **kwargs: real_client(transport=httpx.MockTransport(handler), **kwargs))
@@ -72,4 +74,29 @@ def test_provider_contract(monkeypatch, status, content, expected):
             with pytest.raises(HTTPException) as error:
                 await detective.ask_mistral(body)
             assert error.value.status_code == expected
+    asyncio.run(check())
+
+
+def test_name_catalog_matches_source():
+    from pathlib import Path
+    original = json.loads((Path(__file__).parents[2] / 'scripts/data/species.json').read_text(encoding='utf-8'))
+    assert detective.CATALOG == [{'id': row['id'], 'name': row['name']} for row in original['entries']]
+    assert len(detective.NAME_IDS) == 151
+
+
+@pytest.mark.parametrize('ids,expected', [
+    (list(range(1,152)), {'clues': ['azul']}),
+    (list(range(2,152)), {'clues': ['azul'], 'excludedNames': ['Bulbasaur']}),
+])
+def test_compact_context_without_catalog(monkeypatch, ids, expected):
+    real_client = httpx.AsyncClient
+    def handler(request):
+        sent = json.loads(request.content)
+        assert json.loads(sent['messages'][1]['content']) == expected
+        return httpx.Response(200,json={'choices':[{'message':{'content':'{"pokemonName":"Wartortle","reason":"Tortuga azul"}'}}]})
+    monkeypatch.setenv('MISTRAL_API_KEY', 'test-only')
+    monkeypatch.setattr(detective.httpx,'AsyncClient',lambda **kwargs:real_client(transport=httpx.MockTransport(handler),**kwargs))
+    async def check():
+        answer=await detective.ask_mistral(detective.GuessRequest(clues=['azul'],candidateIds=ids))
+        assert answer.pokemonId == 8
     asyncio.run(check())
