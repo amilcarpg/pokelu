@@ -65,14 +65,14 @@
         <h3>{row.riddles[level].text}</h3>
       {:else}
         <Portrait {row} hidden silhouette={mode === 1} />
-        <button class="cover" aria-label="Mostrar respuesta" onclick={() => revealed = true}></button>
+        <button class="cover" aria-label="Mostrar respuesta" data-effect="reveal" onclick={() => revealed = true}></button>
       {/if}
     {/key}
   </div>
   {#if revealed && (!revealWithVoice || namesEnabled)}
     <ReadAloud id={row.id} text={row.name} label="Escuchar nombre" autoplay={revealWithVoice} controls={!revealWithVoice}/>
   {/if}
-  <button class="primary" onclick={advance}>
+  <button class="primary" data-effect={revealed ? 'tap' : 'reveal'} onclick={advance}>
     {!revealed ? 'Revelar' : index === deck.length - 1 ? 'Nueva ronda' : 'Siguiente'}
   </button>
 {/if}

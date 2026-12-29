@@ -1,4 +1,7 @@
 import { expect, test } from '@playwright/test'
+import { quietAudio } from './quiet-audio'
+
+test.beforeEach(async ({ page }) => { await quietAudio(page) })
 
 // Run against the public build with imported names, or the local voice preview.
 

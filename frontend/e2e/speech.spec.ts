@@ -13,7 +13,7 @@ async function stubReader(page: Page) {
       constructor(public text: string) {}
     } })
     HTMLMediaElement.prototype.play = function () {
-      state.spoken.push(document.querySelector('.stage h3')?.textContent?.trim() ?? '')
+      if (this.src.includes('/art/names/')) state.spoken.push(document.querySelector('.stage h3')?.textContent?.trim() ?? '')
       return Promise.resolve()
     }
     HTMLMediaElement.prototype.pause = function () { state.stops++ }

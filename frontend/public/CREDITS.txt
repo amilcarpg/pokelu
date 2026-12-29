@@ -4,3 +4,5 @@ Poke Lu es un proyecto independiente sin afiliación oficial.
 
 MVP con recursos de prueba. Audio de nombres generado localmente con Microsoft Sabina Desktop (es-MX), Windows System.Speech.
 Publicación provisional aprobada por el responsable del proyecto. Permisos definitivos y revisión auditiva completa pendientes; no se redistribuye el motor de voz de Windows.
+
+Efectos de interfaz originales generados con Sound para Poke Lu: toque y revelado, sin referencias a sonidos de juegos existentes. Adaptación de los WAV a mono PCM de 24 kHz; originales y archivos de continuación conservados localmente fuera del repositorio.

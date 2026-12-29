@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "source": "Sound: original generated non-musical interface effects",
+  "description": "Soft bubble tap and airy paper reveal; no music, speech, or existing game sounds requested.",
+  "mvpUseApproved": true,
+  "mvpUseReference": "User requested original sound effects and selected more ChatGPT/Codex; MVP policy in AGENTS.md.",
+  "auditoryReview": false,
+  "reviewNote": "Decoding, duration, levels and non-silence checked; audio listening unavailable in this session.",
+  "entries": [
+    {
+      "name": "tap",
+      "file": "tap.wav",
+      "seconds": 0.4,
+      "sha256": "0ecef6d5599e28f75e194226ee560018b156058867ae43b5cf93ca7bfdecfc44"
+    },
+    {
+      "name": "reveal",
+      "file": "reveal.wav",
+      "seconds": 0.8,
+      "sha256": "b70bfd0fd1782a11d5a3b51d9dbe2016db3b91da7bffd0ca72dbd4aef7e556d8"
+    }
+  ]
+}

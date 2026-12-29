@@ -87,7 +87,7 @@
   <div class="summary">
     <strong aria-live="polite">{candidates.length} {candidates.length === 1 ? 'candidato' : 'candidatos'}</strong>
     {#if candidates.length}
-      <button class="primary" aria-expanded={show} onclick={reveal}>{show ? 'Ocultar' : candidates.length === 1 ? 'Revelar' : 'Ver candidatos'}</button>
+      <button class="primary" data-effect={show ? 'tap' : 'reveal'} aria-expanded={show} onclick={reveal}>{show ? 'Ocultar' : candidates.length === 1 ? 'Revelar' : 'Ver candidatos'}</button>
     {:else}
       <span>Quita una pista o usa Deshacer.</span>
     {/if}
