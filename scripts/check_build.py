@@ -5,6 +5,9 @@ DIST = Path(__file__).resolve().parents[1] / "frontend/dist"
 
 
 def check(directory: Path) -> int:
+    images = directory / "art/pokemon"
+    if sorted(p.name for p in images.glob("*.webp")) != [f"{i:03}.webp" for i in range(1, 152)]:
+        raise ValueError("Faltan imágenes del catálogo")
     for name in ("index.html", "manifest.webmanifest", "sw.js", "icon-192.png", "icon-512.png"):
         if not (directory / name).is_file():
             raise ValueError(f"Falta {name}")

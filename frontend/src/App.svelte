@@ -3,6 +3,7 @@
   import Round from './Round.svelte'
   import Detective from './Detective.svelte'
   import Offline from './Offline.svelte'
+  import { entries, provisional } from './lib/game'
 
   const modes = ['Descubre','Silueta','Adivinanzas','Detective']
   let mode = $state(-1)
@@ -49,5 +50,9 @@
       {/if}
     </section>
   {/if}
-  <footer hidden={mode >= 0}>Demo con 3 criaturas originales<Offline/></footer>
+  <footer hidden={mode >= 0}>
+    {entries.length} especies · {entries.length * entries[0].riddles.length} adivinanzas
+    {#if provisional}<div>Imágenes provisionales</div>{/if}
+    <Offline/>
+  </footer>
 </main>

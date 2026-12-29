@@ -1,7 +1,9 @@
-"""Validate the original demo fixtures before bundling them."""
+"""Validate the local catalog before bundling. Demo helpers remain test fixtures."""
 import json
+import unicodedata
 from pathlib import Path
 from xml.etree import ElementTree
+from catalog.build_catalog import DATA, validate as validate_species
 
 FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
 
@@ -54,9 +56,47 @@ def read_demo() -> dict:
     return demo
 
 
+def validate_release() -> None:
+    def normalized(text: str) -> str:
+        return "".join(c for c in unicodedata.normalize("NFKD", text.casefold()) if c.isalnum())
+
+    catalog = json.loads((DATA / "species.json").read_text(encoding="utf-8"))
+    clues = json.loads((DATA / "riddles.json").read_text(encoding="utf-8"))
+    labels = json.loads((FRONTEND / "src/labels.json").read_text(encoding="utf-8"))
+    art = FRONTEND / "src/assets/pokemon"
+    meta = json.loads((art / "metadata.json").read_text(encoding="utf-8"))
+    square = (DATA.parent / "assets/square.webp").read_bytes()
+    require(catalog["schemaVersion"] == clues["schemaVersion"] == 1
+            and catalog["catalogVersion"] == clues["catalogVersion"], "Versiones incompatibles")
+    validate_species(catalog["entries"])
+    groups = {r["id"]: r["riddles"] for r in clues["entries"]}
+    require(len(groups) == len(clues["entries"]) == len(labels) == 151, "Colección incompleta")
+    texts = set()
+    for row, label in zip(catalog["entries"], labels, strict=True):
+        i = row["id"]
+        require(i == label["id"] and row["name"] == label["name"], f"ID o nombre incorrecto {i}")
+        for field in ("animals", "traits"):
+            require(isinstance(label[field], list) and all(isinstance(v, str) and v for v in label[field]), field)
+        image = (art / f"{i:03}.webp").read_bytes()
+        require(image[:4] == b"RIFF" and image[8:12] == b"WEBP"
+                and int.from_bytes(image[4:8], "little") + 8 == len(image), f"WebP inválido {i}")
+        if meta["provisional"]:
+            require(image == square, f"Imagen {i} sin registro de autorización")
+        else:
+            from hashlib import sha256
+            require(meta["files"][str(i)] == sha256(image).hexdigest(), f"Imagen sin verificar {i}")
+        require(len(groups[i]) == 3 and {c["difficulty"] for c in groups[i]} ==
+                {"Fácil", "Intermedia", "Difícil"}, f"Niveles incompletos {i}")
+        for clue in groups[i]:
+            key = normalized(clue["text"])
+            require(bool(key) and normalized(row["name"]) not in key and key not in texts,
+                    f"Pista incorrecta {i}")
+            texts.add(key)
+
+
 if __name__ == "__main__":
     try:
-        validate(read_demo(), FRONTEND / "public")
+        validate_release()
     except (KeyError, TypeError, ValueError, OSError, ElementTree.ParseError) as error:
         raise SystemExit(f"Catálogo rechazado: {error}") from error
-    print("Demo validada: 3 criaturas originales, 9 pistas.")
+    print("Catálogo validado: 151 especies, 151 WebP y 453 adivinanzas.")

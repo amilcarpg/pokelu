@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { entries, shuffle } from './lib/game'
+  import { entries, provisional, shuffle } from './lib/game'
   import { levels } from './lib/riddles'
   import Portrait from './Portrait.svelte'
 
@@ -33,10 +33,14 @@
   </div>
 {:else}
   <p>{#if mode === 2}{levels[level]} · {/if}{index+1} de {deck.length}</p>
+  {#if mode !== 2 && provisional}
+    <small>Imágenes provisionales · Todos los cuadrados son iguales.</small>
+  {/if}
   <div class="stage" aria-live="polite">
     {#key row.id}
       {#if revealed}
         <Portrait {row}/>
+        <small>#{String(row.id).padStart(3,'0')}</small>
         <h3>{row.name}</h3>
         {#if mode === 2}<p class="answered">{row.riddles[level].text}</p>{/if}
       {:else if mode === 2}

@@ -1,9 +1,19 @@
-import demo from '../demo.json'
-import clues from '../demo-riddles.json'
+import catalog from '../../../scripts/data/species.json'
+import clues from '../../../scripts/data/riddles.json'
+import labels from '../labels.json'
+import art from '../assets/pokemon/metadata.json'
 import { joinRiddles } from './riddles'
 import { synonyms } from './vocabulary'
 
-export const entries = joinRiddles(demo, clues)
+const labelsById = new Map(labels.map(row => [row.id, row]))
+export const provisional = art.provisional && import.meta.env.MODE !== 'private-preview'
+export const entries = joinRiddles(catalog, clues).map(row => {
+  const label = labelsById.get(row.id)
+  if (!label || label.name !== row.name) throw new Error('Ficha incorrecta para ' + row.id)
+  const folder = import.meta.env.DEV ? 'src/assets/pokemon' : 'art/pokemon'
+  const image = folder + '/' + String(row.id).padStart(3, '0') + '.webp'
+  return {...row, ...label, image}
+})
 export type Entry = typeof entries[number]
 
 export function shuffle<T>(items: readonly T[]): T[] {
@@ -49,7 +59,7 @@ function indexOption(option: Hint) {
 }
 
 const index = options.map(indexOption)
-// Una palabra conocida puede no tener candidatos en el catálogo de muestra.
+// El diccionario también reconoce palabras sin candidatos disponibles.
 const dictionary = fields.flatMap(field =>
   Object.keys(synonyms[field]).map(value => indexOption({field, value}))
 )

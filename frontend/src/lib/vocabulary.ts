@@ -22,7 +22,7 @@ export const synonyms: Record<string, Record<string, string[]>> = {
   traits: {
     alas: ['volador', 'alada', 'alado', 'con alas', 'vuela'], bigotes: ['bigote', 'con bigotes', 'bigotudo'],
     'orejas largas': ['orejudo', 'orejuda', 'con orejas largas'], 'orejas en punta': ['orejas puntiagudas'],
-    redonda: ['redondo', 'circular', 'forma redonda', 'bolita'], pico: ['con pico'],
+    esférica: ['redondo', 'redonda', 'circular', 'forma redonda', 'bolita'], pico: ['con pico'],
     plumas: ['plumaje', 'emplumado'], cuernos: ['cuerno', 'con cuernos'],
     cola: ['rabo', 'con cola'], caparazón: ['coraza', 'con caparazón']
   },

@@ -1,6 +1,6 @@
 # Poke Lu — Generación I
 
-V1 en desarrollo. La demo local permite probar los cuatro modos con tres criaturas originales y nueve pistas de prueba. Las ilustraciones SVG y las pistas se crearon para esta demo. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
+V1 en desarrollo. Los cuatro modos usan 151 fichas. Adivinanzas incluye 453 pistas en tres niveles. La versión pública usa cuadrados provisionales idénticos. Consulta [la guía de imágenes](docs/IMAGENES.md) para probar las ilustraciones en tu PC. Las fuentes locales incluyen sus licencias OFL en `frontend/public/`.
 
 En Detective, elige una de las ocho categorías o escribe una palabra. Selecciona una sugerencia para aplicar la pista. Por ejemplo, «volador» permite escoger entre el tipo aire y el rasgo alas. Varios colores admiten cualquiera de ellos. Al añadir otra categoría también debe coincidir. Se puede deshacer incluso después de limpiar las pistas.
 
@@ -55,7 +55,7 @@ npm run build
 npm run e2e
 ```
 
-El build valida el catálogo de muestra, sus pistas y sus imágenes, comprueba tipos y genera `frontend/dist/`. El modo Adivinanzas combina `demo.json` y `demo-riddles.json` por versión, ID y dificultad. Vitest comprueba por separado la correspondencia de los 453 textos con las 151 fichas. Playwright verifica las nueve pistas de la demo en los tres niveles. El archivo local `.env` se mantiene en la raíz. La demo y el build no requieren credenciales. La variable de `.env.example` queda reservada para la preparación de adivinanzas.
+El build valida el catálogo, las 453 pistas y las 151 imágenes, comprueba tipos y genera `frontend/dist/`. Playwright recorre los tres niveles completos. El archivo local `.env` se mantiene en la raíz. La demo y el build no requieren credenciales. La variable de `.env.example` queda reservada para la preparación de adivinanzas.
 
 ## Despliegue
 
@@ -67,13 +67,13 @@ Para probar la PWA localmente ejecuta `npm run preview` después del build. Espe
 
 ### Ilustraciones provisionales (RG07 y CP08)
 
-Los archivos `frontend/src/assets/pokemon/001.webp` a `151.webp` son copias del mismo cuadrado original de Poke Lu, versión 2 del 28/12/2026. La plantilla `scripts/assets/square.webp` mide 512 × 512 px y tiene fondo transparente. El número del archivo corresponde al ID del catálogo. No se incluyen en el paquete de la demo hasta que se conecte el catálogo.
+Los archivos `frontend/src/assets/pokemon/001.webp` a `151.webp` son copias del mismo cuadrado original de Poke Lu, versión 2 del 28/12/2026. La plantilla `scripts/assets/square.webp` mide 512 × 512 px y tiene fondo transparente. El número del archivo corresponde al ID del catálogo. El paquete público incluye un archivo por ID.
 
-Para recuperar dibujos faltantes, ejecuta `scripts/.venv/Scripts/python scripts/assets/create_squares.py` desde la raíz. Se conservan todos los archivos existentes. Para sustituir un dibujo, documenta el permiso del recurso nuevo y guarda su WebP transparente con el mismo nombre. El registro de origen anterior solo se aplica a los cuadrados originales.
+Para recuperar dibujos faltantes, ejecuta `scripts/.venv/Scripts/python scripts/assets/create_squares.py` desde la raíz. Se conservan todos los archivos existentes. Para sustituir el lote, sigue la [guía de imágenes](docs/IMAGENES.md). El registro de origen anterior solo se aplica a los cuadrados originales.
 
 ### Catálogo
 
-Desde `scripts/`, ejecuta `python catalog/fetch_pokemon.py` y `python catalog/build_catalog.py` para reconstruir las 151 fichas técnicas de PokéAPI en `data/species.json`. Estas fichas tienen pendiente la revisión visual y quedan fuera de la demo.
+Desde `scripts/`, ejecuta `python catalog/fetch_pokemon.py` y `python catalog/build_catalog.py` para reconstruir las 151 fichas técnicas de PokéAPI en `data/species.json`. Estas fichas tienen pendiente la revisión visual.
 
 Los siguientes utilitarios usan el entorno virtual de scripts. Mantén los materiales locales en `scripts/tmp/input/`, fuera de Git.
 
@@ -83,7 +83,7 @@ Los siguientes utilitarios usan el entorno virtual de scripts. Mantén los mater
 
 ### Reutilizar la herramienta de adivinanzas
 
-La colección de texto [riddles.json](scripts/data/riddles.json) tiene 453 pistas de las 151 fichas. Los borradores se generaron con Ministral 8B y se editaron para corregir datos, mejorar la lectura en voz alta y distinguir las tres dificultades. La revisión editorial de Codex y las comprobaciones de CP04 no sustituyen la aprobación humana. El conjunto sigue separado de la demo pública.
+La colección de texto [riddles.json](scripts/data/riddles.json) tiene 453 pistas de las 151 fichas. Los borradores se generaron con Ministral 8B y se editaron para corregir datos, mejorar la lectura en voz alta y distinguir las tres dificultades. La revisión editorial de Codex y las comprobaciones de CP04 no sustituyen la aprobación humana.
 
 El modelo predeterminado es `ministral-8b-latest`. Puedes elegir otro modelo de Mistral mediante la variable de entorno `MISTRAL_MODEL`. La exportación conserva el conjunto anterior si los datos coinciden y se detiene si el resultado es distinto para evitar perder una edición.
 

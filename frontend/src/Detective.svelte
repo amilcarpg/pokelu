@@ -14,12 +14,15 @@
   let show = $state(false)
   let results = $state<HTMLDivElement>()
   let input = $state<HTMLInputElement>()
-  const swatches: Record<string, string> = { rosa:'#ff98b9', azul:'#75bfff', amarillo:'#ffdb55' }
+  const swatches: Record<string, string> = {
+    rosa:'#ff98b9', azul:'#75bfff', amarillo:'#ffdb55', verde:'#78d09e', rojo:'#eb6b74',
+    blanco:'#fff', marrón:'#a26b50', morado:'#af83ec', gris:'#b3b6c2', negro:'#282338'
+  }
 
   async function reveal() {
     show = !show
     await tick()
-    results?.scrollIntoView({block:'nearest'})
+    results?.scrollIntoView({block:'start'})
   }
 
   function selected(option: Hint) {
@@ -91,7 +94,7 @@
   {#if show}
     <div class="results" bind:this={results} aria-live="polite">
       {#each candidates as row (row.id)}
-        <div><Portrait {row}/><strong>{row.name}</strong></div>
+        <div><Portrait {row} lazy/><small>#{String(row.id).padStart(3,'0')}</small><strong>{row.name}</strong></div>
       {/each}
     </div>
   {/if}
@@ -119,7 +122,7 @@
   .options p { margin:0 }
   .options button,.chips button { display:inline-flex; align-items:center; gap:6px; padding:6px 14px; min-height:44px; font-weight:800; border-radius:24px }
   .options button[aria-pressed=false] { border:2px solid #e4ddef; background:white }
-  .swatch { width:18px; height:18px; border-radius:50%; box-shadow:inset 0 -2px #0001 }
+  .swatch { width:18px; height:18px; border-radius:50%; box-shadow:inset 0 0 0 1px #0002 }
   .tools,.summary { display:flex; align-items:center; gap:6px; flex-wrap:wrap }
   .tools { margin:6px 0 }
   .tools h3 { margin:0 auto 0 0; font-size:clamp(17px,4vw,21px) }
@@ -133,7 +136,9 @@
   .summary strong { font:600 clamp(17px,4.6vw,23px) 'Fredoka Variable', sans-serif }
   .summary .primary { font-size:18px; padding:9px 18px }
   .summary span { max-width:52%; font-size:14px }
-  .results { margin-top:14px; text-align:center; padding-bottom:8px; scroll-margin:20px }
+  .results { margin-top:14px; text-align:center; padding-bottom:8px; scroll-margin:90px; max-height:55svh; overflow-y:auto }
+  .results small { display:block }
+  .results strong { overflow-wrap:anywhere }
   .results>div { background:#fff6e4; padding:8px; border-radius:22px; flex:1 0 115px; max-width:200px }
   .results>div:nth-child(3n+2) { background:#f2ecff }
   .results>div:nth-child(3n) { background:#ffeaf3 }

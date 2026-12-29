@@ -7,9 +7,10 @@ test('CP01 conserva 151 elementos únicos', () => {
 })
 test('CP05 OR por dimensión, AND entre dimensiones', () => {
   const colors = [...search('azul'), ...search('rosa')]
-  expect(entries.filter(row => matches(row, colors))).toHaveLength(2)
-  expect(entries.filter(row => matches(row, [...colors, ...search('gato')]))).toEqual([entries[1]])
-  expect(entries.filter(row => matches(row, [...colors, ...search('ave')]))).toHaveLength(0)
+  expect(entries.filter(row => matches(row, colors))).toEqual(entries.filter(row =>
+    row.colors.includes('azul') || row.colors.includes('rosa')))
+  expect(entries.filter(row => matches(row, [...colors, ...search('tortuga')])).map(row=>row.id)).toEqual([7,8,9])
+  expect(entries.filter(row => matches(row, [...colors, ...search('gato')]))).toHaveLength(0)
 })
 test('CP07 términos completos, sinónimos y ambigüedad', () => {
   expect(search(' PAJARO ')).toEqual(search('ave'))
@@ -19,7 +20,7 @@ test('CP07 términos completos, sinónimos y ambigüedad', () => {
   expect(search('paja', true)).toEqual(search('ave'))
   expect(search('me gusta el gato')).toEqual([])
   expect(search('inexistente', true)).toEqual([])
-  expect(search('forma redonda')).toEqual([{field:'traits',value:'redonda'}])
+  expect(search('forma redonda')).toEqual([{field:'traits',value:'esférica'}])
   expect(search('felino')).toEqual(search('michi'))
 })
 
@@ -35,10 +36,10 @@ test('CP05 las ocho dimensiones tienen valores accesibles por el buscador', () =
   }
 })
 
-test('CP07 una pista conocida puede no tener candidatos', () => {
-  for (const term of ['caballo','fuego','grande']) {
-    const hints = search(term)
-    expect(hints).toHaveLength(1)
-    expect(entries.filter(row => matches(row,hints))).toEqual([])
-  }
+test('CP07 caballo y fuego coinciden con dos fichas y el tamaño las restringe', () => {
+  const pair = [...search('caballo'), ...search('fuego')]
+  expect(entries.filter(row=>matches(row,pair)).map(row=>row.id)).toEqual([77,78])
+  expect(entries.filter(row=>matches(row,[...pair,...search('grande')]))).toHaveLength(0)
+  expect(entries).toHaveLength(151)
+  expect(entries.flatMap(row=>row.riddles)).toHaveLength(453)
 })

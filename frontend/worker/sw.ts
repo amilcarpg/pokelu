@@ -51,10 +51,21 @@ async function prepare() {
   let done = 0
   try {
     const cache = await caches.open(await version)
-    for (const file of files) {
-      await verified(cache, file, true)
-      await report(++done)
+    let next = 0
+    let failed = false
+    async function download() {
+      while (!failed && next < files.length) {
+        const file = files[next++]
+        try {
+          await verified(cache, file, true)
+          if (!failed) await report(++done)
+        } catch {
+          failed = true
+        }
+      }
     }
+    await Promise.all(Array.from({length: 4}, download))
+    if (failed) await report(done, true)
   } catch {
     await report(done, true)
   }

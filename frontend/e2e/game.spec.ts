@@ -1,11 +1,11 @@
 import { test, expect } from '@playwright/test'
-import demo from '../src/demo.json' with { type: 'json' }
-import clues from '../src/demo-riddles.json' with { type: 'json' }
+import catalog from '../../scripts/data/species.json' with { type: 'json' }
+import clues from '../../scripts/data/riddles.json' with { type: 'json' }
 
 
 
 test.beforeEach(async ({ page }, info) => {
-  if (info.title.startsWith('CP10')) await page.route('**/art/*.svg', route => route.abort())
+  if (info.title.startsWith('CP10')) await page.route('**/art/pokemon/*.webp', route => route.abort())
   page.on('pageerror', error => { throw error })
   await page.goto('./')
 })
@@ -21,45 +21,56 @@ test('CP11 menú adaptable', async ({ page }, info) => {
 })
 
 for (const mode of ['Descubre','Silueta','Adivinanzas']) {
-  test('Ronda completa de ' + mode, async ({ page }) => {
-    await page.getByText(mode).click()
+  test('Ronda de 151 en ' + mode, async ({ page }) => {
+    await page.getByRole('button',{name:mode,exact:true}).click()
     if (mode === 'Adivinanzas') await page.getByText('Fácil').click()
-    const seen = new Set()
-    for (let i = 0; i < 3; i++) {
-      await expect(page.getByText(/^(Mimo|Brisa|Pipo)$/)).toHaveCount(0)
-      if (mode === 'Silueta') await expect(page.locator('.portrait')).toHaveCSS('filter','brightness(0)')
-      if (mode === 'Adivinanzas') await expect(page.locator('img')).toHaveCount(0)
-      await page.getByRole('button',{name: mode === 'Descubre' ? 'Mostrar respuesta' : 'Revelar'}).click()
-      await expect(page.locator('.portrait')).toHaveCSS('filter','none')
-      seen.add(await page.locator('h3').innerText())
-      await page.getByText(i === 2 ? 'Nueva ronda' : 'Siguiente').click()
-    }
-    expect(seen.size).toBe(3)
+    await expect(page.getByText(/1 de 151$/)).toBeVisible()
+    if (mode === 'Silueta') await expect(page.locator('.portrait')).toHaveCSS('filter','brightness(0)')
+    if (mode === 'Adivinanzas') await expect(page.locator('img')).toHaveCount(0)
+    await page.getByRole('button',{name: mode === 'Descubre' ? 'Mostrar respuesta' : 'Revelar'}).click()
+    await expect(page.locator('.portrait')).toHaveCSS('filter','none')
+    const name = await page.locator('.stage h3').innerText()
+    const row = catalog.entries.find(item => item.name === name)!
+    await expect(page.locator('.portrait')).toHaveAttribute('src','/pokelu/art/pokemon/'+String(row.id).padStart(3,'0')+'.webp')
+    await page.getByText('Siguiente').click()
+    await expect(page.getByText(/2 de 151$/)).toBeVisible()
+    await expect(page.getByText(name,{exact:true})).toHaveCount(0)
     await page.getByText('Menú').click()
-    await expect(page.getByText(mode)).toBeVisible()
+    await expect(page.getByRole('button',{name:mode,exact:true})).toBeVisible()
   })
 }
 
-test('CP04 cada pista revela la respuesta correcta en los tres niveles', async ({page}) => {
+test('CP04 cada una de las 453 pistas revela su respuesta en una ronda sin repetir', async ({page}) => {
+  test.setTimeout(90000)
   await page.setViewportSize({width:360,height:740})
-  await page.getByText('Adivinanzas').click()
+  await page.getByRole('button',{name:'Adivinanzas',exact:true}).click()
   for (const level of ['Fácil','Intermedia','Difícil']) {
     await page.getByRole('button',{name:level,exact:true}).click()
-    const seen = new Set<number>()
-    for (let i=0; i<demo.entries.length; i++) {
-      const text = await page.locator('.stage h3').innerText()
-      const group = clues.entries.find(row => row.riddles.some(c => c.difficulty === level && c.text === text))
-      const answer = demo.entries.find(row => row.id === group?.id)!
-      expect(answer).toBeDefined()
-      expect(seen.has(answer.id)).toBe(false)
-      seen.add(answer.id)
-      await expect(page.locator('.stage img')).toHaveCount(0)
-      await expect(page.locator('.stage')).not.toContainText(answer.name)
-      await page.getByText('Revelar').click()
-      await expect(page.locator('.stage h3')).toHaveText(answer.name)
-      await expect(page.getByRole('img',{name:answer.name})).toHaveAttribute('src','/pokelu/'+answer.image)
-      await expect(page.locator('.answered')).toHaveText(text)
-      await page.getByText(i+1 === demo.entries.length ? 'Nueva ronda' : 'Siguiente').click()
+    const rounds = await page.evaluate(async () => {
+      const data = []
+      const click = async () => {
+        document.querySelector<HTMLButtonElement>('.primary')!.click()
+        await Promise.resolve()
+      }
+      for (let i=0; i<151; i++) {
+        if (document.querySelector('.stage img')) throw Error('Imagen visible antes de revelar')
+        const clue = document.querySelector('.stage h3')!.textContent!
+        await click()
+        const answer = document.querySelector('.stage h3')!.textContent!
+        const image = document.querySelector('.stage img')!.getAttribute('src')
+        const next = document.querySelector('.primary')!.textContent!.trim()
+        data.push({clue,answer,image,next})
+        await click()
+      }
+      return data
+    })
+    expect(new Set(rounds.map(r => r.answer)).size).toBe(151)
+    for (const [i, round] of rounds.entries()) {
+      const answer = catalog.entries.find(row => row.name === round.answer)!
+      const group = clues.entries.find(entry => entry.id === answer.id)!
+      expect(round.clue).toBe(group.riddles.find(r => r.difficulty === level)!.text)
+      expect(round.image).toBe('/pokelu/art/pokemon/'+String(answer.id).padStart(3,'0')+'.webp')
+      expect(round.next).toBe(i===150 ? 'Nueva ronda' : 'Siguiente')
     }
   }
 })
@@ -67,23 +78,26 @@ test('CP04 cada pista revela la respuesta correcta en los tres niveles', async (
 test('CP06 y CP07 pistas reversibles', async ({page}) => {
   await page.getByText('Detective').click()
   await page.getByText('azul',{exact:true}).click()
-  await page.getByRole('searchbox').fill('PÁJARO')
-  await page.getByText('Animal · ave').click()
-  await expect(page.getByText('0 candidatos')).toBeVisible()
+  await page.getByRole('searchbox').fill('tortuga')
+  await page.getByText('Animal · tortuga').click()
+  await expect(page.getByText('3 candidatos',{exact:true})).toBeVisible()
+  await page.getByRole('searchbox').fill('mediano')
+  await page.getByText('Tamaño · mediano').click()
+  await expect(page.getByText('2 candidatos',{exact:true})).toBeVisible()
   await page.getByRole('button',{name:'Deshacer'}).click()
-  await page.getByText('Revelar').click()
-  await expect(page.getByText('Brisa')).toBeVisible()
+  await page.getByText('Ver candidatos').click()
+  await expect(page.locator('.results strong')).toHaveText(catalog.entries.slice(6,9).map(row=>row.name))
   await page.getByRole('button',{name:'Quitar azul'}).click()
   await page.getByRole('button',{name:'Deshacer'}).click()
   await page.getByText('Limpiar').click()
-  await expect(page.getByText('3 candidatos')).toBeVisible()
+  await expect(page.getByText('151 candidatos')).toBeVisible()
 })
 
 test('CP10 recurso ausente', async ({page}) => {
 
   await page.getByText('Descubre').click()
   await expect(page.getByRole('alert')).toBeVisible()
-  await page.unroute('**/art/*.svg')
+  await page.unroute('**/art/pokemon/*.webp')
   await page.getByText('Reintentar').click()
   await expect(page.getByRole('img')).toBeVisible()
 })
