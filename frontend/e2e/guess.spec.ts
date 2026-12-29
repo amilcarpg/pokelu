@@ -21,17 +21,18 @@ test('typed clues, rejected candidates, success and offline fallback', async ({p
       return
     }
     sent.push(route.request().postDataJSON())
-    await route.fulfill({headers,json:{pokemonId:sent.length === 1 ? 7 : 8,reason:'Parece una tortuga azul.'}})
+    await route.fulfill({headers,json:{pokemonId:sent.length === 1 ? 7 : 8}})
   })
   const region = page.getByRole('region',{name:'Detective con Mistral'})
   await region.getByLabel('Describe tu Pokémon').fill('Es azul y parece una tortuga')
   expect(sent).toHaveLength(0)
   await region.getByRole('button',{name:'Interpretar',exact:true}).click()
   await expect(region.getByText('Squirtle',{exact:true})).toBeVisible()
+  await region.getByLabel('Describe tu Pokémon').fill('Tiene una cola grande')
   await region.getByRole('button',{name:'No, prueba otro'}).click()
   await expect(region.getByText('Wartortle',{exact:true})).toBeVisible()
   expect(sent[1].candidateIds).not.toContain(7)
-  expect(sent[1].clues).toEqual(sent[0].clues)
+  expect(sent[1].clues).toEqual([...sent[0].clues, 'Tiene una cola grande'])
   await region.getByRole('button',{name:'Sí, ese es'}).click()
   await expect(region.getByText('✦ ✓ ✦ ¡Lo encontramos!')).toBeVisible()
   await region.getByRole('button',{name:'Nueva búsqueda'}).click()
@@ -52,7 +53,7 @@ test('cancel and changed filters ignore late proposals', async ({page}) => {
       return
     }
     await new Promise(resolve => setTimeout(resolve,500))
-    await route.fulfill({headers,json:{pokemonId:7,reason:'Tortuga azul'}}).catch(() => {})
+    await route.fulfill({headers,json:{pokemonId:7}}).catch(() => {})
   })
   const region = page.getByRole('region',{name:'Detective con Mistral'})
   await region.getByLabel('Describe tu Pokémon').fill('azul')

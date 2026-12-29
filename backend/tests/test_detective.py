@@ -12,7 +12,7 @@ def test_api_validation_and_budget(monkeypatch):
     calls = []
     async def provider(body):
         calls.append(body)
-        return detective.GuessResponse(pokemonId=7, reason="Parece una tortuga azul.")
+        return detective.GuessResponse(pokemonId=7)
     monkeypatch.setattr(main, "ask_mistral", provider)
     monkeypatch.setattr(main, "budget", detective.Budget())
     async def check():
@@ -50,11 +50,11 @@ def test_daily_budget_and_missing_configuration(monkeypatch):
 
 
 @pytest.mark.parametrize('status,content,expected', [
-    (200, '{"pokemonName":"Squirtle","reason":"Tortuga azul"}', 200),
-    (200, '{"pokemonName":"Pikachu","reason":"Fuera de candidatos"}', 502),
-    (200, '{"pokemonName":"Chikorita","reason":"Otra generación"}', 502),
-    (200, '{"pokemonName":"Inventado","reason":"Nombre inexistente"}', 502),
-    (200, '{"pokemonId":13,"reason":"No aceptar numeración del modelo"}', 502),
+    (200, '{"pokemonName":"Squirtle"}', 200),
+    (200, '{"pokemonName":"Pikachu"}', 502),
+    (200, '{"pokemonName":"Chikorita"}', 502),
+    (200, '{"pokemonName":"Inventado"}', 502),
+    (200, '{"pokemonId":13}', 502),
     (200, 'texto inválido', 502), (402, '', 503), (429, '', 429),
 ])
 def test_provider_contract(monkeypatch, status, content, expected):
@@ -93,7 +93,7 @@ def test_compact_context_without_catalog(monkeypatch, ids, expected):
     def handler(request):
         sent = json.loads(request.content)
         assert json.loads(sent['messages'][1]['content']) == expected
-        return httpx.Response(200,json={'choices':[{'message':{'content':'{"pokemonName":"Wartortle","reason":"Tortuga azul"}'}}]})
+        return httpx.Response(200,json={'choices':[{'message':{'content':'{"pokemonName":"Wartortle"}'}}]})
     monkeypatch.setenv('MISTRAL_API_KEY', 'test-only')
     monkeypatch.setattr(detective.httpx,'AsyncClient',lambda **kwargs:real_client(transport=httpx.MockTransport(handler),**kwargs))
     async def check():

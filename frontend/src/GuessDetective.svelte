@@ -10,19 +10,16 @@
   let clues = $state<string[]>([])
   let rejected = $state<number[]>([])
   let proposal = $state<Entry | undefined>()
-  let reason = $state('')
   let pending = $state(false)
   let message = $state('')
   let success = $state(false)
   let controller: AbortController | undefined
-  let timeout: ReturnType<typeof setTimeout> | undefined
   const candidateKey = $derived(candidates.map(row => row.id).join(','))
   const eligible = $derived(candidates.filter(row => !rejected.includes(row.id)))
 
   function cancel() {
     controller?.abort()
     controller = undefined
-    clearTimeout(timeout)
     pending = false
   }
   $effect(() => {
@@ -34,10 +31,10 @@
   })
   onDestroy(cancel)
 
-  async function interpret(addClue: boolean) {
+  async function interpret() {
     const clue = draft.trim()
-    if (addClue && !clue && !clues.length) return
-    const nextClues = addClue && clue ? [...clues, clue] : [...clues]
+    const nextClues = clue ? [...clues, clue] : clues
+    if (!nextClues.length) return
     if (nextClues.length > 8 || nextClues.join('').length > 1200) {
       message = 'Ya hay muchas pistas. Inicia otra búsqueda para seguir.'
       return
@@ -49,14 +46,8 @@
     cancel()
     const active = new AbortController()
     controller = active
-    timeout = setTimeout(() => {
-      if (controller === active) {
-        cancel()
-        message = 'La consulta tardó demasiado. Puedes reintentar.'
-      }
-    }, 25000)
     clues = nextClues
-    if (addClue) draft = ''
+    draft = ''
     pending = true
     proposal = undefined
     message = ''
@@ -65,14 +56,12 @@
       const answer = await requestGuess(nextClues, eligible.map(row => row.id), active.signal)
       if (controller !== active) return
       proposal = eligible.find(row => row.id === answer.pokemonId)
-      reason = answer.reason
       if (!proposal) message = 'Necesito otra pista. Puedes escribir algo más.'
     } catch (error) {
       if (controller === active && !active.signal.aborted)
         message = error instanceof Error ? error.message : 'No se pudo interpretar. Prueba otra vez.'
     } finally {
       if (controller === active) {
-        clearTimeout(timeout)
         controller = undefined
         pending = false
       }
@@ -82,7 +71,7 @@
     if (!proposal) return
     rejected = [...rejected, proposal.id]
     proposal = undefined
-    interpret(false)
+    interpret()
   }
   function reset() {
     cancel()
@@ -97,13 +86,12 @@
 
 <section class="guess" aria-label="Detective con Mistral" aria-busy={pending}>
   <h3>Cuéntame cómo es</h3>
-  <p>Escribe pistas y propondré un Pokémon. Tú decides si acerté.</p>
   <label for="detective-phrase">Describe tu Pokémon</label>
   <textarea id="detective-phrase" bind:value={draft} maxlength="240" rows="2"
     placeholder="Es azul y parece una tortuga" disabled={pending || success}></textarea>
-  <small>Al interpretar o pedir otra propuesta envías las pistas a Mistral. Evita nombres de personas y datos personales.</small>
+  <small>Interpretar y «No» envían las pistas a Mistral. Evita datos personales.</small>
   <div class="actions">
-    <button class="primary" onclick={() => interpret(true)} disabled={pending || success || (!draft.trim() && !clues.length) || !eligible.length}>Interpretar</button>
+    <button class="primary" onclick={interpret} disabled={pending || success || (!draft.trim() && !clues.length) || !eligible.length}>Interpretar</button>
     {#if pending}<button onclick={() => {cancel(); message = 'Consulta cancelada.'}}>Cancelar</button>{/if}
     {#if clues.length || rejected.length}<button onclick={reset}>Nueva búsqueda</button>{/if}
   </div>
@@ -116,7 +104,6 @@
         {#if success}<p class="celebrate">✦ ✓ ✦ ¡Lo encontramos!</p>{:else}<p>Podría ser…</p>{/if}
         <Portrait row={proposal}/>
         <strong>{proposal.name}</strong>
-        {#if !success}<p>{reason}</p>{/if}
       </div>
     {/if}
   </div>
@@ -129,7 +116,7 @@
       </div>
     {/if}
   {/if}
-  <p class="local">También puedes jugar sin IA con las palabras clave y los filtros de abajo.</p>
+  <p class="local">Los filtros de abajo funcionan sin conexión.</p>
 </section>
 
 <style>

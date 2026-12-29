@@ -132,3 +132,10 @@ Túnel HTTPS temporal aprobado desde esta PC, sin plan contratado; CORS público
 
 
 Refinamiento tras prueba pública: el modelo confundió también números de Pokédex. Ahora devuelve un nombre canónico y el servidor lo resuelve con un índice local de 151 pares ID/nombre derivado del catálogo fuente y comprobado por Pytest. Sin filtros ni rechazos el prompt contiene solo las pistas; después usa la restricción más corta (nombres permitidos o excluidos, nunca el catálogo completo). Las pruebas adicionales verifican el índice, las especies inexistentes y el contexto compacto. Las pruebas reales también confundieron especies con pistas claras, por lo que la hipótesis de conocimiento suficiente del modelo no se considera validada. Mantener revisión de precisión pendiente; no presentar el flujo como identificación garantizada.
+
+
+## Simplificación solicitada del MVP
+
+Se conserva V2-RF02/RF04/RF05 y CP02/CP04: escribir, proponer, rechazar/añadir pistas y confirmar con animación. Se elimina la explicación generada: Mistral devuelve solo el nombre y la API solo el ID validado. Prompt más corto y máximo de salida reducido de 180 a 60 tokens (límite, no consumo medido). La interfaz usa una única operación para interpretar y reintentar; el timeout se concentra en la petición HTTP, sin temporizador manual en el componente. Se conserva cancelación, validación, privacidad, límites básicos, filtros y modo offline. El cambio reduce complejidad; no demuestra mayor precisión del modelo.
+
+Archivos: `frontend/src/GuessDetective.svelte`, `frontend/src/lib/guess.ts`, `backend/app/detective.py`, sus pruebas y `docs/DETECTIVE.md`. Verificación: 16 unitarias frontend y 15 Pytest backend aprobadas; build público con catálogo y recursos validados, sin errores ni avisos de tipos; 9 E2E aprobadas (flujo de Detective y regresión offline en Chromium, Firefox y WebKit). Se conserva el aviso de deprecación del tooling PWA. No se realizaron llamadas reales a Mistral en este ajuste ni se cambió de modelo.
