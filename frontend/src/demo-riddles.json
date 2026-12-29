@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "demo-1",
+  "entries": [
+    {
+      "id": 1,
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo dos orejas largas y soy de color rosa."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Salto por el pasto y escucho hasta el susurro del viento."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Dos pétalos se alzan sobre mi cabeza, pero no soy una flor."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Soy azul, con bigotes y orejas en punta."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Ronroneo junto al mar y tengo el color de las olas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Mis patitas van por la orilla. Mis antenas nacen en las mejillas."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "riddles": [
+        {
+          "difficulty": "Fácil",
+          "text": "Tengo alas, un pico y plumas amarillas."
+        },
+        {
+          "difficulty": "Intermedia",
+          "text": "Mi canto despierta a los árboles y llevo el sol en las plumas."
+        },
+        {
+          "difficulty": "Difícil",
+          "text": "Guardo dos abanicos a los lados y una pequeña melodía en el pico."
+        }
+      ]
+    }
+  ]
+}

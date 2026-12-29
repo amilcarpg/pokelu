@@ -1,5 +1,6 @@
 <script lang="ts">
   import { entries, shuffle } from './lib/game'
+  import { levels } from './lib/riddles'
   import Portrait from './Portrait.svelte'
 
   let { mode }: { mode: number } = $props()
@@ -26,17 +27,18 @@
 {#if mode === 2 && level < 0}
   <h3>Elige una dificultad</h3>
   <div class="choices">
-    {#each row.riddles as clue, i}
-      <button onclick={() => level = i}>{clue.difficulty}</button>
+    {#each levels as difficulty, i}
+      <button onclick={() => level = i}>{difficulty}</button>
     {/each}
   </div>
 {:else}
-  <p>{index+1} de {deck.length}</p>
+  <p>{#if mode === 2}{levels[level]} · {/if}{index+1} de {deck.length}</p>
   <div class="stage" aria-live="polite">
     {#key row.id}
       {#if revealed}
         <Portrait {row}/>
         <h3>{row.name}</h3>
+        {#if mode === 2}<p class="answered">{row.riddles[level].text}</p>{/if}
       {:else if mode === 2}
         <h3>{row.riddles[level].text}</h3>
       {:else}

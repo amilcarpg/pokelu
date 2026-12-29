@@ -43,12 +43,20 @@ def validate(data: dict, public: Path) -> None:
 
 
 def read_demo() -> dict:
-    return json.loads((FRONTEND / "src/demo.json").read_text(encoding="utf-8"))
+    demo = json.loads((FRONTEND / "src/demo.json").read_text(encoding="utf-8"))
+    clues = json.loads((FRONTEND / "src/demo-riddles.json").read_text(encoding="utf-8"))
+    require(clues["schemaVersion"] == demo["schemaVersion"]
+            and clues["catalogVersion"] == demo["catalogVersion"], "Versiones incompatibles")
+    groups = {group["id"]: group["riddles"] for group in clues["entries"]}
+    require(len(groups) == len(clues["entries"]) == len(demo["entries"]), "IDs de pistas inválidos")
+    for row in demo["entries"]:
+        row["riddles"] = groups.pop(row["id"], None)
+    return demo
 
 
 if __name__ == "__main__":
     try:
         validate(read_demo(), FRONTEND / "public")
-    except (ValueError, OSError, ElementTree.ParseError) as error:
+    except (KeyError, TypeError, ValueError, OSError, ElementTree.ParseError) as error:
         raise SystemExit(f"Catálogo rechazado: {error}") from error
     print("Demo validada: 3 criaturas originales, 9 pistas.")

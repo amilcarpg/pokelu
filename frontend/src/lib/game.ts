@@ -1,6 +1,8 @@
 import demo from '../demo.json'
+import clues from '../demo-riddles.json'
+import { joinRiddles } from './riddles'
 
-export const entries = demo.entries
+export const entries = joinRiddles(demo, clues)
 export type Entry = typeof entries[number]
 
 export function shuffle<T>(items: readonly T[]): T[] {

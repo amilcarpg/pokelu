@@ -37,7 +37,7 @@ npm run build
 npm run e2e
 ```
 
-El build valida exclusivamente el catálogo de muestra y sus imágenes, comprueba tipos y genera `frontend/dist/`. Playwright prueba ese resultado desde `frontend/e2e/`. Mantener el archivo local `.env` en la raíz. La demo y el build no requieren credenciales. La variable de `.env.example` queda reservada para la preparación de adivinanzas.
+El build valida el catálogo de muestra, sus pistas y sus imágenes, comprueba tipos y genera `frontend/dist/`. El modo Adivinanzas combina `demo.json` y `demo-riddles.json` por versión, ID y dificultad. Vitest comprueba por separado la correspondencia de los 453 textos con las 151 fichas. Playwright verifica las nueve pistas de la demo en los tres niveles. El archivo local `.env` se mantiene en la raíz. La demo y el build no requieren credenciales. La variable de `.env.example` queda reservada para la preparación de adivinanzas.
 
 ## Despliegue
 

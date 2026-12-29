@@ -1,4 +1,6 @@
 import { test, expect } from '@playwright/test'
+import demo from '../src/demo.json' with { type: 'json' }
+import clues from '../src/demo-riddles.json' with { type: 'json' }
 
 
 
@@ -37,6 +39,30 @@ for (const mode of ['Descubre','Silueta','Adivinanzas']) {
     await expect(page.getByText(mode)).toBeVisible()
   })
 }
+
+test('CP04 cada pista revela la respuesta correcta en los tres niveles', async ({page}) => {
+  await page.setViewportSize({width:360,height:740})
+  await page.getByText('Adivinanzas').click()
+  for (const level of ['Fácil','Intermedia','Difícil']) {
+    await page.getByRole('button',{name:level,exact:true}).click()
+    const seen = new Set<number>()
+    for (let i=0; i<demo.entries.length; i++) {
+      const text = await page.locator('.stage h3').innerText()
+      const group = clues.entries.find(row => row.riddles.some(c => c.difficulty === level && c.text === text))
+      const answer = demo.entries.find(row => row.id === group?.id)!
+      expect(answer).toBeDefined()
+      expect(seen.has(answer.id)).toBe(false)
+      seen.add(answer.id)
+      await expect(page.locator('.stage img')).toHaveCount(0)
+      await expect(page.locator('.stage')).not.toContainText(answer.name)
+      await page.getByText('Revelar').click()
+      await expect(page.locator('.stage h3')).toHaveText(answer.name)
+      await expect(page.getByRole('img',{name:answer.name})).toHaveAttribute('src','/pokelu/'+answer.image)
+      await expect(page.locator('.answered')).toHaveText(text)
+      await page.getByText(i+1 === demo.entries.length ? 'Nueva ronda' : 'Siguiente').click()
+    }
+  }
+})
 
 test('CP06 y CP07 pistas reversibles', async ({page}) => {
   await page.getByText('Detective').click()

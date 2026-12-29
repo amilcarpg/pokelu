@@ -21,6 +21,16 @@ Si existe una contradicción, no decidir silenciosamente: pedir aclaración o do
 - No crear servicios o arquitectura anticipada: sin Capacitor, Flutter, SvelteKit, base de datos, autenticación, voz, microservicios, Redux o motor de juegos en V1.
 - Mistral se usa exclusivamente como herramienta de preparación de las 453 adivinanzas V1; revisar su salida y versionar el conjunto JSON. El juego en ejecución no necesita credenciales ni hace llamadas a IA. La interpretación de frases libres con Mistral corresponde a V2.
 
+## Ahorro de tokens y reparto de trabajo
+
+- Antes de generar o reescribir contenido en lote, preguntar al usuario qué estrategia prefiere para ese lote y esperar su elección. Ofrecer **más Mistral**, **50/50** o **más ChatGPT/Codex**. Explicar brevemente qué hará cada uno, el volumen y el consumo estimado si se conoce. No volver a preguntar si ya eligió para ese lote.
+- **Más Mistral**. Mistral genera y corrige los casos señalados. Codex revisa las excepciones y una muestra del 5 % repartida entre dificultades, redondeada hacia arriba.
+- **50/50**. Distribuir aproximadamente por mitades el trabajo editorial entre ambos, por lotes o por etapas acordadas. Evitar procesar dos veces el mismo contenido.
+- **Más ChatGPT/Codex**. Codex asume la mayor parte de la revisión y edición. Acordar previamente qué parte queda para Mistral. Las proporciones describen el trabajo, no garantizan un porcentaje de tokens. Si el reparto cambia un requisito de V1, pedir aprobación explícita del cambio.
+- Reutilizar datos y borradores existentes. Para integrar, probar o validar sin generar contenido, continuar sin consultas a modelos externos. Usar primero Python o TypeScript para revisar el 100 % de IDs, estructura, niveles, duplicados y nombres revelados. Leer resúmenes y casos fallidos en vez de volcar colecciones completas al chat.
+- Probar primero un lote pequeño. Guardar el progreso y reanudar únicamente pendientes. Si la calidad o la cuota exigen cambiar el reparto o reescribir en masa, informar y consultar antes de continuar. Distinguir consumo de Mistral, consumo de Codex y validaciones locales. No estimar ahorros sin evidencia.
+- El muestreo no equivale a una revisión completa ni a aprobación humana. Conservar los criterios de exactitud, permisos y revisión previos a publicar. Mantener toda la preparación de contenido fuera del juego.
+
 ## Calidad y entrega
 
 - TypeScript estricto; Python con validación de tipos de entrada y salida; manejar errores explícitamente.
