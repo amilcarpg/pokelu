@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29T18:41:38.078581+00:00",
+  "scope": "V3-RF01/RF02/RNF01/CP01/CP02: piloto local; integracion del juego y escucha humana pendientes",
+  "sourceSha256": "9521eb6549399a5c8c03d27fb791c9da415048a30003e16124c7e9e1ef67804e",
+  "catalogVersion": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+  "voice": "Microsoft Sabina Desktop",
+  "culture": "es-MX",
+  "rate": -1,
+  "strategy": {
+    "selection": "50/50",
+    "fullBatchAssignment": {
+      "Codex": 227,
+      "Mistral": 226
+    },
+    "completedPilotTextReviews": {
+      "Codex": 2,
+      "Mistral": 1
+    }
+  },
+  "audio": {
+    "files": 3,
+    "bytes": 794270,
+    "seconds": 18.01
+  },
+  "entries": [
+    {
+      "id": 1,
+      "difficulty": "Fácil",
+      "key": "001-easy",
+      "file": "001-easy.wav",
+      "text": "Soy verde, ando a cuatro patas y llevo un bulbo en el lomo.",
+      "textSha256": "36c4c91d081112c0a966a7c4cb10d0a1e109d8c90cd8d405a32f24c5c3bc3066",
+      "reviewer": "Codex",
+      "pilot": true,
+      "sha256": "1346dbb0e924fca43f322e048b18b8d1971c9de9b15a42c04c8f56e6466d9d1f",
+      "listeningReviewed": false,
+      "bytes": 213262,
+      "seconds": 4.835,
+      "textReview": {
+        "key": "001-easy",
+        "textSha256": "36c4c91d081112c0a966a7c4cb10d0a1e109d8c90cd8d405a32f24c5c3bc3066",
+        "reviewer": "Codex",
+        "date": "2026-12-29T18:35:55.486439+00:00",
+        "scope": "claridad del texto para narración; sin escucha ni revisión factual",
+        "issues": [],
+        "humanApproved": false,
+        "notes": "Texto conservado. Frases breves y puntuación apta para una muestra narrada. En Difícil, pilas rojas y tormenta son metáforas deliberadas: su comprensión debe comprobarse con el responsable."
+      }
+    },
+    {
+      "id": 7,
+      "difficulty": "Intermedia",
+      "key": "007-medium",
+      "file": "007-medium.wav",
+      "text": "Cuando me escondo, mi caparazón es mi casa. Cuando asomo, puedo hacer de fuente.",
+      "textSha256": "49faf82878ae5c1a57c7b8d2d26affc9a8fd0ff2d023f6369dc0b6b82cd6dfb5",
+      "reviewer": "Mistral",
+      "pilot": true,
+      "sha256": "fdef5481f792f9aef01b6b61b991c6d7236cd185793e93778530b0d99bd9b26b",
+      "listeningReviewed": false,
+      "bytes": 325068,
+      "seconds": 7.37,
+      "textReview": {
+        "key": "007-medium",
+        "textSha256": "49faf82878ae5c1a57c7b8d2d26affc9a8fd0ff2d023f6369dc0b6b82cd6dfb5",
+        "reviewer": "Mistral",
+        "model": "ministral-8b-2512",
+        "date": "2026-12-29T18:33:51.625760+00:00",
+        "scope": "claridad del texto para narración; sin escucha ni revisión factual",
+        "issues": [
+          "La frase 'mi caparazón es mi casa' podría ser más clara para niños pequeños: 'mi caparazón me protege como una casa' o 'mi caparazón es mi refugio' para evitar confusión con el sentido literal de 'casa' como vivienda.",
+          "La expresión 'puedo hacer de fuente' es ambigua: podría interpretarse como 'puedo ser una fuente de agua' o 'puedo brotar agua'. Una opción más natural sería 'puedo ser como una fuente' o 'puedo dar agua como una fuente' para mayor claridad."
+        ],
+        "humanApproved": false,
+        "usage": {
+          "prompt_tokens": 144,
+          "total_tokens": 279,
+          "completion_tokens": 135,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "difficulty": "Difícil",
+      "key": "025-hard",
+      "file": "025-hard.wav",
+      "text": "Mis dos pilas rojas van a los lados de la nariz y dibujo una tormenta con la cola.",
+      "textSha256": "f662f62d96c94171a8e005c37469e5ff003c739ad94a30896daf9112ddffb6ad",
+      "reviewer": "Codex",
+      "pilot": true,
+      "sha256": "1a57011b9081628e881430557008a131219d38f084e1f35de5b52d69e4d63efe",
+      "listeningReviewed": false,
+      "bytes": 255940,
+      "seconds": 5.803,
+      "textReview": {
+        "key": "025-hard",
+        "textSha256": "f662f62d96c94171a8e005c37469e5ff003c739ad94a30896daf9112ddffb6ad",
+        "reviewer": "Codex",
+        "date": "2026-12-29T18:35:55.487442+00:00",
+        "scope": "claridad del texto para narración; sin escucha ni revisión factual",
+        "issues": [],
+        "humanApproved": false,
+        "notes": "Texto conservado. Frases breves y puntuación apta para una muestra narrada. En Difícil, pilas rojas y tormenta son metáforas deliberadas: su comprensión debe comprobarse con el responsable."
+      }
+    }
+  ],
+  "mistralUsage": {
+    "requests": 1,
+    "promptTokens": 144,
+    "completionTokens": 135,
+    "totalTokens": 279
+  },
+  "codexUsage": null,
+  "localValidationUsesModelTokens": false,
+  "publicationApprovedForThisBatch": false,
+  "humanListeningApproved": false,
+  "checks": {
+    "scripts/.venv/Scripts/python -m pytest -q (cwd scripts, executable .venv/Scripts/python)": {
+      "passed": 41
+    },
+    "backend/.venv/Scripts/python -m pytest -q (cwd backend, executable .venv/Scripts/python)": {
+      "passed": 15
+    },
+    "npm test (cwd frontend)": {
+      "passed": 16
+    },
+    "npx playwright test --config playwright.riddle.config.ts (cwd frontend)": {
+      "passed": 15,
+      "browsers": [
+        "chromium",
+        "firefox",
+        "webkit"
+      ],
+      "scope": "pilot preview, real muted playback and mocked errors"
+    },
+    "npm run e2e (cwd frontend, initial build without API URL)": {
+      "passed": 58,
+      "failed": 6,
+      "skipped": 2,
+      "failureCause": "Detective tests require a compiled API URL; absent in the initial local build"
+    },
+    "npx playwright test --config .vite/riddle-regression.config.ts (cwd frontend, reserved invalid API URL and mocked responses)": {
+      "passed": 6,
+      "scope": "only guess.spec.ts, all three browsers; no provider calls"
+    },
+    "npm run build (cwd frontend)": {
+      "result": "passed",
+      "svelteErrors": 0,
+      "svelteWarnings": 0,
+      "toolingWarning": "inlineDynamicImports deprecated in PWA tooling"
+    },
+    "python scripts/check_build.py": {
+      "bytes": 14810770,
+      "result": "passed"
+    },
+    "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/assets/export_riddle_audio.ps1 -Limit 3 (second run)": {
+      "newAudioFiles": 0
+    },
+    "scripts/.venv/Scripts/python scripts/assets/riddle_audio.py review --limit 1 (second run)": {
+      "newReviews": 0,
+      "promptTokens": 0,
+      "completionTokens": 0
+    },
+    "resume with deliberately corrupted copied WAV": {
+      "result": "rejected without overwriting"
+    },
+    "git diff --check": {
+      "result": "passed"
+    },
+    "npx playwright test --config playwright.riddle.config.ts --grep archivo local (cwd frontend)": {
+      "passed": 3,
+      "scope": "file:// HTML and real audio with network disabled in all three browsers; not product PWA offline"
+    },
+    "final restored npm run build and check_build.py": {
+      "result": "passed",
+      "bytes": 14810770,
+      "testApiUrlRemoved": true
+    }
+  },
+  "incidents": [
+    "Initial Firefox missing-audio pilot test did not initiate loading with preload=none; corrected test to press Repeat; final 15 passed.",
+    "An alternate output-directory regression build failed because Vite PWA manifest transform uses its configured output directory. Retried using normal output with isolated test URL; six contract tests passed.",
+    "Automatic tool policy rejected starting a background preview server (blocked by policy). Deliver local HTML and WAV links instead."
+  ],
+  "pending": [
+    "escucha humana de las tres muestras",
+    "decision de formato y presupuesto de audio",
+    "resto de la revision 50/50 y generacion del lote",
+    "integracion del juego",
+    "cache y actualizacion PWA para narraciones",
+    "offline de las narraciones en el producto",
+    "moviles reales",
+    "permisos definitivos"
+  ],
+  "preExistingChangesPreserved": [
+    "README.md",
+    "scripts/assets/scrape_pokedex.py",
+    "scripts/data/pokemon.csv",
+    "scripts/tests/test_scrape_pokedex.py"
+  ]
+}

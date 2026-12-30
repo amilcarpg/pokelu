@@ -5,6 +5,10 @@ DIST = Path(__file__).resolve().parents[1] / "frontend/dist"
 
 
 def check(directory: Path, *, allow_private_audio: bool = False) -> int:
+    riddles = directory / 'art/riddles'
+    if riddles.exists():
+        from assets.validate_riddle_audio import validate as validate_riddle_audio
+        validate_riddle_audio(riddles)
     effects = directory / 'art/effects'
     if effects.exists():
         from assets.validate_effects import validate as validate_effects

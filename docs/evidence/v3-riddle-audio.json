@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29T21:09:14.478639+00:00",
+  "scope": "V3 narration increment; not a V3 release or publication",
+  "requirements": [
+    "V3-RF01",
+    "V3-RF02",
+    "V3-RF03",
+    "V3-RNF01",
+    "V3-RNF02",
+    "V3-CP01",
+    "V3-CP02",
+    "V3-CP03"
+  ],
+  "humanDecision": {
+    "originalThreeSamplesApproved": true,
+    "requestedPlaybackRate": 1.25,
+    "all453IndividuallyListened": false,
+    "speedAdjustedSampleListeningApprovalNotClaimed": true
+  },
+  "source": {
+    "riddlesSha256": "9521eb6549399a5c8c03d27fb791c9da415048a30003e16124c7e9e1ef67804e",
+    "catalogVersion": "acf7a9d3a061c6865648e8dc6ce970ae664962fc",
+    "sourceManifestSha256": "abbc7e8de46ab1387f2b87e8d6dcd89511ffb1b87e9cd81b14e69ec29ff39f6d",
+    "voice": "Microsoft Sabina Desktop",
+    "culture": "es-MX",
+    "synthesisRate": -1,
+    "playbackRate": 1.25,
+    "preservesPitchEnabled": true,
+    "pitchAcousticallyMeasured": false
+  },
+  "assets": {
+    "files": 453,
+    "bytes": 12250488,
+    "seconds": 3062.62,
+    "playbackRate": 1.25
+  },
+  "wavOriginals": {
+    "files": 453,
+    "bytes": 133774332,
+    "seconds": 3032.96,
+    "threePilotHashesPreserved": true
+  },
+  "approval": {
+    "mvpUseApproved": true,
+    "reference": "docs/specs/SPEC-V3.md: Sabina selected and pilot approved by owner; provisional MVP resources under AGENTS.md",
+    "distributionAuthorized": false,
+    "individualListeningReviewComplete": false
+  },
+  "review": {
+    "Codex": 227,
+    "Mistral": 226,
+    "textsRewritten": 0,
+    "modelFlaggedTexts": 101,
+    "flagsAreUnverifiedModelSuggestions": true
+  },
+  "mistralUsageReported": {
+    "successfulRequests": 16,
+    "promptTokens": 12830,
+    "completionTokens": 8080,
+    "totalTokens": 20910,
+    "priorPilotTokens": 279,
+    "thisIncrementTokens": 20631,
+    "quota429ResponsesObserved": 2,
+    "usageOn429NotReported": true,
+    "costNotMeasured": true,
+    "receipts": [
+      {
+        "requestId": "0b03c73bca254bc6b2ad05f7c04d6f47",
+        "usage": {
+          "prompt_tokens": 830,
+          "total_tokens": 1360,
+          "completion_tokens": 530,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "15d9c48c8fdb433796b98883364152fb",
+        "usage": {
+          "prompt_tokens": 851,
+          "total_tokens": 1422,
+          "completion_tokens": 571,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "225f71b133b24e829852548c705add69",
+        "usage": {
+          "prompt_tokens": 855,
+          "total_tokens": 1377,
+          "completion_tokens": 522,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "3a6825aebaaa4b7b8e0421d7647cd7b1",
+        "usage": {
+          "prompt_tokens": 843,
+          "total_tokens": 1347,
+          "completion_tokens": 504,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "3e50b7032fb84d7dad67f55d25eef6ff",
+        "usage": {
+          "prompt_tokens": 877,
+          "total_tokens": 1352,
+          "completion_tokens": 475,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "3fbebd58fc6a4aa5ae785a2f294095c8",
+        "usage": {
+          "prompt_tokens": 790,
+          "total_tokens": 1418,
+          "completion_tokens": 628,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "43d653e38a554077bc9c3ff37d596115",
+        "usage": {
+          "prompt_tokens": 850,
+          "total_tokens": 1335,
+          "completion_tokens": 485,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "5ecda070e99c4060b3c3b3ec1d6d11bd",
+        "usage": {
+          "prompt_tokens": 885,
+          "total_tokens": 1421,
+          "completion_tokens": 536,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "6ed6f429606c494e875a245b1ab0b239",
+        "usage": {
+          "prompt_tokens": 851,
+          "total_tokens": 1389,
+          "completion_tokens": 538,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "7cf5c127e97a418e87f4c2857eef76c5",
+        "usage": {
+          "prompt_tokens": 841,
+          "total_tokens": 1332,
+          "completion_tokens": 491,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "92c09614f9864912b80203c5afe3f2cd",
+        "usage": {
+          "prompt_tokens": 849,
+          "total_tokens": 1364,
+          "completion_tokens": 515,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "aad4acf96c9c49f880ace04a4bce9702",
+        "usage": {
+          "prompt_tokens": 835,
+          "total_tokens": 1353,
+          "completion_tokens": 518,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "da1d1d4c6ee94358ab0b095130ba1eee",
+        "usage": {
+          "prompt_tokens": 854,
+          "total_tokens": 1360,
+          "completion_tokens": 506,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "e35d62bf90704136b295199af7cc59dc",
+        "usage": {
+          "prompt_tokens": 855,
+          "total_tokens": 1349,
+          "completion_tokens": 494,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      },
+      {
+        "requestId": "f3d729967da24b268537133bd3a210e6",
+        "usage": {
+          "prompt_tokens": 820,
+          "total_tokens": 1452,
+          "completion_tokens": 632,
+          "prompt_tokens_details": {
+            "cached_tokens": 100
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        }
+      }
+    ]
+  },
+  "codexTokenUsage": null,
+  "localValidationAndWindowsSynthesisUseNoMistral": true,
+  "checks": {
+    "npm test (cwd frontend)": {
+      "passed": 16
+    },
+    ".venv/Scripts/python -m pytest -q (cwd scripts)": {
+      "passed": 48
+    },
+    ".venv/Scripts/python -m pytest -q (cwd backend)": {
+      "passed": 15
+    },
+    "npm run e2e (cwd frontend; build uses reserved .invalid API URL and mocked requests)": {
+      "passed": 73,
+      "skipped": 2,
+      "skips": "performance in Firefox and WebKit"
+    },
+    "npx playwright test --config playwright.riddle.config.ts (cwd frontend)": {
+      "passed": 18
+    },
+    "npx playwright test e2e/riddle-audio.spec.ts --grep silenciar (after adding mobile checks; cwd frontend)": {
+      "passed": 3,
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "controlsAtLeast44px": true,
+      "noHorizontalOverflow": true
+    },
+    "npm run build (restored usual local config)": {
+      "passed": true,
+      "svelteErrors": 0,
+      "svelteWarnings": 0,
+      "testApiUrlAbsent": true,
+      "knownToolingWarning": "inlineDynamicImports deprecated"
+    },
+    "python scripts/check_build.py": {
+      "passed": true,
+      "bytes": 27500597,
+      "limitBytes": 30000000,
+      "cacheManifestEntries": 778
+    },
+    "prepare_riddle_audio.py rerun": {
+      "newMp3": 0
+    },
+    "export_riddle_audio.ps1 -All -Limit 453 rerun": {
+      "newWav": 0
+    },
+    "review_riddle_batch.py rerun": {
+      "newReviews": 0,
+      "requests": 0,
+      "promptTokens": 0,
+      "completionTokens": 0
+    }
+  },
+  "automaticallyVerified": [
+    "local MP3 identity and frame structure for all 453 files",
+    "three difficulties played offline in Chromium Firefox WebKit",
+    "playbackRate 1.25 and preservesPitch enabled",
+    "names retain normal playback rate",
+    "clue stops at reveal and menu exit",
+    "mute persists in session and is independent of names",
+    "repeat stop and missing-audio continuation",
+    "MP3 byte ranges",
+    "damaged MP3 cache detected and repaired",
+    "mobile 360 px controls keyboard and target sizes"
+  ],
+  "pending": [
+    "real mobile devices",
+    "individual listening review of 453 recordings",
+    "full human factual review of riddles and model suggestions",
+    "definitive resource permissions"
+  ],
+  "deployment": {
+    "pushed": false,
+    "published": false,
+    "v3Closed": false,
+    "detectivePrecisionChanged": false
+  },
+  "filesModifiedOrAdded": [
+    "AGENTS.md",
+    "README.md",
+    "docs/PRODUCT.md",
+    "docs/ARCHITECTURE.md",
+    "docs/ROADMAP.md",
+    "docs/specs/SPEC-V3.md",
+    "docs/RIDDLE-AUDIO.md",
+    "docs/evidence/v3-riddle-audio.json",
+    "frontend/src/App.svelte",
+    "frontend/src/Round.svelte",
+    "frontend/src/ReadAloud.svelte",
+    "frontend/src/lib/saved-riddle-audio.ts",
+    "frontend/src/assets/riddles/ (453 MP3 and manifest)",
+    "frontend/public/CREDITS.txt",
+    "frontend/vite.config.ts",
+    "frontend/worker/sw.ts",
+    "frontend/e2e/riddle-audio.spec.ts",
+    "frontend/e2e/saved-audio.spec.ts",
+    "frontend/riddle-e2e/pilot.spec.ts",
+    "scripts/assets/riddle_audio.py",
+    "scripts/assets/riddle_audio_preview.html",
+    "scripts/assets/review_riddle_batch.py",
+    "scripts/assets/prepare_riddle_audio.py",
+    "scripts/assets/validate_riddle_audio.py",
+    "scripts/tests/test_riddle_mp3.py",
+    "scripts/check_build.py",
+    "scripts/validate_catalog.py"
+  ],
+  "preExistingWorkPreserved": [
+    "README.md: pre-existing scraping instructions retained",
+    "scripts/assets/scrape_pokedex.py",
+    "scripts/data/pokemon.csv",
+    "scripts/tests/test_scrape_pokedex.py"
+  ]
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poke Lu · Muestras de adivinanzas</title>
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; padding:24px 16px; color:#342546; background:#fff7fc; font:18px/1.5 system-ui,sans-serif }
+  main { max-width:720px; margin:auto; padding:24px; background:white; border:2px solid #dfd5ef; border-radius:28px }
+  h1 { font-size:30px; color:#53317d; margin-top:0 }
+  h2 { font-size:22px }
+  .controls { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 }
+  button { min-height:48px; min-width:48px; padding:10px 18px; border:2px solid #7046ae; border-radius:16px; background:#eee5fa; color:#342546; font:inherit; cursor:pointer }
+  button[aria-pressed=true] { background:#dff8ee; border-color:#315d4c }
+  button:disabled { opacity:.6; cursor:default }
+  button:focus-visible { outline:3px solid #53317d; outline-offset:4px }
+  #clue { font-size:24px; overflow-wrap:anywhere }
+  #status { min-height:2em }
+  small { display:block; color:#604b75 }
+</style>
+<main>
+  <h1>Poke Lu · Escucha las adivinanzas</h1>
+  <p>Elige una dificultad. La pista se mostrará y se leerá con Sabina a 1,25×.</p>
+  <div class="controls" role="group" aria-label="Dificultad de la muestra">
+    <!--SAMPLE_BUTTONS-->
+  </div>
+  <h2 id="level">Tres muestras para revisar</h2>
+  <p id="clue">Elige Fácil, Intermedia o Difícil para comenzar.</p>
+  <div class="controls" role="group" aria-label="Lectura de la adivinanza">
+    <button id="mute" type="button" aria-pressed="true" aria-label="Lectura automática">Lectura automática: activada</button>
+    <button id="repeat" type="button" disabled>Repetir adivinanza</button>
+    <button id="stop" type="button" disabled>Detener lectura</button>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <audio preload="none"></audio>
+  <small>Vista previa de tres muestras; todavía no es la integración en el juego. Voz: Microsoft Sabina Desktop (es-MX), velocidad −1. Textos originales sin cambios. Escucha humana y permisos definitivos pendientes.</small>
+</main>
+<script>
+  const samples = /*SAMPLE_DATA*/[];
+  const audio = document.querySelector('audio');
+  audio.defaultPlaybackRate = 1.25;
+  audio.playbackRate = 1.25;
+  audio.preservesPitch = true;
+  const status = document.querySelector('#status');
+  const mute = document.querySelector('#mute');
+  const repeat = document.querySelector('#repeat');
+  const stopButton = document.querySelector('#stop');
+  let enabled = true;
+  let selected;
+  let request = 0;
+  let timer;
+  function stop() {
+    request++;
+    clearTimeout(timer);
+    audio.pause();
+    audio.currentTime = 0;
+  }
+  function failed() {
+    stop();
+    status.textContent = 'No se pudo reproducir la pista. Puedes repetirla o seguir leyendo.';
+  }
+  async function play() {
+    if (!selected) return;
+    stop();
+    const current = request;
+    status.textContent = 'Cargando la adivinanza…';
+    timer = setTimeout(() => { if (current === request) failed(); }, 5000);
+    try {
+      if (audio.error) audio.load();
+      await audio.play();
+      if (current === request) { clearTimeout(timer); status.textContent = ''; }
+    } catch (error) {
+      if (current !== request) return;
+      if (error.name === 'NotAllowedError') {
+        stop();
+        status.textContent = 'Pulsa Repetir adivinanza para escucharla.';
+      } else failed();
+    }
+  }
+  for (const button of document.querySelectorAll('[data-index]')) button.onclick = () => {
+    stop();
+    status.textContent = '';
+    selected = samples[Number(button.dataset.index)];
+    document.querySelector('#level').textContent = selected.difficulty;
+    document.querySelector('#clue').textContent = selected.text;
+    for (const other of document.querySelectorAll('[data-index]')) other.setAttribute('aria-pressed', String(other === button));
+    audio.src = selected.file;
+    repeat.disabled = false;
+    stopButton.disabled = false;
+    if (enabled) void play();
+  };
+  mute.onclick = () => {
+    enabled = !enabled;
+    mute.setAttribute('aria-pressed', String(enabled));
+    mute.textContent = 'Lectura automática: ' + (enabled ? 'activada' : 'desactivada');
+    stop();
+    status.textContent = '';
+    if (enabled && selected) void play();
+  };
+  repeat.onclick = play;
+  stopButton.onclick = () => { stop(); status.textContent = ''; };
+  audio.onerror = failed;
+  window.addEventListener('pagehide', stop);
+</script>
+</html>

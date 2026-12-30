@@ -58,6 +58,10 @@ def read_demo() -> dict:
 
 
 def validate_release() -> None:
+    riddles = FRONTEND / 'src/assets/riddles'
+    if riddles.exists():
+        from assets.validate_riddle_audio import validate as validate_riddle_audio
+        validate_riddle_audio(riddles)
     from assets.validate_effects import validate as validate_effects
     validate_effects(FRONTEND / 'public/art/effects')
     names = FRONTEND / 'src/assets/names'

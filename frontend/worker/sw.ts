@@ -98,7 +98,7 @@ self.addEventListener('fetch', event => {
   if (file) event.respondWith((async () => {
     try {
       const response = await verified(await caches.open(await version), file)
-      return file.url.endsWith('.wav') ? audioRange(response, request.headers.get('Range')) : response
+      return /\.(wav|mp3)$/.test(file.url) ? audioRange(response, request.headers.get('Range')) : response
     } catch {
       await report(0, true)
       return Response.error()

@@ -1,6 +1,6 @@
 # Visión del producto
 
-Versión documental: 1.1 · 28/12/2026 · Decisiones de producto aprobadas
+Versión documental: 1.2 · 29/12/2026 · Decisiones de producto aprobadas
 
 Estado actual aprobado por el responsable: MVP con assets de prueba. Su publicación provisional, incluidos los audios de Sabina, se registra conforme a AGENTS.md; no implica aprobación definitiva de permisos o revisión auditiva.
 
@@ -21,7 +21,7 @@ Crear una experiencia web interactiva de aprendizaje y entretenimiento para reco
 |---|---|
 | Descubre | Ver la imagen sin nombre, intentar reconocerla y tocar para revelar el nombre. |
 | Silueta | Observar la sombra y revelar imagen y nombre cuando se desee. |
-| Adivinanzas | Leer una pista en español, intentar resolverla y revelar la respuesta. |
+| Adivinanzas | Leer o escuchar automáticamente una pista en español con Sabina a 1,25×, intentar resolverla y revelar la respuesta. Silenciar, repetir y detener la narración de forma independiente de nombres y efectos. |
 | Detective | Identificar una especie mediante ocho filtros visuales y palabras clave escritas, consultar candidatos, retirar pistas y retroceder. |
 
 ## Principios

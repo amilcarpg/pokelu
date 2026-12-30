@@ -3,8 +3,11 @@
   import { levels } from './lib/riddles'
   import Portrait from './Portrait.svelte'
   import ReadAloud from './ReadAloud.svelte'
+  import { hasRiddleAudio } from './lib/saved-riddle-audio'
 
-  let { mode, namesEnabled = $bindable(true) }: { mode: number, namesEnabled?: boolean } = $props()
+  let { mode, namesEnabled = $bindable(true), riddlesEnabled = $bindable(true) }: {
+    mode: number, namesEnabled?: boolean, riddlesEnabled?: boolean
+  } = $props()
   let deck = $state(shuffle(entries))
   let index = $state(0)
   let level = $state(-1)
@@ -50,6 +53,16 @@
         </svg>
       </button>
     {/if}
+    {#if mode === 2 && hasRiddleAudio}
+      <button class="audio-toggle" aria-label="Escuchar adivinanzas" aria-pressed={riddlesEnabled}
+        title={riddlesEnabled ? 'Escuchar adivinanzas: activado' : 'Escuchar adivinanzas: desactivado'}
+        onclick={() => riddlesEnabled = !riddlesEnabled}>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 4 6 8H3v8h3l5 4Z"/>
+          {#if riddlesEnabled}<path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/>{:else}<path d="m16 9 6 6m0-6-6 6"/>{/if}
+        </svg>
+      </button>
+    {/if}
   </div>
   {#if mode !== 2 && provisional}
     <small>Imágenes provisionales · Todos los cuadrados son iguales.</small>
@@ -69,6 +82,9 @@
       {/if}
     {/key}
   </div>
+  {#if mode === 2 && hasRiddleAudio && !revealed && riddlesEnabled}
+    <ReadAloud id={row.id} text={row.riddles[level].text} riddleLevel={level} label="Repetir adivinanza" autoplay/>
+  {/if}
   {#if revealed && (!revealWithVoice || namesEnabled)}
     <ReadAloud id={row.id} text={row.name} label="Escuchar nombre" autoplay={revealWithVoice} controls={!revealWithVoice}/>
   {/if}

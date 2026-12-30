@@ -2,6 +2,8 @@
 
 Referencia de la base V1 cerrada por el usuario. Las extensiones autorizadas para la versión en curso se describen en [SPEC-V2.md](specs/SPEC-V2.md); las exclusiones de voz y LLM de este documento corresponden a V1.
 
+V3 autoriza primero narración de adivinanzas conforme a [SPEC-V3.md](specs/SPEC-V3.md): 453 MP3 de Sabina preparados fuera del runtime, reproducción a 1,25× conservando tono y controles independientes. Reutiliza la PWA y la caché verificada, añadiendo soporte de rangos MP3. FFmpeg solo se usa en preparación local; el juego y el build con assets ya preparados no necesitan ese ejecutable ni llamadas a IA para narrar.
+
 Decisión vigente V2: las frases del Detective se introducen solo con teclado físico o virtual. El flujo previsto es texto editado → solicitud explícita a FastAPI/Mistral → ID candidato validado → rechazo o confirmación con animación. No se incorpora captura de audio, permisos de micrófono ni reconocimiento de voz. La reproducción de nombres y efectos funciona por separado. La implementación vigente y sus límites se describen en [DETECTIVE.md](DETECTIVE.md).
 
 Versión documental: 1.1 · 28/12/2026 · Stack y alcance aprobados

@@ -1,5 +1,7 @@
 import { expect, test } from '@playwright/test'
 import { quietAudio } from './quiet-audio'
+import { existsSync } from 'node:fs'
+const narrated = existsSync('src/assets/riddles/manifest.json')
 
 test.beforeEach(async ({ page }) => { await quietAudio(page) })
 
@@ -36,7 +38,9 @@ test('V2-CP01 los nombres exportados se reproducen sin red en los cuatro modos',
       await page.getByRole('searchbox').fill('mítico')
       await page.getByText('Especial · mítico', { exact: true }).click()
     }
-    await expect(page.locator('audio')).toHaveCount(0)
+    if (mode === 'Adivinanzas' && narrated) {
+      await expect(page.locator('audio')).toHaveAttribute('src', /\/art\/riddles\/\d{3}-easy\.mp3$/)
+    } else await expect(page.locator('audio')).toHaveCount(0)
     await expect(page.getByRole('button', { name: 'Escuchar adivinanza', exact: true })).toHaveCount(0)
     await page.getByRole('button', { name: 'Revelar', exact: true }).click()
     const audio = page.locator('audio')
@@ -83,6 +87,7 @@ test.describe('Errores de archivos de voz', () => {
     await expect(page.getByRole('status')).toContainText(/No se pudo (cargar|reproducir) el nombre/, { timeout: 10000 })
     await page.getByRole('button', { name: 'Siguiente', exact: true }).click()
     await expect(page.getByRole('button', { name: 'Revelar', exact: true })).toBeVisible()
-    await expect(page.locator('audio')).toHaveCount(0)
+    if (narrated) await expect(page.locator('audio')).toHaveAttribute('src', /\/art\/riddles\/\d{3}-easy\.mp3$/)
+    else await expect(page.locator('audio')).toHaveCount(0)
   })
 })

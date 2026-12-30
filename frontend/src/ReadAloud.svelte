@@ -2,14 +2,16 @@
   import { onMount } from 'svelte'
   import { createReader } from './lib/speech'
   import { savedNameAudioUrl } from './lib/saved-name-audio'
+  import { savedRiddleAudioUrl, riddlePlaybackRate } from './lib/saved-riddle-audio'
 
-  let { text, label, id, autoplay = false, controls = true }: {
-    text: string, label: string, id: number, autoplay?: boolean, controls?: boolean
+  let { text, label, id, autoplay = false, controls = true, riddleLevel }: {
+    text: string, label: string, id: number, autoplay?: boolean, controls?: boolean, riddleLevel?: number
   } = $props()
   let reader: ReturnType<typeof createReader> | undefined
   let message = $state('')
   let audio = $state<HTMLAudioElement>()
-  const source = $derived(savedNameAudioUrl(id))
+  const isRiddle = $derived(riddleLevel !== undefined)
+  const source = $derived(isRiddle ? savedRiddleAudioUrl(id, riddleLevel!) : savedNameAudioUrl(id))
   let playbackRequest = 0
   let loadingTimer: ReturnType<typeof setTimeout> | undefined
 
@@ -30,7 +32,8 @@
 
   function playbackFailed() {
     stop()
-    message = 'No se pudo reproducir el nombre. Puedes volver a intentarlo.'
+    message = isRiddle ? 'No se pudo reproducir la adivinanza. Puedes volver a intentarlo o seguir leyendo.'
+      : 'No se pudo reproducir el nombre. Puedes volver a intentarlo.'
   }
 
   onMount(() => {
@@ -44,6 +47,7 @@
   $effect(() => {
     void text
     void id
+    void riddleLevel
     message = ''
     stop()
     if (autoplay) void read()
@@ -54,7 +58,10 @@
     if (source && audio) {
       stop()
       const current = playbackRequest
-      message = 'Cargando el nombre…'
+      message = isRiddle ? 'Cargando la adivinanza…' : 'Cargando el nombre…'
+      audio.defaultPlaybackRate = isRiddle ? riddlePlaybackRate : 1
+      audio.playbackRate = isRiddle ? riddlePlaybackRate : 1
+      audio.preservesPitch = true
       // Some media services never reject play() after a failed network request.
       loadingTimer = setTimeout(() => {
         if (current === playbackRequest) playbackFailed()
@@ -66,11 +73,17 @@
           clearLoadingTimer()
           message = ''
         }
-      } catch {
-        if (current === playbackRequest) playbackFailed()
+      } catch (error) {
+        if (current === playbackRequest) {
+          if (isRiddle && error instanceof DOMException && error.name === 'NotAllowedError') {
+            stop()
+            message = 'Pulsa Repetir adivinanza para escucharla.'
+          } else playbackFailed()
+        }
       }
       return
     }
+    if (isRiddle) { playbackFailed(); return }
     const result = reader?.read(text, () => message = 'No se pudo leer. Puedes volver a intentarlo.')
     message = result === 'started' ? '' : result === 'failed'
       ? 'No se pudo leer. Puedes volver a intentarlo.'

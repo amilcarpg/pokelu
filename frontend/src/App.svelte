@@ -9,6 +9,7 @@
   const modes = ['Descubre','Silueta','Adivinanzas','Detective']
   let mode = $state(-1)
   let namesEnabled = $state(true)
+  let riddlesEnabled = $state(true)
   let effectsEnabled = $state(true)
   let effectsError = $state('')
   let root: HTMLElement
@@ -85,7 +86,7 @@
       {#if mode === 3}
         <Detective/>
       {:else}
-        <Round {mode} bind:namesEnabled/>
+        <Round {mode} bind:namesEnabled bind:riddlesEnabled/>
       {/if}
     </section>
   {/if}
